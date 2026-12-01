@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The EsmDeleteSecretOutput model module.
  * @module model/EsmDeleteSecretOutput
- * @version 5.0.42
+ * @version 5.0.45
  */
 class EsmDeleteSecretOutput {
     /**

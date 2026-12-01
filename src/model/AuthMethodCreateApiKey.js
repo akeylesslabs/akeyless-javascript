@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodCreateApiKey model module.
  * @module model/AuthMethodCreateApiKey
- * @version 5.0.42
+ * @version 5.0.45
  */
 class AuthMethodCreateApiKey {
     /**

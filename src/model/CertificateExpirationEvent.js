@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CertificateExpirationEvent model module.
  * @module model/CertificateExpirationEvent
- * @version 5.0.42
+ * @version 5.0.45
  */
 class CertificateExpirationEvent {
     /**

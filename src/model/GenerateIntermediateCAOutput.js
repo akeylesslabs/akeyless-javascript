@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GenerateIntermediateCAOutput model module.
  * @module model/GenerateIntermediateCAOutput
- * @version 5.0.42
+ * @version 5.0.45
  */
 class GenerateIntermediateCAOutput {
     /**

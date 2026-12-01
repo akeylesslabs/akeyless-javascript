@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DeactivateAcmeAccount model module.
  * @module model/DeactivateAcmeAccount
- * @version 5.0.42
+ * @version 5.0.45
  */
 class DeactivateAcmeAccount {
     /**

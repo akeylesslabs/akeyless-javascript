@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateRemoteAccess model module.
  * @module model/GatewayUpdateRemoteAccess
- * @version 5.0.42
+ * @version 5.0.45
  */
 class GatewayUpdateRemoteAccess {
     /**

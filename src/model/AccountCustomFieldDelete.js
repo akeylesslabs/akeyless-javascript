@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AccountCustomFieldDelete model module.
  * @module model/AccountCustomFieldDelete
- * @version 5.0.42
+ * @version 5.0.45
  */
 class AccountCustomFieldDelete {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateWindows model module.
  * @module model/TargetUpdateWindows
- * @version 5.0.42
+ * @version 5.0.45
  */
 class TargetUpdateWindows {
     /**

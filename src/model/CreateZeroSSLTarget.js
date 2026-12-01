@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateZeroSSLTarget model module.
  * @module model/CreateZeroSSLTarget
- * @version 5.0.42
+ * @version 5.0.45
  */
 class CreateZeroSSLTarget {
     /**
