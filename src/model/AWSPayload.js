@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AWSPayload model module.
  * @module model/AWSPayload
- * @version 5.0.46
+ * @version 5.0.47
  */
 class AWSPayload {
     /**

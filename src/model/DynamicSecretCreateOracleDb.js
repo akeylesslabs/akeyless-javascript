@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretCreateOracleDb model module.
  * @module model/DynamicSecretCreateOracleDb
- * @version 5.0.46
+ * @version 5.0.47
  */
 class DynamicSecretCreateOracleDb {
     /**

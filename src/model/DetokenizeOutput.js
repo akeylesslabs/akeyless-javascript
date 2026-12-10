@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DetokenizeOutput model module.
  * @module model/DetokenizeOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class DetokenizeOutput {
     /**

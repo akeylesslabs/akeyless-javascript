@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The WindowsTargetDetails model module.
  * @module model/WindowsTargetDetails
- * @version 5.0.46
+ * @version 5.0.47
  */
 class WindowsTargetDetails {
     /**

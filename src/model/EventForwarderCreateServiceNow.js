@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The EventForwarderCreateServiceNow model module.
  * @module model/EventForwarderCreateServiceNow
- * @version 5.0.46
+ * @version 5.0.47
  */
 class EventForwarderCreateServiceNow {
     /**

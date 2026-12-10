@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GoogleChronicleForwardingConfig model module.
  * @module model/GoogleChronicleForwardingConfig
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GoogleChronicleForwardingConfig {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateProducerRedis model module.
  * @module model/GatewayUpdateProducerRedis
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GatewayUpdateProducerRedis {
     /**

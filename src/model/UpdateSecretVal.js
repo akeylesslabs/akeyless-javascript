@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateSecretVal model module.
  * @module model/UpdateSecretVal
- * @version 5.0.46
+ * @version 5.0.47
  */
 class UpdateSecretVal {
     /**

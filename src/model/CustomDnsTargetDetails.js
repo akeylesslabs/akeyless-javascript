@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CustomDnsTargetDetails model module.
  * @module model/CustomDnsTargetDetails
- * @version 5.0.46
+ * @version 5.0.47
  */
 class CustomDnsTargetDetails {
     /**

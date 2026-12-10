@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretCreateGoogleWorkspace model module.
  * @module model/DynamicSecretCreateGoogleWorkspace
- * @version 5.0.46
+ * @version 5.0.47
  */
 class DynamicSecretCreateGoogleWorkspace {
     /**

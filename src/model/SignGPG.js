@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The SignGPG model module.
  * @module model/SignGPG
- * @version 5.0.46
+ * @version 5.0.47
  */
 class SignGPG {
     /**

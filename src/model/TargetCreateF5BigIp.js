@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetCreateF5BigIp model module.
  * @module model/TargetCreateF5BigIp
- * @version 5.0.46
+ * @version 5.0.47
  */
 class TargetCreateF5BigIp {
     /**

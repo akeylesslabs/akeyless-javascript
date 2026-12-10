@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DeleteGroup model module.
  * @module model/DeleteGroup
- * @version 5.0.46
+ * @version 5.0.47
  */
 class DeleteGroup {
     /**

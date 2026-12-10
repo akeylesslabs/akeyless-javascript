@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AttributeTypeAndValue model module.
  * @module model/AttributeTypeAndValue
- * @version 5.0.46
+ * @version 5.0.47
  */
 class AttributeTypeAndValue {
     /**

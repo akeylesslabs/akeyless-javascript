@@ -24,7 +24,7 @@ import WalletDetails from './WalletDetails';
 /**
  * The DSProducerDetails model module.
  * @module model/DSProducerDetails
- * @version 5.0.46
+ * @version 5.0.47
  */
 class DSProducerDetails {
     /**

@@ -17,7 +17,7 @@ import ConfigChange from './ConfigChange';
 /**
  * The GatewayDeleteK8SAuthConfigOutput model module.
  * @module model/GatewayDeleteK8SAuthConfigOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GatewayDeleteK8SAuthConfigOutput {
     /**

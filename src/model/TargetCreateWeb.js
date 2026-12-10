@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetCreateWeb model module.
  * @module model/TargetCreateWeb
- * @version 5.0.46
+ * @version 5.0.47
  */
 class TargetCreateWeb {
     /**

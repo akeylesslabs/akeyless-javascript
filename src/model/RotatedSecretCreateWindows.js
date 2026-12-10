@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretCreateWindows model module.
  * @module model/RotatedSecretCreateWindows
- * @version 5.0.46
+ * @version 5.0.47
  */
 class RotatedSecretCreateWindows {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodCreateAliCloud model module.
  * @module model/AuthMethodCreateAliCloud
- * @version 5.0.46
+ * @version 5.0.47
  */
 class AuthMethodCreateAliCloud {
     /**

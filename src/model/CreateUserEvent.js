@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateUserEvent model module.
  * @module model/CreateUserEvent
- * @version 5.0.46
+ * @version 5.0.47
  */
 class CreateUserEvent {
     /**

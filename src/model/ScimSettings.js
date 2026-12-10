@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ScimSettings model module.
  * @module model/ScimSettings
- * @version 5.0.46
+ * @version 5.0.47
  */
 class ScimSettings {
     /**

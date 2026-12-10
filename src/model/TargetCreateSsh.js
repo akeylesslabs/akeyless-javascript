@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetCreateSsh model module.
  * @module model/TargetCreateSsh
- * @version 5.0.46
+ * @version 5.0.47
  */
 class TargetCreateSsh {
     /**

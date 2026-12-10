@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The BatchTokenizationRequestLine model module.
  * @module model/BatchTokenizationRequestLine
- * @version 5.0.46
+ * @version 5.0.47
  */
 class BatchTokenizationRequestLine {
     /**

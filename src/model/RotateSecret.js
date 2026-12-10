@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotateSecret model module.
  * @module model/RotateSecret
- * @version 5.0.46
+ * @version 5.0.47
  */
 class RotateSecret {
     /**

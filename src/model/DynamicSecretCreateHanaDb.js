@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretCreateHanaDb model module.
  * @module model/DynamicSecretCreateHanaDb
- * @version 5.0.46
+ * @version 5.0.47
  */
 class DynamicSecretCreateHanaDb {
     /**

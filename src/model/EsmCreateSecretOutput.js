@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The EsmCreateSecretOutput model module.
  * @module model/EsmCreateSecretOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class EsmCreateSecretOutput {
     /**

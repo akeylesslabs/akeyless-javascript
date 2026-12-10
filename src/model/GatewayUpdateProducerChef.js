@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateProducerChef model module.
  * @module model/GatewayUpdateProducerChef
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GatewayUpdateProducerChef {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The EventForwarderUpdateWebhook model module.
  * @module model/EventForwarderUpdateWebhook
- * @version 5.0.46
+ * @version 5.0.47
  */
 class EventForwarderUpdateWebhook {
     /**

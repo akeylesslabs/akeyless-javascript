@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GenerateCsrOutput model module.
  * @module model/GenerateCsrOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GenerateCsrOutput {
     /**

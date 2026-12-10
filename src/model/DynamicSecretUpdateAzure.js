@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretUpdateAzure model module.
  * @module model/DynamicSecretUpdateAzure
- * @version 5.0.46
+ * @version 5.0.47
  */
 class DynamicSecretUpdateAzure {
     /**

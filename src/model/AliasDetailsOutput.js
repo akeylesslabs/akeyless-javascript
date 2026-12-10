@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AliasDetailsOutput model module.
  * @module model/AliasDetailsOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class AliasDetailsOutput {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateCustomLLM model module.
  * @module model/TargetUpdateCustomLLM
- * @version 5.0.46
+ * @version 5.0.47
  */
 class TargetUpdateCustomLLM {
     /**

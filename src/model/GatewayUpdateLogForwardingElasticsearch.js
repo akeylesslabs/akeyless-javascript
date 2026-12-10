@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateLogForwardingElasticsearch model module.
  * @module model/GatewayUpdateLogForwardingElasticsearch
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GatewayUpdateLogForwardingElasticsearch {
     /**

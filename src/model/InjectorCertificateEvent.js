@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The InjectorCertificateEvent model module.
  * @module model/InjectorCertificateEvent
- * @version 5.0.46
+ * @version 5.0.47
  */
 class InjectorCertificateEvent {
     /**

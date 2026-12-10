@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AzureLogAnalyticsForwardingConfig model module.
  * @module model/AzureLogAnalyticsForwardingConfig
- * @version 5.0.46
+ * @version 5.0.47
  */
 class AzureLogAnalyticsForwardingConfig {
     /**

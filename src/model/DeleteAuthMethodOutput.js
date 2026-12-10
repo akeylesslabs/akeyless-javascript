@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DeleteAuthMethodOutput model module.
  * @module model/DeleteAuthMethodOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class DeleteAuthMethodOutput {
     /**

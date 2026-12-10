@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayCreateProducerAws model module.
  * @module model/GatewayCreateProducerAws
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GatewayCreateProducerAws {
     /**

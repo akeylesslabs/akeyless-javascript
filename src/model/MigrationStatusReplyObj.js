@@ -19,7 +19,7 @@ import SyncCounters from './SyncCounters';
 /**
  * The MigrationStatusReplyObj model module.
  * @module model/MigrationStatusReplyObj
- * @version 5.0.46
+ * @version 5.0.47
  */
 class MigrationStatusReplyObj {
     /**

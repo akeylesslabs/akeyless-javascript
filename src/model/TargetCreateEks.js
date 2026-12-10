@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetCreateEks model module.
  * @module model/TargetCreateEks
- * @version 5.0.46
+ * @version 5.0.47
  */
 class TargetCreateEks {
     /**

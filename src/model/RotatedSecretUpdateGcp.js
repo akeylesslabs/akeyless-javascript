@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretUpdateGcp model module.
  * @module model/RotatedSecretUpdateGcp
- * @version 5.0.46
+ * @version 5.0.47
  */
 class RotatedSecretUpdateGcp {
     /**

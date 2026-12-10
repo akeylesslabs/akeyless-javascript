@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RefreshKeyOutput model module.
  * @module model/RefreshKeyOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class RefreshKeyOutput {
     /**

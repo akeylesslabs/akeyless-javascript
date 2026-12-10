@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The SignPKCS1 model module.
  * @module model/SignPKCS1
- * @version 5.0.46
+ * @version 5.0.47
  */
 class SignPKCS1 {
     /**

@@ -17,7 +17,7 @@ import TargetNameWithHosts from './TargetNameWithHosts';
 /**
  * The ARAAllowedHosts model module.
  * @module model/ARAAllowedHosts
- * @version 5.0.46
+ * @version 5.0.47
  */
 class ARAAllowedHosts {
     /**

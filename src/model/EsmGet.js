@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The EsmGet model module.
  * @module model/EsmGet
- * @version 5.0.46
+ * @version 5.0.47
  */
 class EsmGet {
     /**

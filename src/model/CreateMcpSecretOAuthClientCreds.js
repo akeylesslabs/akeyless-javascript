@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateMcpSecretOAuthClientCreds model module.
  * @module model/CreateMcpSecretOAuthClientCreds
- * @version 5.0.46
+ * @version 5.0.47
  */
 class CreateMcpSecretOAuthClientCreds {
     /**

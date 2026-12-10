@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AwsStorage model module.
  * @module model/AwsStorage
- * @version 5.0.46
+ * @version 5.0.47
  */
 class AwsStorage {
     /**

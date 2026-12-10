@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateGodaddyTarget model module.
  * @module model/UpdateGodaddyTarget
- * @version 5.0.46
+ * @version 5.0.47
  */
 class UpdateGodaddyTarget {
     /**

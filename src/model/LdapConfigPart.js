@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The LdapConfigPart model module.
  * @module model/LdapConfigPart
- * @version 5.0.46
+ * @version 5.0.47
  */
 class LdapConfigPart {
     /**

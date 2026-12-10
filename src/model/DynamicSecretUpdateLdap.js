@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretUpdateLdap model module.
  * @module model/DynamicSecretUpdateLdap
- * @version 5.0.46
+ * @version 5.0.47
  */
 class DynamicSecretUpdateLdap {
     /**

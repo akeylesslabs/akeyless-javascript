@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The WebBastionGuacamole model module.
  * @module model/WebBastionGuacamole
- * @version 5.0.46
+ * @version 5.0.47
  */
 class WebBastionGuacamole {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GetSSHCertificateOutput model module.
  * @module model/GetSSHCertificateOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GetSSHCertificateOutput {
     /**

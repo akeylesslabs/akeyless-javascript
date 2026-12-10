@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateAWSTarget model module.
  * @module model/UpdateAWSTarget
- * @version 5.0.46
+ * @version 5.0.47
  */
 class UpdateAWSTarget {
     /**

@@ -17,7 +17,7 @@ import CertificateStore from './CertificateStore';
 /**
  * The CaCertificatesConfigPart model module.
  * @module model/CaCertificatesConfigPart
- * @version 5.0.46
+ * @version 5.0.47
  */
 class CaCertificatesConfigPart {
     /**

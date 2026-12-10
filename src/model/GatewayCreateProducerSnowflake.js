@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayCreateProducerSnowflake model module.
  * @module model/GatewayCreateProducerSnowflake
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GatewayCreateProducerSnowflake {
     /**

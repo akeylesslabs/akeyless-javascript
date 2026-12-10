@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateAtlassian model module.
  * @module model/TargetUpdateAtlassian
- * @version 5.0.46
+ * @version 5.0.47
  */
 class TargetUpdateAtlassian {
     /**

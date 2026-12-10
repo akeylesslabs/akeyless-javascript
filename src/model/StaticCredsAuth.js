@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The StaticCredsAuth model module.
  * @module model/StaticCredsAuth
- * @version 5.0.46
+ * @version 5.0.47
  */
 class StaticCredsAuth {
     /**

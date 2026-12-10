@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The SumologicLogForwardingConfig model module.
  * @module model/SumologicLogForwardingConfig
- * @version 5.0.46
+ * @version 5.0.47
  */
 class SumologicLogForwardingConfig {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AllowedIpSettings model module.
  * @module model/AllowedIpSettings
- * @version 5.0.46
+ * @version 5.0.47
  */
 class AllowedIpSettings {
     /**

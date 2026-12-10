@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodCreateGcp model module.
  * @module model/AuthMethodCreateGcp
- * @version 5.0.46
+ * @version 5.0.47
  */
 class AuthMethodCreateGcp {
     /**

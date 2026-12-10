@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateProducerGithub model module.
  * @module model/GatewayUpdateProducerGithub
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GatewayUpdateProducerGithub {
     /**

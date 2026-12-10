@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateClassicKeyOutput model module.
  * @module model/CreateClassicKeyOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class CreateClassicKeyOutput {
     /**

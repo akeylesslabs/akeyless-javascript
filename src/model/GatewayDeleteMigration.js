@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayDeleteMigration model module.
  * @module model/GatewayDeleteMigration
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GatewayDeleteMigration {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetCreateWindows model module.
  * @module model/TargetCreateWindows
- * @version 5.0.46
+ * @version 5.0.47
  */
 class TargetCreateWindows {
     /**

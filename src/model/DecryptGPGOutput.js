@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DecryptGPGOutput model module.
  * @module model/DecryptGPGOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class DecryptGPGOutput {
     /**

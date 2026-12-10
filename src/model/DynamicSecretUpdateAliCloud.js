@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretUpdateAliCloud model module.
  * @module model/DynamicSecretUpdateAliCloud
- * @version 5.0.46
+ * @version 5.0.47
  */
 class DynamicSecretUpdateAliCloud {
     /**

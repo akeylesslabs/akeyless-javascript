@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotateKeyOutput model module.
  * @module model/RotateKeyOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class RotateKeyOutput {
     /**

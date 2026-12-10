@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ListSRABastions model module.
  * @module model/ListSRABastions
- * @version 5.0.46
+ * @version 5.0.47
  */
 class ListSRABastions {
     /**

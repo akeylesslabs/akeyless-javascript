@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The WebhookNotiForwarderDetails model module.
  * @module model/WebhookNotiForwarderDetails
- * @version 5.0.46
+ * @version 5.0.47
  */
 class WebhookNotiForwarderDetails {
     /**

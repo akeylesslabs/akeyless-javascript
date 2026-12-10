@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateKey model module.
  * @module model/CreateKey
- * @version 5.0.46
+ * @version 5.0.47
  */
 class CreateKey {
     /**

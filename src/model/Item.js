@@ -29,7 +29,7 @@ import TargetItemVersion from './TargetItemVersion';
 /**
  * The Item model module.
  * @module model/Item
- * @version 5.0.46
+ * @version 5.0.47
  */
 class Item {
     /**

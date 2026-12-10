@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The SignJWTWithClassicKey model module.
  * @module model/SignJWTWithClassicKey
- * @version 5.0.46
+ * @version 5.0.47
  */
 class SignJWTWithClassicKey {
     /**

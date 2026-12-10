@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayNameInfo model module.
  * @module model/GatewayNameInfo
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GatewayNameInfo {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretUpdateSnowflake model module.
  * @module model/RotatedSecretUpdateSnowflake
- * @version 5.0.46
+ * @version 5.0.47
  */
 class RotatedSecretUpdateSnowflake {
     /**

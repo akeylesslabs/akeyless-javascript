@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateMcpSecretBearerToken model module.
  * @module model/CreateMcpSecretBearerToken
- * @version 5.0.46
+ * @version 5.0.47
  */
 class CreateMcpSecretBearerToken {
     /**

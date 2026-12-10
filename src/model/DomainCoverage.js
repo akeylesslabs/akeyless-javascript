@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DomainCoverage model module.
  * @module model/DomainCoverage
- * @version 5.0.46
+ * @version 5.0.47
  */
 class DomainCoverage {
     /**

@@ -2635,12 +2635,3 @@ src/model/WindowsService.js
 src/model/WindowsServiceAttributes.js
 src/model/WindowsTargetDetails.js
 src/model/ZeroSSLTargetDetails.js
-test/model/AIConnectorOutput.spec.js
-test/model/ARAAllowedHosts.spec.js
-test/model/AiConnectorAdd.spec.js
-test/model/AiConnectorList.spec.js
-test/model/AiConnectorRemove.spec.js
-test/model/GenericACMETargetDetails.spec.js
-test/model/OracleStandbyDetails.spec.js
-test/model/TargetCreateGenericACME.spec.js
-test/model/TargetUpdateGenericACME.spec.js

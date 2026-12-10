@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The OktaTargetDetails model module.
  * @module model/OktaTargetDetails
- * @version 5.0.46
+ * @version 5.0.47
  */
 class OktaTargetDetails {
     /**

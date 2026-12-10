@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayCreateProducerCustom model module.
  * @module model/GatewayCreateProducerCustom
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GatewayCreateProducerCustom {
     /**

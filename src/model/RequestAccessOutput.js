@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RequestAccessOutput model module.
  * @module model/RequestAccessOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class RequestAccessOutput {
     /**

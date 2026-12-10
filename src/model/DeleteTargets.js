@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DeleteTargets model module.
  * @module model/DeleteTargets
- * @version 5.0.46
+ * @version 5.0.47
  */
 class DeleteTargets {
     /**

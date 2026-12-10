@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateArtifactory model module.
  * @module model/TargetUpdateArtifactory
- * @version 5.0.46
+ * @version 5.0.47
  */
 class TargetUpdateArtifactory {
     /**

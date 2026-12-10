@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateLinked model module.
  * @module model/TargetUpdateLinked
- * @version 5.0.46
+ * @version 5.0.47
  */
 class TargetUpdateLinked {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateGke model module.
  * @module model/TargetUpdateGke
- * @version 5.0.46
+ * @version 5.0.47
  */
 class TargetUpdateGke {
     /**

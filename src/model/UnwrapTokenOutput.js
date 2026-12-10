@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UnwrapTokenOutput model module.
  * @module model/UnwrapTokenOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class UnwrapTokenOutput {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateRotatedSecretOutput model module.
  * @module model/UpdateRotatedSecretOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class UpdateRotatedSecretOutput {
     /**

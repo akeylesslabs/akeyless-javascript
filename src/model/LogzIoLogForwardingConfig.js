@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The LogzIoLogForwardingConfig model module.
  * @module model/LogzIoLogForwardingConfig
- * @version 5.0.46
+ * @version 5.0.47
  */
 class LogzIoLogForwardingConfig {
     /**

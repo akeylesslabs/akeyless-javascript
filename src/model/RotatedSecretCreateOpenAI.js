@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretCreateOpenAI model module.
  * @module model/RotatedSecretCreateOpenAI
- * @version 5.0.46
+ * @version 5.0.47
  */
 class RotatedSecretCreateOpenAI {
     /**

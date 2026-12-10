@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayCreateProducerHanaDb model module.
  * @module model/GatewayCreateProducerHanaDb
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GatewayCreateProducerHanaDb {
     /**

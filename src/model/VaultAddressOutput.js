@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The VaultAddressOutput model module.
  * @module model/VaultAddressOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class VaultAddressOutput {
     /**

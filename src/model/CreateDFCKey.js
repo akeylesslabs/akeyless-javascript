@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateDFCKey model module.
  * @module model/CreateDFCKey
- * @version 5.0.46
+ * @version 5.0.47
  */
 class CreateDFCKey {
     /**

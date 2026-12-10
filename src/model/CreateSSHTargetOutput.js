@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateSSHTargetOutput model module.
  * @module model/CreateSSHTargetOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class CreateSSHTargetOutput {
     /**

@@ -17,7 +17,7 @@ import ScanResults from './ScanResults';
 /**
  * The CertificateDiscoveryOutput model module.
  * @module model/CertificateDiscoveryOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class CertificateDiscoveryOutput {
     /**

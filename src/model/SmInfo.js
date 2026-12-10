@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The SmInfo model module.
  * @module model/SmInfo
- * @version 5.0.46
+ * @version 5.0.47
  */
 class SmInfo {
     /**

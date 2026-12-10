@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateGlobalSignAtlasTargetOutput model module.
  * @module model/CreateGlobalSignAtlasTargetOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class CreateGlobalSignAtlasTargetOutput {
     /**

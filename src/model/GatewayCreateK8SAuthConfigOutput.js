@@ -17,7 +17,7 @@ import ConfigChange from './ConfigChange';
 /**
  * The GatewayCreateK8SAuthConfigOutput model module.
  * @module model/GatewayCreateK8SAuthConfigOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GatewayCreateK8SAuthConfigOutput {
     /**

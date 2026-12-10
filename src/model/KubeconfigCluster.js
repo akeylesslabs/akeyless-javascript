@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The KubeconfigCluster model module.
  * @module model/KubeconfigCluster
- * @version 5.0.46
+ * @version 5.0.47
  */
 class KubeconfigCluster {
     /**

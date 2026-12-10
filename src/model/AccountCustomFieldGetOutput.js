@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AccountCustomFieldGetOutput model module.
  * @module model/AccountCustomFieldGetOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class AccountCustomFieldGetOutput {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CertificateVersionInfo model module.
  * @module model/CertificateVersionInfo
- * @version 5.0.46
+ * @version 5.0.47
  */
 class CertificateVersionInfo {
     /**

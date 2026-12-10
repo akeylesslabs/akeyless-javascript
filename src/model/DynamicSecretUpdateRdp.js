@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretUpdateRdp model module.
  * @module model/DynamicSecretUpdateRdp
- * @version 5.0.46
+ * @version 5.0.47
  */
 class DynamicSecretUpdateRdp {
     /**

@@ -17,7 +17,7 @@ import K8SAuth from './K8SAuth';
 /**
  * The K8SAuthsConfigPart model module.
  * @module model/K8SAuthsConfigPart
- * @version 5.0.46
+ * @version 5.0.47
  */
 class K8SAuthsConfigPart {
     /**

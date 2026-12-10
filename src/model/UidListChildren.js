@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UidListChildren model module.
  * @module model/UidListChildren
- * @version 5.0.46
+ * @version 5.0.47
  */
 class UidListChildren {
     /**

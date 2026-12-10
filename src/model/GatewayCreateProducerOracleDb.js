@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayCreateProducerOracleDb model module.
  * @module model/GatewayCreateProducerOracleDb
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GatewayCreateProducerOracleDb {
     /**

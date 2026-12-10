@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GetTarget model module.
  * @module model/GetTarget
- * @version 5.0.46
+ * @version 5.0.47
  */
 class GetTarget {
     /**

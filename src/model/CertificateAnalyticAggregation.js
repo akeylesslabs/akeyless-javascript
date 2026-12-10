@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CertificateAnalyticAggregation model module.
  * @module model/CertificateAnalyticAggregation
- * @version 5.0.46
+ * @version 5.0.47
  */
 class CertificateAnalyticAggregation {
     /**

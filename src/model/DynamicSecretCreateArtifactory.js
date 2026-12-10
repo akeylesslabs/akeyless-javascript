@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretCreateArtifactory model module.
  * @module model/DynamicSecretCreateArtifactory
- * @version 5.0.46
+ * @version 5.0.47
  */
 class DynamicSecretCreateArtifactory {
     /**

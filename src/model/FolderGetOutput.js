@@ -17,7 +17,7 @@ import GetFolderOutput from './GetFolderOutput';
 /**
  * The FolderGetOutput model module.
  * @module model/FolderGetOutput
- * @version 5.0.46
+ * @version 5.0.47
  */
 class FolderGetOutput {
     /**
