@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UidExpirationEvent model module.
  * @module model/UidExpirationEvent
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UidExpirationEvent {
     /**

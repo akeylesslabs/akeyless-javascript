@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretUpdateAzure model module.
  * @module model/DynamicSecretUpdateAzure
- * @version 5.0.45
+ * @version 5.0.46
  */
 class DynamicSecretUpdateAzure {
     /**
@@ -330,7 +330,7 @@ DynamicSecretUpdateAzure.RequiredProperties = ["name"];
 DynamicSecretUpdateAzure.prototype['app-obj-id'] = undefined;
 
 /**
- * Enable or disable Agentic Runtime Authority rule enforcement for this item. Mirrors commands.AgenticRulesParams.AraEnabled.
+ * Deprecated, use update-item. Enable or disable Agentic Runtime Authority rule enforcement for this item.
  * @member {Boolean} ara-enabled
  */
 DynamicSecretUpdateAzure.prototype['ara-enabled'] = undefined;
@@ -378,13 +378,13 @@ DynamicSecretUpdateAzure.prototype['delete_protection'] = undefined;
 DynamicSecretUpdateAzure.prototype['description'] = undefined;
 
 /**
- * EnableAra is the documented spelling of AraEnabled; --ara-enabled shipped first and stays as an undocumented alias.
+ * Deprecated, use update-item. Turns Agentic Runtime Authority on or off for this item.
  * @member {Boolean} enable-agentic-runtime-authority
  */
 DynamicSecretUpdateAzure.prototype['enable-agentic-runtime-authority'] = undefined;
 
 /**
- * Turns on AI Quorum checks for this item.
+ * Deprecated, use update-item. Turns on AI Quorum checks for this item.
  * @member {Boolean} enable-ai-quorum
  */
 DynamicSecretUpdateAzure.prototype['enable-ai-quorum'] = undefined;
@@ -404,7 +404,7 @@ DynamicSecretUpdateAzure.prototype['fixed-user-claim-keyname'] = 'false';
 DynamicSecretUpdateAzure.prototype['fixed-user-only'] = false;
 
 /**
- * Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input) Mirrors commands.AgenticRulesParams — kept separate because ResourceDS cannot embed it (different package, different struct layout).
+ * Deprecated, use update-item. Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)
  * @member {Array.<String>} input-rule
  */
 DynamicSecretUpdateAzure.prototype['input-rule'] = undefined;
@@ -435,7 +435,7 @@ DynamicSecretUpdateAzure.prototype['name'] = undefined;
 DynamicSecretUpdateAzure.prototype['new-name'] = undefined;
 
 /**
- * Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
+ * Deprecated, use update-item. Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
  * @member {Array.<String>} output-rule
  */
 DynamicSecretUpdateAzure.prototype['output-rule'] = undefined;

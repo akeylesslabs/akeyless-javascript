@@ -33,6 +33,7 @@ import F5BigIpTargetDetails from './F5BigIpTargetDetails';
 import GKETargetDetails from './GKETargetDetails';
 import GcpTargetDetails from './GcpTargetDetails';
 import GeminiTargetDetails from './GeminiTargetDetails';
+import GenericACMETargetDetails from './GenericACMETargetDetails';
 import GithubTargetDetails from './GithubTargetDetails';
 import GitlabTargetDetails from './GitlabTargetDetails';
 import GlobalSignAtlasTargetDetails from './GlobalSignAtlasTargetDetails';
@@ -63,7 +64,7 @@ import ZeroSSLTargetDetails from './ZeroSSLTargetDetails';
 /**
  * The TargetTypeDetailsInput model module.
  * @module model/TargetTypeDetailsInput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class TargetTypeDetailsInput {
     /**
@@ -153,6 +154,9 @@ class TargetTypeDetailsInput {
             }
             if (data.hasOwnProperty('gemini_target_details')) {
                 obj['gemini_target_details'] = GeminiTargetDetails.constructFromObject(data['gemini_target_details']);
+            }
+            if (data.hasOwnProperty('generic_acme_target_details')) {
+                obj['generic_acme_target_details'] = GenericACMETargetDetails.constructFromObject(data['generic_acme_target_details']);
             }
             if (data.hasOwnProperty('github_target_details')) {
                 obj['github_target_details'] = GithubTargetDetails.constructFromObject(data['github_target_details']);
@@ -324,6 +328,10 @@ class TargetTypeDetailsInput {
         // validate the optional field `gemini_target_details`
         if (data['gemini_target_details']) { // data not null
           GeminiTargetDetails.validateJSON(data['gemini_target_details']);
+        }
+        // validate the optional field `generic_acme_target_details`
+        if (data['generic_acme_target_details']) { // data not null
+          GenericACMETargetDetails.validateJSON(data['generic_acme_target_details']);
         }
         // validate the optional field `github_target_details`
         if (data['github_target_details']) { // data not null
@@ -541,6 +549,11 @@ TargetTypeDetailsInput.prototype['gcp_target_details'] = undefined;
  * @member {module:model/GeminiTargetDetails} gemini_target_details
  */
 TargetTypeDetailsInput.prototype['gemini_target_details'] = undefined;
+
+/**
+ * @member {module:model/GenericACMETargetDetails} generic_acme_target_details
+ */
+TargetTypeDetailsInput.prototype['generic_acme_target_details'] = undefined;
 
 /**
  * @member {module:model/GithubTargetDetails} github_target_details

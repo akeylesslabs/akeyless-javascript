@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateZeroSSLTargetOutput model module.
  * @module model/UpdateZeroSSLTargetOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UpdateZeroSSLTargetOutput {
     /**

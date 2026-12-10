@@ -17,7 +17,7 @@ import DSProducerDetails from './DSProducerDetails';
 /**
  * The GatewayUpdateProducerSnowflakeOutput model module.
  * @module model/GatewayUpdateProducerSnowflakeOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayUpdateProducerSnowflakeOutput {
     /**

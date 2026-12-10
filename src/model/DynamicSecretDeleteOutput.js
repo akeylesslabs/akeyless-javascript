@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretDeleteOutput model module.
  * @module model/DynamicSecretDeleteOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class DynamicSecretDeleteOutput {
     /**

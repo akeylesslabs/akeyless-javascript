@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetCreateCustomDns model module.
  * @module model/TargetCreateCustomDns
- * @version 5.0.45
+ * @version 5.0.46
  */
 class TargetCreateCustomDns {
     /**

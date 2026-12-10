@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateGroupOutput model module.
  * @module model/UpdateGroupOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UpdateGroupOutput {
     /**

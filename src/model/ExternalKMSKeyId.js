@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ExternalKMSKeyId model module.
  * @module model/ExternalKMSKeyId
- * @version 5.0.45
+ * @version 5.0.46
  */
 class ExternalKMSKeyId {
     /**

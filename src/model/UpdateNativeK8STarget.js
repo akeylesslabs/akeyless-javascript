@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateNativeK8STarget model module.
  * @module model/UpdateNativeK8STarget
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UpdateNativeK8STarget {
     /**

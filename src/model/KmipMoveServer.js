@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The KmipMoveServer model module.
  * @module model/KmipMoveServer
- * @version 5.0.45
+ * @version 5.0.46
  */
 class KmipMoveServer {
     /**

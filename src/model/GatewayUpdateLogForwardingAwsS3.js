@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateLogForwardingAwsS3 model module.
  * @module model/GatewayUpdateLogForwardingAwsS3
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayUpdateLogForwardingAwsS3 {
     /**

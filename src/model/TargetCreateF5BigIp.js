@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetCreateF5BigIp model module.
  * @module model/TargetCreateF5BigIp
- * @version 5.0.45
+ * @version 5.0.46
  */
 class TargetCreateF5BigIp {
     /**
@@ -55,6 +55,9 @@ class TargetCreateF5BigIp {
         if (data) {
             obj = obj || new TargetCreateF5BigIp();
 
+            if (data.hasOwnProperty('custom-field')) {
+                obj['custom-field'] = ApiClient.convertToType(data['custom-field'], {'String': 'String'});
+            }
             if (data.hasOwnProperty('delete_protection')) {
                 obj['delete_protection'] = ApiClient.convertToType(data['delete_protection'], 'String');
             }
@@ -173,6 +176,12 @@ class TargetCreateF5BigIp {
 }
 
 TargetCreateF5BigIp.RequiredProperties = ["name", "url", "username"];
+
+/**
+ * Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2
+ * @member {Object.<String, String>} custom-field
+ */
+TargetCreateF5BigIp.prototype['custom-field'] = undefined;
 
 /**
  * Protection from accidental deletion of this object [true/false]

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayGetLdapAuthConfig model module.
  * @module model/GatewayGetLdapAuthConfig
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayGetLdapAuthConfig {
     /**

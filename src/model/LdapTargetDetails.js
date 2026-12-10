@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The LdapTargetDetails model module.
  * @module model/LdapTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class LdapTargetDetails {
     /**
@@ -48,6 +48,9 @@ class LdapTargetDetails {
         if (data) {
             obj = obj || new LdapTargetDetails();
 
+            if (data.hasOwnProperty('custom_fields')) {
+                obj['custom_fields'] = ApiClient.convertToType(data['custom_fields'], {'String': 'String'});
+            }
             if (data.hasOwnProperty('implementation_type')) {
                 obj['implementation_type'] = ApiClient.convertToType(data['implementation_type'], 'String');
             }
@@ -122,6 +125,11 @@ class LdapTargetDetails {
 }
 
 
+
+/**
+ * @member {Object.<String, String>} custom_fields
+ */
+LdapTargetDetails.prototype['custom_fields'] = undefined;
 
 /**
  * @member {String} implementation_type

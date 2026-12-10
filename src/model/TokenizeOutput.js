@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TokenizeOutput model module.
  * @module model/TokenizeOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class TokenizeOutput {
     /**

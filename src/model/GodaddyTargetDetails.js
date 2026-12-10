@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GodaddyTargetDetails model module.
  * @module model/GodaddyTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GodaddyTargetDetails {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The F5BigIpTargetDetails model module.
  * @module model/F5BigIpTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class F5BigIpTargetDetails {
     /**
@@ -48,6 +48,9 @@ class F5BigIpTargetDetails {
         if (data) {
             obj = obj || new F5BigIpTargetDetails();
 
+            if (data.hasOwnProperty('custom_fields')) {
+                obj['custom_fields'] = ApiClient.convertToType(data['custom_fields'], {'String': 'String'});
+            }
             if (data.hasOwnProperty('password')) {
                 obj['password'] = ApiClient.convertToType(data['password'], 'String');
             }
@@ -87,6 +90,11 @@ class F5BigIpTargetDetails {
 }
 
 
+
+/**
+ * @member {Object.<String, String>} custom_fields
+ */
+F5BigIpTargetDetails.prototype['custom_fields'] = undefined;
 
 /**
  * F5 password

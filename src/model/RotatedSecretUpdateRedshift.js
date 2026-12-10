@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretUpdateRedshift model module.
  * @module model/RotatedSecretUpdateRedshift
- * @version 5.0.45
+ * @version 5.0.46
  */
 class RotatedSecretUpdateRedshift {
     /**
@@ -63,6 +63,9 @@ class RotatedSecretUpdateRedshift {
             }
             if (data.hasOwnProperty('auto-rotate')) {
                 obj['auto-rotate'] = ApiClient.convertToType(data['auto-rotate'], 'String');
+            }
+            if (data.hasOwnProperty('custom-field')) {
+                obj['custom-field'] = ApiClient.convertToType(data['custom-field'], {'String': 'String'});
             }
             if (data.hasOwnProperty('delete_protection')) {
                 obj['delete_protection'] = ApiClient.convertToType(data['delete_protection'], 'String');
@@ -329,7 +332,7 @@ RotatedSecretUpdateRedshift.RequiredProperties = ["name"];
 RotatedSecretUpdateRedshift.prototype['add-tag'] = undefined;
 
 /**
- * Enable or disable Agentic Runtime Authority rule enforcement for this item. When false, user-defined input/output rules are stored but not enforced; the base security validation still runs.  AraEnabled is tri-state (nil/true/false), not a plain bool: it self-encodes its wire value (see akl.OptionalBool) so an explicit false survives the curl-proxy relay instead of being dropped like a default-false bool flag.
+ * Deprecated, use update-item. Enable or disable Agentic Runtime Authority rule enforcement for this item.
  * @member {Boolean} ara-enabled
  */
 RotatedSecretUpdateRedshift.prototype['ara-enabled'] = undefined;
@@ -347,6 +350,12 @@ RotatedSecretUpdateRedshift.prototype['authentication-credentials'] = 'use-user-
 RotatedSecretUpdateRedshift.prototype['auto-rotate'] = undefined;
 
 /**
+ * Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2
+ * @member {Object.<String, String>} custom-field
+ */
+RotatedSecretUpdateRedshift.prototype['custom-field'] = undefined;
+
+/**
  * Protection from accidental deletion of this object [true/false]
  * @member {String} delete_protection
  */
@@ -360,19 +369,19 @@ RotatedSecretUpdateRedshift.prototype['delete_protection'] = undefined;
 RotatedSecretUpdateRedshift.prototype['description'] = 'default_metadata';
 
 /**
- * EnableAra is the documented spelling of AraEnabled. Both set the same field; --ara-enabled shipped first and stays as an undocumented alias so existing scripts and the Terraform provider keep working.
+ * Deprecated, use update-item. Turns Agentic Runtime Authority on or off for this item.
  * @member {Boolean} enable-agentic-runtime-authority
  */
 RotatedSecretUpdateRedshift.prototype['enable-agentic-runtime-authority'] = undefined;
 
 /**
- * Turns on AI Quorum checks for this item.
+ * Deprecated, use update-item. Turns on AI Quorum checks for this item.
  * @member {Boolean} enable-ai-quorum
  */
 RotatedSecretUpdateRedshift.prototype['enable-ai-quorum'] = undefined;
 
 /**
- * Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)
+ * Deprecated, use update-item. Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)
  * @member {Array.<String>} input-rule
  */
 RotatedSecretUpdateRedshift.prototype['input-rule'] = undefined;
@@ -438,7 +447,7 @@ RotatedSecretUpdateRedshift.prototype['name'] = undefined;
 RotatedSecretUpdateRedshift.prototype['new-name'] = undefined;
 
 /**
- * Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
+ * Deprecated, use update-item. Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
  * @member {Array.<String>} output-rule
  */
 RotatedSecretUpdateRedshift.prototype['output-rule'] = undefined;
@@ -456,7 +465,7 @@ RotatedSecretUpdateRedshift.prototype['password-length'] = undefined;
 RotatedSecretUpdateRedshift.prototype['rm-tag'] = undefined;
 
 /**
- * StringOrBool accepts JSON strings, booleans, and numbers for backward compatibility with older SDK versions that send boolean values for rotate-after-disconnect.
+ * Rotate after SRA session ends [false/true/0 (immediate) or minutes to delay]
  * @member {String} rotate-after-disconnect
  */
 RotatedSecretUpdateRedshift.prototype['rotate-after-disconnect'] = undefined;

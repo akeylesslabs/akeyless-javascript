@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretUpdateWindows model module.
  * @module model/RotatedSecretUpdateWindows
- * @version 5.0.45
+ * @version 5.0.46
  */
 class RotatedSecretUpdateWindows {
     /**
@@ -69,6 +69,9 @@ class RotatedSecretUpdateWindows {
             }
             if (data.hasOwnProperty('auto-rotate')) {
                 obj['auto-rotate'] = ApiClient.convertToType(data['auto-rotate'], 'String');
+            }
+            if (data.hasOwnProperty('custom-field')) {
+                obj['custom-field'] = ApiClient.convertToType(data['custom-field'], {'String': 'String'});
             }
             if (data.hasOwnProperty('delete_protection')) {
                 obj['delete_protection'] = ApiClient.convertToType(data['delete_protection'], 'String');
@@ -399,7 +402,7 @@ RotatedSecretUpdateWindows.prototype['ProviderType'] = undefined;
 RotatedSecretUpdateWindows.prototype['add-tag'] = undefined;
 
 /**
- * Enable or disable Agentic Runtime Authority rule enforcement for this item. When false, user-defined input/output rules are stored but not enforced; the base security validation still runs.  AraEnabled is tri-state (nil/true/false), not a plain bool: it self-encodes its wire value (see akl.OptionalBool) so an explicit false survives the curl-proxy relay instead of being dropped like a default-false bool flag.
+ * Deprecated, use update-item. Enable or disable Agentic Runtime Authority rule enforcement for this item.
  * @member {Boolean} ara-enabled
  */
 RotatedSecretUpdateWindows.prototype['ara-enabled'] = undefined;
@@ -417,6 +420,12 @@ RotatedSecretUpdateWindows.prototype['authentication-credentials'] = 'use-user-c
 RotatedSecretUpdateWindows.prototype['auto-rotate'] = undefined;
 
 /**
+ * Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2
+ * @member {Object.<String, String>} custom-field
+ */
+RotatedSecretUpdateWindows.prototype['custom-field'] = undefined;
+
+/**
  * Protection from accidental deletion of this object [true/false]
  * @member {String} delete_protection
  */
@@ -430,13 +439,13 @@ RotatedSecretUpdateWindows.prototype['delete_protection'] = undefined;
 RotatedSecretUpdateWindows.prototype['description'] = 'default_metadata';
 
 /**
- * EnableAra is the documented spelling of AraEnabled. Both set the same field; --ara-enabled shipped first and stays as an undocumented alias so existing scripts and the Terraform provider keep working.
+ * Deprecated, use update-item. Turns Agentic Runtime Authority on or off for this item.
  * @member {Boolean} enable-agentic-runtime-authority
  */
 RotatedSecretUpdateWindows.prototype['enable-agentic-runtime-authority'] = undefined;
 
 /**
- * Turns on AI Quorum checks for this item.
+ * Deprecated, use update-item. Turns on AI Quorum checks for this item.
  * @member {Boolean} enable-ai-quorum
  */
 RotatedSecretUpdateWindows.prototype['enable-ai-quorum'] = undefined;
@@ -448,7 +457,7 @@ RotatedSecretUpdateWindows.prototype['enable-ai-quorum'] = undefined;
 RotatedSecretUpdateWindows.prototype['host-provider'] = undefined;
 
 /**
- * Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)
+ * Deprecated, use update-item. Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)
  * @member {Array.<String>} input-rule
  */
 RotatedSecretUpdateWindows.prototype['input-rule'] = undefined;
@@ -514,7 +523,7 @@ RotatedSecretUpdateWindows.prototype['name'] = undefined;
 RotatedSecretUpdateWindows.prototype['new-name'] = undefined;
 
 /**
- * Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
+ * Deprecated, use update-item. Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
  * @member {Array.<String>} output-rule
  */
 RotatedSecretUpdateWindows.prototype['output-rule'] = undefined;
@@ -532,7 +541,7 @@ RotatedSecretUpdateWindows.prototype['password-length'] = undefined;
 RotatedSecretUpdateWindows.prototype['rm-tag'] = undefined;
 
 /**
- * StringOrBool accepts JSON strings, booleans, and numbers for backward compatibility with older SDK versions that send boolean values for rotate-after-disconnect.
+ * Rotate after SRA session ends [false/true/0 (immediate) or minutes to delay]
  * @member {String} rotate-after-disconnect
  */
 RotatedSecretUpdateWindows.prototype['rotate-after-disconnect'] = undefined;

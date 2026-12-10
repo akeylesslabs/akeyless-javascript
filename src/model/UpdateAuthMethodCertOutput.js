@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateAuthMethodCertOutput model module.
  * @module model/UpdateAuthMethodCertOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UpdateAuthMethodCertOutput {
     /**

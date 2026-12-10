@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CertificateDiscovery model module.
  * @module model/CertificateDiscovery
- * @version 5.0.45
+ * @version 5.0.46
  */
 class CertificateDiscovery {
     /**

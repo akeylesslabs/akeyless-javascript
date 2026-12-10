@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The PasswordScoreInfo model module.
  * @module model/PasswordScoreInfo
- * @version 5.0.45
+ * @version 5.0.46
  */
 class PasswordScoreInfo {
     /**

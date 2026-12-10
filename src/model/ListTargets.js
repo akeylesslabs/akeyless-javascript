@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ListTargets model module.
  * @module model/ListTargets
- * @version 5.0.45
+ * @version 5.0.46
  */
 class ListTargets {
     /**
@@ -132,7 +132,7 @@ ListTargets.prototype['pagination-token'] = undefined;
 ListTargets.prototype['token'] = undefined;
 
 /**
- * The target types list . In case it is empty, all types of targets will be returned. options: [hanadb cassandra aws alicloud ssh gke eks mysql mongodb snowflake mssql redshift artifactory azure rabbitmq k8s venafi gcp oracle dockerhub cloudflare ldap github chef web salesforce postgres]
+ * The target types list . In case it is empty, all types of targets will be returned. options: [hanadb cassandra aws alicloud ssh gke eks mysql mongodb snowflake mssql redshift artifactory azure rabbitmq k8s venafi gcp oracle dockerhub cloudflare ldap github chef web salesforce postgres lets-encrypt google-trust digicert acme]
  * @member {Array.<String>} type
  */
 ListTargets.prototype['type'] = undefined;

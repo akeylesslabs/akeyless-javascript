@@ -20,7 +20,7 @@ import WebBastionConf from './WebBastionConf';
 /**
  * The BastionConfigReplyObj model module.
  * @module model/BastionConfigReplyObj
- * @version 5.0.45
+ * @version 5.0.46
  */
 class BastionConfigReplyObj {
     /**
@@ -54,6 +54,9 @@ class BastionConfigReplyObj {
             if (data.hasOwnProperty('cluster_id')) {
                 obj['cluster_id'] = ApiClient.convertToType(data['cluster_id'], 'String');
             }
+            if (data.hasOwnProperty('deployment_locked')) {
+                obj['deployment_locked'] = ApiClient.convertToType(data['deployment_locked'], ['String']);
+            }
             if (data.hasOwnProperty('desktop_app')) {
                 obj['desktop_app'] = SraDesktopAppConf.constructFromObject(data['desktop_app']);
             }
@@ -82,6 +85,10 @@ class BastionConfigReplyObj {
         // ensure the json data is a string
         if (data['cluster_id'] && !(typeof data['cluster_id'] === 'string' || data['cluster_id'] instanceof String)) {
             throw new Error("Expected the field `cluster_id` to be a primitive type in the JSON string but got " + data['cluster_id']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['deployment_locked'])) {
+            throw new Error("Expected the field `deployment_locked` to be an array in the JSON data but got " + data['deployment_locked']);
         }
         // validate the optional field `desktop_app`
         if (data['desktop_app']) { // data not null
@@ -112,6 +119,12 @@ class BastionConfigReplyObj {
  * @member {String} cluster_id
  */
 BastionConfigReplyObj.prototype['cluster_id'] = undefined;
+
+/**
+ * Remote Access settings that a bastion's deployment configuration fixes, as paths in this config, shown read only. Ignored on update
+ * @member {Array.<String>} deployment_locked
+ */
+BastionConfigReplyObj.prototype['deployment_locked'] = undefined;
 
 /**
  * @member {module:model/SraDesktopAppConf} desktop_app

@@ -17,7 +17,7 @@ import Producer from './Producer';
 /**
  * The GetProducersListReplyObj model module.
  * @module model/GetProducersListReplyObj
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GetProducersListReplyObj {
     /**

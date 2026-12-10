@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AccessPermissionAssignment model module.
  * @module model/AccessPermissionAssignment
- * @version 5.0.45
+ * @version 5.0.46
  */
 class AccessPermissionAssignment {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DockerhubTargetDetails model module.
  * @module model/DockerhubTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class DockerhubTargetDetails {
     /**
@@ -48,6 +48,9 @@ class DockerhubTargetDetails {
         if (data) {
             obj = obj || new DockerhubTargetDetails();
 
+            if (data.hasOwnProperty('custom_fields')) {
+                obj['custom_fields'] = ApiClient.convertToType(data['custom_fields'], {'String': 'String'});
+            }
             if (data.hasOwnProperty('password')) {
                 obj['password'] = ApiClient.convertToType(data['password'], 'String');
             }
@@ -80,6 +83,11 @@ class DockerhubTargetDetails {
 }
 
 
+
+/**
+ * @member {Object.<String, String>} custom_fields
+ */
+DockerhubTargetDetails.prototype['custom_fields'] = undefined;
 
 /**
  * @member {String} password

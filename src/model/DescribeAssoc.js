@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DescribeAssoc model module.
  * @module model/DescribeAssoc
- * @version 5.0.45
+ * @version 5.0.46
  */
 class DescribeAssoc {
     /**

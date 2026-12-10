@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayPartialUpdateK8SAuthConfig model module.
  * @module model/GatewayPartialUpdateK8SAuthConfig
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayPartialUpdateK8SAuthConfig {
     /**

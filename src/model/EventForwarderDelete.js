@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The EventForwarderDelete model module.
  * @module model/EventForwarderDelete
- * @version 5.0.45
+ * @version 5.0.46
  */
 class EventForwarderDelete {
     /**

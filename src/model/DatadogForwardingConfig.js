@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DatadogForwardingConfig model module.
  * @module model/DatadogForwardingConfig
- * @version 5.0.45
+ * @version 5.0.46
  */
 class DatadogForwardingConfig {
     /**

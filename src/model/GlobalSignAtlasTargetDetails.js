@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GlobalSignAtlasTargetDetails model module.
  * @module model/GlobalSignAtlasTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GlobalSignAtlasTargetDetails {
     /**

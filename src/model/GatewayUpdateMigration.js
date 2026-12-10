@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateMigration model module.
  * @module model/GatewayUpdateMigration
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayUpdateMigration {
     /**
@@ -1113,7 +1113,7 @@ GatewayUpdateMigration.prototype['skip-dry-run'] = 'false';
 GatewayUpdateMigration.prototype['target-location'] = undefined;
 
 /**
- * Name of existing target to use to create the migration
+ * Name of an existing target whose credentials the migration uses instead of typed-in credentials (relevant only for AWS, Azure Key Vault, GCP, HashiCorp Vault and K8s migrations)
  * @member {String} target-name
  */
 GatewayUpdateMigration.prototype['target-name'] = undefined;

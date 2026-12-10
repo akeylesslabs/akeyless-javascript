@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateAzureTarget model module.
  * @module model/UpdateAzureTarget
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UpdateAzureTarget {
     /**
@@ -67,6 +67,9 @@ class UpdateAzureTarget {
             }
             if (data.hasOwnProperty('connection-type')) {
                 obj['connection-type'] = ApiClient.convertToType(data['connection-type'], 'String');
+            }
+            if (data.hasOwnProperty('custom-field')) {
+                obj['custom-field'] = ApiClient.convertToType(data['custom-field'], {'String': 'String'});
             }
             if (data.hasOwnProperty('description')) {
                 obj['description'] = ApiClient.convertToType(data['description'], 'String');
@@ -258,6 +261,12 @@ UpdateAzureTarget.prototype['comment'] = undefined;
  * @default 'credentials'
  */
 UpdateAzureTarget.prototype['connection-type'] = 'credentials';
+
+/**
+ * Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2
+ * @member {Object.<String, String>} custom-field
+ */
+UpdateAzureTarget.prototype['custom-field'] = undefined;
 
 /**
  * Description of the object

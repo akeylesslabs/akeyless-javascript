@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateGroup model module.
  * @module model/UpdateGroup
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UpdateGroup {
     /**

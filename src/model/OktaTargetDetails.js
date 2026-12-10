@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The OktaTargetDetails model module.
  * @module model/OktaTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class OktaTargetDetails {
     /**
@@ -48,6 +48,9 @@ class OktaTargetDetails {
         if (data) {
             obj = obj || new OktaTargetDetails();
 
+            if (data.hasOwnProperty('custom_fields')) {
+                obj['custom_fields'] = ApiClient.convertToType(data['custom_fields'], {'String': 'String'});
+            }
             if (data.hasOwnProperty('okta_api_token')) {
                 obj['okta_api_token'] = ApiClient.convertToType(data['okta_api_token'], 'String');
             }
@@ -80,6 +83,11 @@ class OktaTargetDetails {
 }
 
 
+
+/**
+ * @member {Object.<String, String>} custom_fields
+ */
+OktaTargetDetails.prototype['custom_fields'] = undefined;
 
 /**
  * @member {String} okta_api_token

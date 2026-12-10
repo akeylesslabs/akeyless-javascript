@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateAws model module.
  * @module model/TargetUpdateAws
- * @version 5.0.45
+ * @version 5.0.46
  */
 class TargetUpdateAws {
     /**
@@ -60,6 +60,9 @@ class TargetUpdateAws {
             }
             if (data.hasOwnProperty('access-key-id')) {
                 obj['access-key-id'] = ApiClient.convertToType(data['access-key-id'], 'String');
+            }
+            if (data.hasOwnProperty('custom-field')) {
+                obj['custom-field'] = ApiClient.convertToType(data['custom-field'], {'String': 'String'});
             }
             if (data.hasOwnProperty('delete_protection')) {
                 obj['delete_protection'] = ApiClient.convertToType(data['delete_protection'], 'String');
@@ -219,6 +222,12 @@ TargetUpdateAws.prototype['access-key'] = undefined;
  * @member {String} access-key-id
  */
 TargetUpdateAws.prototype['access-key-id'] = undefined;
+
+/**
+ * Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2
+ * @member {Object.<String, String>} custom-field
+ */
+TargetUpdateAws.prototype['custom-field'] = undefined;
 
 /**
  * Protection from accidental deletion of this object [true/false]

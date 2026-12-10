@@ -4,6 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**customFields** | **{String: String}** |  | [optional] 
 **implementationType** | **String** |  | [optional] 
 **ldapAudience** | **String** |  | [optional] 
 **ldapBindDn** | **String** |  | [optional] 

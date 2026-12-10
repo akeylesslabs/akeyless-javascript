@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AWSPayload model module.
  * @module model/AWSPayload
- * @version 5.0.45
+ * @version 5.0.46
  */
 class AWSPayload {
     /**
@@ -47,6 +47,9 @@ class AWSPayload {
         if (data) {
             obj = obj || new AWSPayload();
 
+            if (data.hasOwnProperty('aws_target_id')) {
+                obj['aws_target_id'] = ApiClient.convertToType(data['aws_target_id'], 'Number');
+            }
             if (data.hasOwnProperty('key')) {
                 obj['key'] = ApiClient.convertToType(data['key'], 'String');
             }
@@ -55,6 +58,9 @@ class AWSPayload {
             }
             if (data.hasOwnProperty('secret')) {
                 obj['secret'] = ApiClient.convertToType(data['secret'], 'String');
+            }
+            if (data.hasOwnProperty('session_token')) {
+                obj['session_token'] = ApiClient.convertToType(data['session_token'], 'String');
             }
         }
         return obj;
@@ -78,6 +84,10 @@ class AWSPayload {
         if (data['secret'] && !(typeof data['secret'] === 'string' || data['secret'] instanceof String)) {
             throw new Error("Expected the field `secret` to be a primitive type in the JSON string but got " + data['secret']);
         }
+        // ensure the json data is a string
+        if (data['session_token'] && !(typeof data['session_token'] === 'string' || data['session_token'] instanceof String)) {
+            throw new Error("Expected the field `session_token` to be a primitive type in the JSON string but got " + data['session_token']);
+        }
 
         return true;
     }
@@ -86,6 +96,11 @@ class AWSPayload {
 }
 
 
+
+/**
+ * @member {Number} aws_target_id
+ */
+AWSPayload.prototype['aws_target_id'] = undefined;
 
 /**
  * @member {String} key
@@ -101,6 +116,12 @@ AWSPayload.prototype['region'] = undefined;
  * @member {String} secret
  */
 AWSPayload.prototype['secret'] = undefined;
+
+/**
+ * SessionToken is filled only at run time, from the target; a request that sets it is refused
+ * @member {String} session_token
+ */
+AWSPayload.prototype['session_token'] = undefined;
 
 
 

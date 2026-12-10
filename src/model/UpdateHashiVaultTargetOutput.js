@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateHashiVaultTargetOutput model module.
  * @module model/UpdateHashiVaultTargetOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UpdateHashiVaultTargetOutput {
     /**

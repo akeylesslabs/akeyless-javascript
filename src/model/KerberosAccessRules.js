@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The KerberosAccessRules model module.
  * @module model/KerberosAccessRules
- * @version 5.0.45
+ * @version 5.0.46
  */
 class KerberosAccessRules {
     /**

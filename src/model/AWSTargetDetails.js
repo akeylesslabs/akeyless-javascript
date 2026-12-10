@@ -17,7 +17,7 @@ import AWSGatewayCloudIdentityExternalIdOpt from './AWSGatewayCloudIdentityExter
 /**
  * The AWSTargetDetails model module.
  * @module model/AWSTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class AWSTargetDetails {
     /**
@@ -62,6 +62,9 @@ class AWSTargetDetails {
             }
             if (data.hasOwnProperty('aws_user_name')) {
                 obj['aws_user_name'] = ApiClient.convertToType(data['aws_user_name'], 'String');
+            }
+            if (data.hasOwnProperty('custom_fields')) {
+                obj['custom_fields'] = ApiClient.convertToType(data['custom_fields'], {'String': 'String'});
             }
             if (data.hasOwnProperty('gw_cloud_identity_external_id_opt')) {
                 obj['gw_cloud_identity_external_id_opt'] = AWSGatewayCloudIdentityExternalIdOpt.constructFromObject(data['gw_cloud_identity_external_id_opt']);
@@ -136,6 +139,11 @@ AWSTargetDetails.prototype['aws_session_token'] = undefined;
  * @member {String} aws_user_name
  */
 AWSTargetDetails.prototype['aws_user_name'] = undefined;
+
+/**
+ * @member {Object.<String, String>} custom_fields
+ */
+AWSTargetDetails.prototype['custom_fields'] = undefined;
 
 /**
  * @member {module:model/AWSGatewayCloudIdentityExternalIdOpt} gw_cloud_identity_external_id_opt

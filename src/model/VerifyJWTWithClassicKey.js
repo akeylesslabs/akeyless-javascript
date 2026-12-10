@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The VerifyJWTWithClassicKey model module.
  * @module model/VerifyJWTWithClassicKey
- * @version 5.0.45
+ * @version 5.0.46
  */
 class VerifyJWTWithClassicKey {
     /**

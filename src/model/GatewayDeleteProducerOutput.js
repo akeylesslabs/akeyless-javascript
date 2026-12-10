@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayDeleteProducerOutput model module.
  * @module model/GatewayDeleteProducerOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayDeleteProducerOutput {
     /**

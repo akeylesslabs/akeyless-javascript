@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodUpdateLdap model module.
  * @module model/AuthMethodUpdateLdap
- * @version 5.0.45
+ * @version 5.0.46
  */
 class AuthMethodUpdateLdap {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ConfigureOutput model module.
  * @module model/ConfigureOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class ConfigureOutput {
     /**

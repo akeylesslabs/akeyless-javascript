@@ -7,6 +7,7 @@ Name | Type | Description | Notes
 **ca** | **[Number]** |  | [optional] 
 **clientCert** | **[Number]** |  | [optional] 
 **clientKey** | **[Number]** |  | [optional] 
+**k8sTargetId** | **Number** |  | [optional] 
 **namespace** | **String** |  | [optional] 
 **password** | **String** |  | [optional] 
 **server** | **String** |  | [optional] 

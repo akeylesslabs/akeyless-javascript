@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayCreateProducerCustom model module.
  * @module model/GatewayCreateProducerCustom
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayCreateProducerCustom {
     /**
@@ -208,7 +208,7 @@ GatewayCreateProducerCustom.RequiredProperties = ["create-sync-url", "name", "re
 GatewayCreateProducerCustom.prototype['admin-rotation-interval-days'] = undefined;
 
 /**
- * Enable or disable Agentic Runtime Authority rule enforcement for this item. Mirrors commands.AgenticRulesParams.AraEnabled.
+ * Deprecated, use update-item. Enable or disable Agentic Runtime Authority rule enforcement for this item.
  * @member {Boolean} ara-enabled
  */
 GatewayCreateProducerCustom.prototype['ara-enabled'] = undefined;
@@ -233,19 +233,19 @@ GatewayCreateProducerCustom.prototype['delete_protection'] = undefined;
 GatewayCreateProducerCustom.prototype['enable-admin-rotation'] = false;
 
 /**
- * EnableAra is the documented spelling of AraEnabled; --ara-enabled shipped first and stays as an undocumented alias.
+ * Deprecated, use update-item. Turns Agentic Runtime Authority on or off for this item.
  * @member {Boolean} enable-agentic-runtime-authority
  */
 GatewayCreateProducerCustom.prototype['enable-agentic-runtime-authority'] = undefined;
 
 /**
- * Turns on AI Quorum checks for this item.
+ * Deprecated, use update-item. Turns on AI Quorum checks for this item.
  * @member {Boolean} enable-ai-quorum
  */
 GatewayCreateProducerCustom.prototype['enable-ai-quorum'] = undefined;
 
 /**
- * Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input) Mirrors commands.AgenticRulesParams — kept separate because ResourceDS cannot embed it (different package, different struct layout).
+ * Deprecated, use update-item. Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)
  * @member {Array.<String>} input-rule
  */
 GatewayCreateProducerCustom.prototype['input-rule'] = undefined;
@@ -270,7 +270,7 @@ GatewayCreateProducerCustom.prototype['json'] = false;
 GatewayCreateProducerCustom.prototype['name'] = undefined;
 
 /**
- * Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
+ * Deprecated, use update-item. Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
  * @member {Array.<String>} output-rule
  */
 GatewayCreateProducerCustom.prototype['output-rule'] = undefined;

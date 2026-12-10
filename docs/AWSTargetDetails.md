@@ -9,6 +9,7 @@ Name | Type | Description | Notes
 **awsSecretAccessKey** | **String** |  | [optional] 
 **awsSessionToken** | **String** |  | [optional] 
 **awsUserName** | **String** |  | [optional] 
+**customFields** | **{String: String}** |  | [optional] 
 **gwCloudIdentityExternalIdOpt** | [**AWSGatewayCloudIdentityExternalIdOpt**](AWSGatewayCloudIdentityExternalIdOpt.md) |  | [optional] 
 **useGwCloudIdentity** | **Boolean** |  | [optional] 
 

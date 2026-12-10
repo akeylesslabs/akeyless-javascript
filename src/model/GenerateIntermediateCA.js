@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GenerateIntermediateCA model module.
  * @module model/GenerateIntermediateCA
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GenerateIntermediateCA {
     /**
@@ -86,6 +86,12 @@ class GenerateIntermediateCA {
             if (data.hasOwnProperty('parent-ca-name')) {
                 obj['parent-ca-name'] = ApiClient.convertToType(data['parent-ca-name'], 'String');
             }
+            if (data.hasOwnProperty('scep-azure-target')) {
+                obj['scep-azure-target'] = ApiClient.convertToType(data['scep-azure-target'], 'String');
+            }
+            if (data.hasOwnProperty('scep-challenge-type')) {
+                obj['scep-challenge-type'] = ApiClient.convertToType(data['scep-challenge-type'], 'String');
+            }
             if (data.hasOwnProperty('scep-password')) {
                 obj['scep-password'] = ApiClient.convertToType(data['scep-password'], 'String');
             }
@@ -150,6 +156,14 @@ class GenerateIntermediateCA {
             throw new Error("Expected the field `parent-ca-name` to be a primitive type in the JSON string but got " + data['parent-ca-name']);
         }
         // ensure the json data is a string
+        if (data['scep-azure-target'] && !(typeof data['scep-azure-target'] === 'string' || data['scep-azure-target'] instanceof String)) {
+            throw new Error("Expected the field `scep-azure-target` to be a primitive type in the JSON string but got " + data['scep-azure-target']);
+        }
+        // ensure the json data is a string
+        if (data['scep-challenge-type'] && !(typeof data['scep-challenge-type'] === 'string' || data['scep-challenge-type'] instanceof String)) {
+            throw new Error("Expected the field `scep-challenge-type` to be a primitive type in the JSON string but got " + data['scep-challenge-type']);
+        }
+        // ensure the json data is a string
         if (data['scep-password'] && !(typeof data['scep-password'] === 'string' || data['scep-password'] instanceof String)) {
             throw new Error("Expected the field `scep-password` to be a primitive type in the JSON string but got " + data['scep-password']);
         }
@@ -198,13 +212,13 @@ GenerateIntermediateCA.prototype['common-name'] = undefined;
 GenerateIntermediateCA.prototype['delete_protection'] = undefined;
 
 /**
- * Destination path for SCEP-issued leaf certificates. Not derived from the CA certificate item path.
+ * Optional destination path, used only when SCEP is provisioned, for certificates issued by the new issuer through regular PKI issuance. SCEP-issued certificates are never stored. Not derived from the CA certificate item path.
  * @member {String} destination-path
  */
 GenerateIntermediateCA.prototype['destination-path'] = undefined;
 
 /**
- * Enable the fixed SCEP Stage 1 profile
+ * Enable SCEP issuance for static or dynamic challenge type
  * @member {Boolean} enable-scep
  */
 GenerateIntermediateCA.prototype['enable-scep'] = undefined;
@@ -243,7 +257,19 @@ GenerateIntermediateCA.prototype['name'] = undefined;
 GenerateIntermediateCA.prototype['parent-ca-name'] = undefined;
 
 /**
- * SCEP static challenge password. Request-only; never returned
+ * Existing Azure target to associate for dynamic SCEP mode
+ * @member {String} scep-azure-target
+ */
+GenerateIntermediateCA.prototype['scep-azure-target'] = undefined;
+
+/**
+ * SCEP challenge type. Supported values: static and dynamic
+ * @member {String} scep-challenge-type
+ */
+GenerateIntermediateCA.prototype['scep-challenge-type'] = undefined;
+
+/**
+ * SCEP static challenge password. Request-only; never returned. Not allowed for intune.
  * @member {String} scep-password
  */
 GenerateIntermediateCA.prototype['scep-password'] = undefined;

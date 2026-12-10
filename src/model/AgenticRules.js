@@ -12,12 +12,13 @@
  */
 
 import ApiClient from '../ApiClient';
+import ARAAllowedHosts from './ARAAllowedHosts';
 import AgenticRule from './AgenticRule';
 
 /**
  * The AgenticRules model module.
  * @module model/AgenticRules
- * @version 5.0.45
+ * @version 5.0.46
  */
 class AgenticRules {
     /**
@@ -48,6 +49,9 @@ class AgenticRules {
         if (data) {
             obj = obj || new AgenticRules();
 
+            if (data.hasOwnProperty('allowed_hosts')) {
+                obj['allowed_hosts'] = ARAAllowedHosts.constructFromObject(data['allowed_hosts']);
+            }
             if (data.hasOwnProperty('enabled')) {
                 obj['enabled'] = ApiClient.convertToType(data['enabled'], 'Boolean');
             }
@@ -70,6 +74,10 @@ class AgenticRules {
      * @return {boolean} to indicate whether the JSON data is valid with respect to <code>AgenticRules</code>.
      */
     static validateJSON(data) {
+        // validate the optional field `allowed_hosts`
+        if (data['allowed_hosts']) { // data not null
+          ARAAllowedHosts.validateJSON(data['allowed_hosts']);
+        }
         if (data['input_rules']) { // data not null
             // ensure the json data is an array
             if (!Array.isArray(data['input_rules'])) {
@@ -98,6 +106,11 @@ class AgenticRules {
 }
 
 
+
+/**
+ * @member {module:model/ARAAllowedHosts} allowed_hosts
+ */
+AgenticRules.prototype['allowed_hosts'] = undefined;
 
 /**
  * Enabled is a pointer so rules persisted before this field existed (nil) keep enforcing, rather than silently switching off.

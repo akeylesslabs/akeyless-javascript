@@ -18,7 +18,7 @@ import Name from './Name';
 /**
  * The CertificateInfo model module.
  * @module model/CertificateInfo
- * @version 5.0.45
+ * @version 5.0.46
  */
 class CertificateInfo {
     /**

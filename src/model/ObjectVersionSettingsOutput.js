@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ObjectVersionSettingsOutput model module.
  * @module model/ObjectVersionSettingsOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class ObjectVersionSettingsOutput {
     /**

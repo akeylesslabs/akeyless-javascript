@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateUSC model module.
  * @module model/CreateUSC
- * @version 5.0.45
+ * @version 5.0.46
  */
 class CreateUSC {
     /**

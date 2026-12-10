@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayCreateProducerDockerhub model module.
  * @module model/GatewayCreateProducerDockerhub
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayCreateProducerDockerhub {
     /**
@@ -187,7 +187,7 @@ class GatewayCreateProducerDockerhub {
 GatewayCreateProducerDockerhub.RequiredProperties = ["name"];
 
 /**
- * Enable or disable Agentic Runtime Authority rule enforcement for this item. Mirrors commands.AgenticRulesParams.AraEnabled.
+ * Deprecated, use update-item. Enable or disable Agentic Runtime Authority rule enforcement for this item.
  * @member {Boolean} ara-enabled
  */
 GatewayCreateProducerDockerhub.prototype['ara-enabled'] = undefined;
@@ -217,19 +217,19 @@ GatewayCreateProducerDockerhub.prototype['dockerhub-token-scopes'] = undefined;
 GatewayCreateProducerDockerhub.prototype['dockerhub-username'] = undefined;
 
 /**
- * EnableAra is the documented spelling of AraEnabled; --ara-enabled shipped first and stays as an undocumented alias.
+ * Deprecated, use update-item. Turns Agentic Runtime Authority on or off for this item.
  * @member {Boolean} enable-agentic-runtime-authority
  */
 GatewayCreateProducerDockerhub.prototype['enable-agentic-runtime-authority'] = undefined;
 
 /**
- * Turns on AI Quorum checks for this item.
+ * Deprecated, use update-item. Turns on AI Quorum checks for this item.
  * @member {Boolean} enable-ai-quorum
  */
 GatewayCreateProducerDockerhub.prototype['enable-ai-quorum'] = undefined;
 
 /**
- * Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input) Mirrors commands.AgenticRulesParams — kept separate because ResourceDS cannot embed it (different package, different struct layout).
+ * Deprecated, use update-item. Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)
  * @member {Array.<String>} input-rule
  */
 GatewayCreateProducerDockerhub.prototype['input-rule'] = undefined;
@@ -254,7 +254,7 @@ GatewayCreateProducerDockerhub.prototype['json'] = false;
 GatewayCreateProducerDockerhub.prototype['name'] = undefined;
 
 /**
- * Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
+ * Deprecated, use update-item. Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
  * @member {Array.<String>} output-rule
  */
 GatewayCreateProducerDockerhub.prototype['output-rule'] = undefined;

@@ -2,7 +2,9 @@
 .gitignore
 .travis.yml
 README.md
+docs/AIConnectorOutput.md
 docs/APIKeyAccessRules.md
+docs/ARAAllowedHosts.md
 docs/AWSGatewayCloudIdentityExternalIdOpt.md
 docs/AWSIAMAccessRules.md
 docs/AWSPayload.md
@@ -28,6 +30,9 @@ docs/AdminsConfigPart.md
 docs/AerospikeTargetDetails.md
 docs/AgenticRule.md
 docs/AgenticRules.md
+docs/AiConnectorAdd.md
+docs/AiConnectorList.md
+docs/AiConnectorRemove.md
 docs/AiInsightsConfigPart.md
 docs/AiInsightsSetting.md
 docs/AiModelEntry.md
@@ -661,6 +666,7 @@ docs/GenerateCsr.md
 docs/GenerateCsrOutput.md
 docs/GenerateIntermediateCA.md
 docs/GenerateIntermediateCAOutput.md
+docs/GenericACMETargetDetails.md
 docs/GetAccountSettings.md
 docs/GetAccountSettingsCommandOutput.md
 docs/GetAnalyticsData.md
@@ -862,6 +868,7 @@ docs/OktaTargetDetails.md
 docs/OnePasswordMigration.md
 docs/OnePasswordPayload.md
 docs/OpenAITargetDetails.md
+docs/OracleStandbyDetails.md
 docs/PKICertificateIssueDetails.md
 docs/PasswordBreachInfo.md
 docs/PasswordExpirationInfo.md
@@ -1061,6 +1068,7 @@ docs/TargetCreateEks.md
 docs/TargetCreateF5BigIp.md
 docs/TargetCreateGcp.md
 docs/TargetCreateGemini.md
+docs/TargetCreateGenericACME.md
 docs/TargetCreateGithub.md
 docs/TargetCreateGitlab.md
 docs/TargetCreateGke.md
@@ -1114,6 +1122,7 @@ docs/TargetUpdateEks.md
 docs/TargetUpdateF5BigIp.md
 docs/TargetUpdateGcp.md
 docs/TargetUpdateGemini.md
+docs/TargetUpdateGenericACME.md
 docs/TargetUpdateGithub.md
 docs/TargetUpdateGitlab.md
 docs/TargetUpdateGke.md
@@ -1313,7 +1322,9 @@ package.json
 src/ApiClient.js
 src/api/V2Api.js
 src/index.js
+src/model/AIConnectorOutput.js
 src/model/APIKeyAccessRules.js
+src/model/ARAAllowedHosts.js
 src/model/AWSGatewayCloudIdentityExternalIdOpt.js
 src/model/AWSIAMAccessRules.js
 src/model/AWSPayload.js
@@ -1339,6 +1350,9 @@ src/model/AdminsConfigPart.js
 src/model/AerospikeTargetDetails.js
 src/model/AgenticRule.js
 src/model/AgenticRules.js
+src/model/AiConnectorAdd.js
+src/model/AiConnectorList.js
+src/model/AiConnectorRemove.js
 src/model/AiInsightsConfigPart.js
 src/model/AiInsightsSetting.js
 src/model/AiModelEntry.js
@@ -1972,6 +1986,7 @@ src/model/GenerateCsr.js
 src/model/GenerateCsrOutput.js
 src/model/GenerateIntermediateCA.js
 src/model/GenerateIntermediateCAOutput.js
+src/model/GenericACMETargetDetails.js
 src/model/GetAccountSettings.js
 src/model/GetAccountSettingsCommandOutput.js
 src/model/GetAnalyticsData.js
@@ -2173,6 +2188,7 @@ src/model/OktaTargetDetails.js
 src/model/OnePasswordMigration.js
 src/model/OnePasswordPayload.js
 src/model/OpenAITargetDetails.js
+src/model/OracleStandbyDetails.js
 src/model/PKICertificateIssueDetails.js
 src/model/PasswordBreachInfo.js
 src/model/PasswordExpirationInfo.js
@@ -2372,6 +2388,7 @@ src/model/TargetCreateEks.js
 src/model/TargetCreateF5BigIp.js
 src/model/TargetCreateGcp.js
 src/model/TargetCreateGemini.js
+src/model/TargetCreateGenericACME.js
 src/model/TargetCreateGithub.js
 src/model/TargetCreateGitlab.js
 src/model/TargetCreateGke.js
@@ -2425,6 +2442,7 @@ src/model/TargetUpdateEks.js
 src/model/TargetUpdateF5BigIp.js
 src/model/TargetUpdateGcp.js
 src/model/TargetUpdateGemini.js
+src/model/TargetUpdateGenericACME.js
 src/model/TargetUpdateGithub.js
 src/model/TargetUpdateGitlab.js
 src/model/TargetUpdateGke.js
@@ -2617,3 +2635,12 @@ src/model/WindowsService.js
 src/model/WindowsServiceAttributes.js
 src/model/WindowsTargetDetails.js
 src/model/ZeroSSLTargetDetails.js
+test/model/AIConnectorOutput.spec.js
+test/model/ARAAllowedHosts.spec.js
+test/model/AiConnectorAdd.spec.js
+test/model/AiConnectorList.spec.js
+test/model/AiConnectorRemove.spec.js
+test/model/GenericACMETargetDetails.spec.js
+test/model/OracleStandbyDetails.spec.js
+test/model/TargetCreateGenericACME.spec.js
+test/model/TargetUpdateGenericACME.spec.js

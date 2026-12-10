@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The HashiVaultTargetDetails model module.
  * @module model/HashiVaultTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class HashiVaultTargetDetails {
     /**
@@ -48,6 +48,9 @@ class HashiVaultTargetDetails {
         if (data) {
             obj = obj || new HashiVaultTargetDetails();
 
+            if (data.hasOwnProperty('custom_fields')) {
+                obj['custom_fields'] = ApiClient.convertToType(data['custom_fields'], {'String': 'String'});
+            }
             if (data.hasOwnProperty('vault_namespaces')) {
                 obj['vault_namespaces'] = ApiClient.convertToType(data['vault_namespaces'], 'String');
             }
@@ -87,6 +90,11 @@ class HashiVaultTargetDetails {
 }
 
 
+
+/**
+ * @member {Object.<String, String>} custom_fields
+ */
+HashiVaultTargetDetails.prototype['custom_fields'] = undefined;
 
 /**
  * @member {String} vault_namespaces

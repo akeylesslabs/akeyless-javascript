@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateLdap model module.
  * @module model/TargetUpdateLdap
- * @version 5.0.45
+ * @version 5.0.46
  */
 class TargetUpdateLdap {
     /**
@@ -62,6 +62,9 @@ class TargetUpdateLdap {
             }
             if (data.hasOwnProperty('bind-dn-password')) {
                 obj['bind-dn-password'] = ApiClient.convertToType(data['bind-dn-password'], 'String');
+            }
+            if (data.hasOwnProperty('custom-field')) {
+                obj['custom-field'] = ApiClient.convertToType(data['custom-field'], {'String': 'String'});
             }
             if (data.hasOwnProperty('delete_protection')) {
                 obj['delete_protection'] = ApiClient.convertToType(data['delete_protection'], 'String');
@@ -229,6 +232,12 @@ TargetUpdateLdap.prototype['bind-dn'] = undefined;
  * @member {String} bind-dn-password
  */
 TargetUpdateLdap.prototype['bind-dn-password'] = undefined;
+
+/**
+ * Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2
+ * @member {Object.<String, String>} custom-field
+ */
+TargetUpdateLdap.prototype['custom-field'] = undefined;
 
 /**
  * Protection from accidental deletion of this object [true/false]

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AccountCustomFieldUpdate model module.
  * @module model/AccountCustomFieldUpdate
- * @version 5.0.45
+ * @version 5.0.46
  */
 class AccountCustomFieldUpdate {
     /**

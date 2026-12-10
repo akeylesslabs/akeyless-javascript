@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GCPPayload model module.
  * @module model/GCPPayload
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GCPPayload {
     /**
@@ -49,6 +49,9 @@ class GCPPayload {
 
             if (data.hasOwnProperty('gcp_credentials_json')) {
                 obj['gcp_credentials_json'] = ApiClient.convertToType(data['gcp_credentials_json'], 'String');
+            }
+            if (data.hasOwnProperty('gcp_target_id')) {
+                obj['gcp_target_id'] = ApiClient.convertToType(data['gcp_target_id'], 'Number');
             }
             if (data.hasOwnProperty('project_id')) {
                 obj['project_id'] = ApiClient.convertToType(data['project_id'], 'String');
@@ -87,6 +90,11 @@ class GCPPayload {
  * @member {String} gcp_credentials_json
  */
 GCPPayload.prototype['gcp_credentials_json'] = undefined;
+
+/**
+ * @member {Number} gcp_target_id
+ */
+GCPPayload.prototype['gcp_target_id'] = undefined;
 
 /**
  * @member {String} project_id

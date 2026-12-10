@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateRemoteAccess model module.
  * @module model/GatewayUpdateRemoteAccess
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayUpdateRemoteAccess {
     /**
@@ -56,11 +56,29 @@ class GatewayUpdateRemoteAccess {
         if (data) {
             obj = obj || new GatewayUpdateRemoteAccess();
 
+            if (data.hasOwnProperty('allow-agent-forwarding')) {
+                obj['allow-agent-forwarding'] = ApiClient.convertToType(data['allow-agent-forwarding'], 'String');
+            }
+            if (data.hasOwnProperty('allow-port-forwarding')) {
+                obj['allow-port-forwarding'] = ApiClient.convertToType(data['allow-port-forwarding'], 'String');
+            }
+            if (data.hasOwnProperty('allowed-access-ids')) {
+                obj['allowed-access-ids'] = ApiClient.convertToType(data['allowed-access-ids'], ['String']);
+            }
             if (data.hasOwnProperty('allowed-ssh-url')) {
                 obj['allowed-ssh-url'] = ApiClient.convertToType(data['allowed-ssh-url'], 'String');
             }
             if (data.hasOwnProperty('allowed-urls')) {
                 obj['allowed-urls'] = ApiClient.convertToType(data['allowed-urls'], 'String');
+            }
+            if (data.hasOwnProperty('blocked-access-ids')) {
+                obj['blocked-access-ids'] = ApiClient.convertToType(data['blocked-access-ids'], ['String']);
+            }
+            if (data.hasOwnProperty('capture-keystrokes')) {
+                obj['capture-keystrokes'] = ApiClient.convertToType(data['capture-keystrokes'], 'String');
+            }
+            if (data.hasOwnProperty('capture-output')) {
+                obj['capture-output'] = ApiClient.convertToType(data['capture-output'], 'String');
             }
             if (data.hasOwnProperty('default-session-ttl-minutes')) {
                 obj['default-session-ttl-minutes'] = ApiClient.convertToType(data['default-session-ttl-minutes'], 'String');
@@ -79,6 +97,12 @@ class GatewayUpdateRemoteAccess {
             }
             if (data.hasOwnProperty('legacy-ssh-algorithm')) {
                 obj['legacy-ssh-algorithm'] = ApiClient.convertToType(data['legacy-ssh-algorithm'], 'String');
+            }
+            if (data.hasOwnProperty('mask-patterns')) {
+                obj['mask-patterns'] = ApiClient.convertToType(data['mask-patterns'], ['String']);
+            }
+            if (data.hasOwnProperty('mask-secrets')) {
+                obj['mask-secrets'] = ApiClient.convertToType(data['mask-secrets'], 'String');
             }
             if (data.hasOwnProperty('rdp-target-configuration')) {
                 obj['rdp-target-configuration'] = ApiClient.convertToType(data['rdp-target-configuration'], 'String');
@@ -103,12 +127,36 @@ class GatewayUpdateRemoteAccess {
      */
     static validateJSON(data) {
         // ensure the json data is a string
+        if (data['allow-agent-forwarding'] && !(typeof data['allow-agent-forwarding'] === 'string' || data['allow-agent-forwarding'] instanceof String)) {
+            throw new Error("Expected the field `allow-agent-forwarding` to be a primitive type in the JSON string but got " + data['allow-agent-forwarding']);
+        }
+        // ensure the json data is a string
+        if (data['allow-port-forwarding'] && !(typeof data['allow-port-forwarding'] === 'string' || data['allow-port-forwarding'] instanceof String)) {
+            throw new Error("Expected the field `allow-port-forwarding` to be a primitive type in the JSON string but got " + data['allow-port-forwarding']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['allowed-access-ids'])) {
+            throw new Error("Expected the field `allowed-access-ids` to be an array in the JSON data but got " + data['allowed-access-ids']);
+        }
+        // ensure the json data is a string
         if (data['allowed-ssh-url'] && !(typeof data['allowed-ssh-url'] === 'string' || data['allowed-ssh-url'] instanceof String)) {
             throw new Error("Expected the field `allowed-ssh-url` to be a primitive type in the JSON string but got " + data['allowed-ssh-url']);
         }
         // ensure the json data is a string
         if (data['allowed-urls'] && !(typeof data['allowed-urls'] === 'string' || data['allowed-urls'] instanceof String)) {
             throw new Error("Expected the field `allowed-urls` to be a primitive type in the JSON string but got " + data['allowed-urls']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['blocked-access-ids'])) {
+            throw new Error("Expected the field `blocked-access-ids` to be an array in the JSON data but got " + data['blocked-access-ids']);
+        }
+        // ensure the json data is a string
+        if (data['capture-keystrokes'] && !(typeof data['capture-keystrokes'] === 'string' || data['capture-keystrokes'] instanceof String)) {
+            throw new Error("Expected the field `capture-keystrokes` to be a primitive type in the JSON string but got " + data['capture-keystrokes']);
+        }
+        // ensure the json data is a string
+        if (data['capture-output'] && !(typeof data['capture-output'] === 'string' || data['capture-output'] instanceof String)) {
+            throw new Error("Expected the field `capture-output` to be a primitive type in the JSON string but got " + data['capture-output']);
         }
         // ensure the json data is a string
         if (data['default-session-ttl-minutes'] && !(typeof data['default-session-ttl-minutes'] === 'string' || data['default-session-ttl-minutes'] instanceof String)) {
@@ -129,6 +177,14 @@ class GatewayUpdateRemoteAccess {
         // ensure the json data is a string
         if (data['legacy-ssh-algorithm'] && !(typeof data['legacy-ssh-algorithm'] === 'string' || data['legacy-ssh-algorithm'] instanceof String)) {
             throw new Error("Expected the field `legacy-ssh-algorithm` to be a primitive type in the JSON string but got " + data['legacy-ssh-algorithm']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['mask-patterns'])) {
+            throw new Error("Expected the field `mask-patterns` to be an array in the JSON data but got " + data['mask-patterns']);
+        }
+        // ensure the json data is a string
+        if (data['mask-secrets'] && !(typeof data['mask-secrets'] === 'string' || data['mask-secrets'] instanceof String)) {
+            throw new Error("Expected the field `mask-secrets` to be a primitive type in the JSON string but got " + data['mask-secrets']);
         }
         // ensure the json data is a string
         if (data['rdp-target-configuration'] && !(typeof data['rdp-target-configuration'] === 'string' || data['rdp-target-configuration'] instanceof String)) {
@@ -156,6 +212,24 @@ class GatewayUpdateRemoteAccess {
 
 
 /**
+ * Allow SSH agent forwarding through the bastion, so a session can hop on to further hosts [true/false]
+ * @member {String} allow-agent-forwarding
+ */
+GatewayUpdateRemoteAccess.prototype['allow-agent-forwarding'] = undefined;
+
+/**
+ * Allow SSH port forwarding through the bastion [true/false]
+ * @member {String} allow-port-forwarding
+ */
+GatewayUpdateRemoteAccess.prototype['allow-port-forwarding'] = undefined;
+
+/**
+ * Access ID allowed to open Remote Access sessions. Repeat the flag to list several. When the list is not empty, only the listed access IDs can connect. Pass an empty value to clear the list
+ * @member {Array.<String>} allowed-access-ids
+ */
+GatewayUpdateRemoteAccess.prototype['allowed-access-ids'] = undefined;
+
+/**
  * Specify a valid SSH-URL to tunnel to SSH session
  * @member {String} allowed-ssh-url
  * @default 'use-existing'
@@ -168,6 +242,24 @@ GatewayUpdateRemoteAccess.prototype['allowed-ssh-url'] = 'use-existing';
  * @default 'use-existing'
  */
 GatewayUpdateRemoteAccess.prototype['allowed-urls'] = 'use-existing';
+
+/**
+ * Access ID refused Remote Access sessions, even when allowed. Repeat the flag to list several. Pass an empty value to clear the list
+ * @member {Array.<String>} blocked-access-ids
+ */
+GatewayUpdateRemoteAccess.prototype['blocked-access-ids'] = undefined;
+
+/**
+ * Record every keystroke exactly as entered in SSH session logs, including input typed at hidden prompts such as password prompts [true/false]
+ * @member {String} capture-keystrokes
+ */
+GatewayUpdateRemoteAccess.prototype['capture-keystrokes'] = undefined;
+
+/**
+ * Include the target's terminal output in SSH session logs. When set to false, only executed commands are recorded [true/false]
+ * @member {String} capture-output
+ */
+GatewayUpdateRemoteAccess.prototype['capture-output'] = undefined;
 
 /**
  * Default session TTL in minutes
@@ -208,6 +300,18 @@ GatewayUpdateRemoteAccess.prototype['keyboard-layout'] = 'use-existing';
  * @member {String} legacy-ssh-algorithm
  */
 GatewayUpdateRemoteAccess.prototype['legacy-ssh-algorithm'] = undefined;
+
+/**
+ * An additional RE2 regular expression for redacting values from SSH session logs. Repeat the flag to add more patterns, or pass an empty value to remove all custom patterns
+ * @member {Array.<String>} mask-patterns
+ */
+GatewayUpdateRemoteAccess.prototype['mask-patterns'] = undefined;
+
+/**
+ * Redact values that match known secret formats in SSH session logs, replacing them with [masked] [true/false]
+ * @member {String} mask-secrets
+ */
+GatewayUpdateRemoteAccess.prototype['mask-secrets'] = undefined;
 
 /**
  * Specify the usernameSubClaim that exists inside the IDP JWT, e.g. email

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateTargetItemAssocOutput model module.
  * @module model/CreateTargetItemAssocOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class CreateTargetItemAssocOutput {
     /**

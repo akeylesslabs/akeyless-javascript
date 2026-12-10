@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The KmipListClients model module.
  * @module model/KmipListClients
- * @version 5.0.45
+ * @version 5.0.46
  */
 class KmipListClients {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretUpdateAws model module.
  * @module model/RotatedSecretUpdateAws
- * @version 5.0.45
+ * @version 5.0.46
  */
 class RotatedSecretUpdateAws {
     /**
@@ -73,6 +73,9 @@ class RotatedSecretUpdateAws {
             }
             if (data.hasOwnProperty('aws-region')) {
                 obj['aws-region'] = ApiClient.convertToType(data['aws-region'], 'String');
+            }
+            if (data.hasOwnProperty('custom-field')) {
+                obj['custom-field'] = ApiClient.convertToType(data['custom-field'], {'String': 'String'});
             }
             if (data.hasOwnProperty('delete_protection')) {
                 obj['delete_protection'] = ApiClient.convertToType(data['delete_protection'], 'String');
@@ -383,7 +386,7 @@ RotatedSecretUpdateAws.prototype['api-id'] = undefined;
 RotatedSecretUpdateAws.prototype['api-key'] = undefined;
 
 /**
- * Enable or disable Agentic Runtime Authority rule enforcement for this item. When false, user-defined input/output rules are stored but not enforced; the base security validation still runs.  AraEnabled is tri-state (nil/true/false), not a plain bool: it self-encodes its wire value (see akl.OptionalBool) so an explicit false survives the curl-proxy relay instead of being dropped like a default-false bool flag.
+ * Deprecated, use update-item. Enable or disable Agentic Runtime Authority rule enforcement for this item.
  * @member {Boolean} ara-enabled
  */
 RotatedSecretUpdateAws.prototype['ara-enabled'] = undefined;
@@ -408,6 +411,12 @@ RotatedSecretUpdateAws.prototype['auto-rotate'] = undefined;
 RotatedSecretUpdateAws.prototype['aws-region'] = 'us-east-2';
 
 /**
+ * Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2
+ * @member {Object.<String, String>} custom-field
+ */
+RotatedSecretUpdateAws.prototype['custom-field'] = undefined;
+
+/**
  * Protection from accidental deletion of this object [true/false]
  * @member {String} delete_protection
  */
@@ -421,13 +430,13 @@ RotatedSecretUpdateAws.prototype['delete_protection'] = undefined;
 RotatedSecretUpdateAws.prototype['description'] = 'default_metadata';
 
 /**
- * EnableAra is the documented spelling of AraEnabled. Both set the same field; --ara-enabled shipped first and stays as an undocumented alias so existing scripts and the Terraform provider keep working.
+ * Deprecated, use update-item. Turns Agentic Runtime Authority on or off for this item.
  * @member {Boolean} enable-agentic-runtime-authority
  */
 RotatedSecretUpdateAws.prototype['enable-agentic-runtime-authority'] = undefined;
 
 /**
- * Turns on AI Quorum checks for this item.
+ * Deprecated, use update-item. Turns on AI Quorum checks for this item.
  * @member {Boolean} enable-ai-quorum
  */
 RotatedSecretUpdateAws.prototype['enable-ai-quorum'] = undefined;
@@ -457,7 +466,7 @@ RotatedSecretUpdateAws.prototype['grace-rotation-interval'] = undefined;
 RotatedSecretUpdateAws.prototype['grace-rotation-timing'] = undefined;
 
 /**
- * Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)
+ * Deprecated, use update-item. Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)
  * @member {Array.<String>} input-rule
  */
 RotatedSecretUpdateAws.prototype['input-rule'] = undefined;
@@ -523,7 +532,7 @@ RotatedSecretUpdateAws.prototype['name'] = undefined;
 RotatedSecretUpdateAws.prototype['new-name'] = undefined;
 
 /**
- * Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
+ * Deprecated, use update-item. Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
  * @member {Array.<String>} output-rule
  */
 RotatedSecretUpdateAws.prototype['output-rule'] = undefined;
@@ -541,7 +550,7 @@ RotatedSecretUpdateAws.prototype['password-length'] = undefined;
 RotatedSecretUpdateAws.prototype['rm-tag'] = undefined;
 
 /**
- * StringOrBool accepts JSON strings, booleans, and numbers for backward compatibility with older SDK versions that send boolean values for rotate-after-disconnect.
+ * Rotate after SRA session ends [false/true/0 (immediate) or minutes to delay]
  * @member {String} rotate-after-disconnect
  */
 RotatedSecretUpdateAws.prototype['rotate-after-disconnect'] = undefined;

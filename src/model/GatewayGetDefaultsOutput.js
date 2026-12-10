@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayGetDefaultsOutput model module.
  * @module model/GatewayGetDefaultsOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayGetDefaultsOutput {
     /**

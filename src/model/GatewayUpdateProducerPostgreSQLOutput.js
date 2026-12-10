@@ -17,7 +17,7 @@ import DSProducerDetails from './DSProducerDetails';
 /**
  * The GatewayUpdateProducerPostgreSQLOutput model module.
  * @module model/GatewayUpdateProducerPostgreSQLOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayUpdateProducerPostgreSQLOutput {
     /**

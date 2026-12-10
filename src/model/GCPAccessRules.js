@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GCPAccessRules model module.
  * @module model/GCPAccessRules
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GCPAccessRules {
     /**

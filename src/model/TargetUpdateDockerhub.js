@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateDockerhub model module.
  * @module model/TargetUpdateDockerhub
- * @version 5.0.45
+ * @version 5.0.46
  */
 class TargetUpdateDockerhub {
     /**
@@ -50,6 +50,9 @@ class TargetUpdateDockerhub {
         if (data) {
             obj = obj || new TargetUpdateDockerhub();
 
+            if (data.hasOwnProperty('custom-field')) {
+                obj['custom-field'] = ApiClient.convertToType(data['custom-field'], {'String': 'String'});
+            }
             if (data.hasOwnProperty('delete_protection')) {
                 obj['delete_protection'] = ApiClient.convertToType(data['delete_protection'], 'String');
             }
@@ -175,6 +178,12 @@ class TargetUpdateDockerhub {
 }
 
 TargetUpdateDockerhub.RequiredProperties = ["name"];
+
+/**
+ * Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2
+ * @member {Object.<String, String>} custom-field
+ */
+TargetUpdateDockerhub.prototype['custom-field'] = undefined;
 
 /**
  * Protection from accidental deletion of this object [true/false]

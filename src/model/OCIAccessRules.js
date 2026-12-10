@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The OCIAccessRules model module.
  * @module model/OCIAccessRules
- * @version 5.0.45
+ * @version 5.0.46
  */
 class OCIAccessRules {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateAzureTargetOutput model module.
  * @module model/CreateAzureTargetOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class CreateAzureTargetOutput {
     /**

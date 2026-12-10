@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The KMIPCA model module.
  * @module model/KMIPCA
- * @version 5.0.45
+ * @version 5.0.46
  */
 class KMIPCA {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The SharingPolicyInfo model module.
  * @module model/SharingPolicyInfo
- * @version 5.0.45
+ * @version 5.0.46
  */
 class SharingPolicyInfo {
     /**

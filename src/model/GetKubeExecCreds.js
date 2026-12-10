@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GetKubeExecCreds model module.
  * @module model/GetKubeExecCreds
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GetKubeExecCreds {
     /**

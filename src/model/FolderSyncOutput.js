@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The FolderSyncOutput model module.
  * @module model/FolderSyncOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class FolderSyncOutput {
     /**

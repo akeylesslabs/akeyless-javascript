@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The EncryptOutput model module.
  * @module model/EncryptOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class EncryptOutput {
     /**

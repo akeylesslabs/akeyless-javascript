@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The EncryptGPGOutput model module.
  * @module model/EncryptGPGOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class EncryptGPGOutput {
     /**

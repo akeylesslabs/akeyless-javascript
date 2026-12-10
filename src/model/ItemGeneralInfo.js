@@ -32,7 +32,7 @@ import TokenizerInfo from './TokenizerInfo';
 /**
  * The ItemGeneralInfo model module.
  * @module model/ItemGeneralInfo
- * @version 5.0.45
+ * @version 5.0.46
  */
 class ItemGeneralInfo {
     /**
@@ -65,6 +65,9 @@ class ItemGeneralInfo {
 
             if (data.hasOwnProperty('agentic_rules')) {
                 obj['agentic_rules'] = AgenticRules.constructFromObject(data['agentic_rules']);
+            }
+            if (data.hasOwnProperty('ai_connector')) {
+                obj['ai_connector'] = ApiClient.convertToType(data['ai_connector'], 'Boolean');
             }
             if (data.hasOwnProperty('cert_issue_details')) {
                 obj['cert_issue_details'] = CertificateIssueInfo.constructFromObject(data['cert_issue_details']);
@@ -243,6 +246,11 @@ class ItemGeneralInfo {
  * @member {module:model/AgenticRules} agentic_rules
  */
 ItemGeneralInfo.prototype['agentic_rules'] = undefined;
+
+/**
+ * @member {Boolean} ai_connector
+ */
+ItemGeneralInfo.prototype['ai_connector'] = undefined;
 
 /**
  * @member {module:model/CertificateIssueInfo} cert_issue_details

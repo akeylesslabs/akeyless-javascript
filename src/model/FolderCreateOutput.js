@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The FolderCreateOutput model module.
  * @module model/FolderCreateOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class FolderCreateOutput {
     /**

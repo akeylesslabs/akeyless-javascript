@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The K8SPayload model module.
  * @module model/K8SPayload
- * @version 5.0.45
+ * @version 5.0.46
  */
 class K8SPayload {
     /**
@@ -55,6 +55,9 @@ class K8SPayload {
             }
             if (data.hasOwnProperty('client_key')) {
                 obj['client_key'] = ApiClient.convertToType(data['client_key'], ['Number']);
+            }
+            if (data.hasOwnProperty('k8s_target_id')) {
+                obj['k8s_target_id'] = ApiClient.convertToType(data['k8s_target_id'], 'Number');
             }
             if (data.hasOwnProperty('namespace')) {
                 obj['namespace'] = ApiClient.convertToType(data['namespace'], 'String');
@@ -139,6 +142,11 @@ K8SPayload.prototype['client_cert'] = undefined;
  * @member {Array.<Number>} client_key
  */
 K8SPayload.prototype['client_key'] = undefined;
+
+/**
+ * @member {Number} k8s_target_id
+ */
+K8SPayload.prototype['k8s_target_id'] = undefined;
 
 /**
  * @member {String} namespace

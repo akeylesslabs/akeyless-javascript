@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretProvisionDelete model module.
  * @module model/RotatedSecretProvisionDelete
- * @version 5.0.45
+ * @version 5.0.46
  */
 class RotatedSecretProvisionDelete {
     /**

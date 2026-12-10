@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The PasswordExpirationInfo model module.
  * @module model/PasswordExpirationInfo
- * @version 5.0.45
+ * @version 5.0.46
  */
 class PasswordExpirationInfo {
     /**

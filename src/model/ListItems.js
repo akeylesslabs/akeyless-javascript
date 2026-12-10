@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ListItems model module.
  * @module model/ListItems
- * @version 5.0.45
+ * @version 5.0.46
  */
 class ListItems {
     /**
@@ -35,6 +35,7 @@ class ListItems {
      */
     static initialize(obj) { 
         obj['accessibility'] = 'regular';
+        obj['ai-connector-only'] = false;
         obj['ara-only'] = false;
         obj['auto-pagination'] = 'enabled';
         obj['current-folder'] = false;
@@ -58,6 +59,9 @@ class ListItems {
             }
             if (data.hasOwnProperty('advanced-filter')) {
                 obj['advanced-filter'] = ApiClient.convertToType(data['advanced-filter'], 'String');
+            }
+            if (data.hasOwnProperty('ai-connector-only')) {
+                obj['ai-connector-only'] = ApiClient.convertToType(data['ai-connector-only'], 'Boolean');
             }
             if (data.hasOwnProperty('ara-only')) {
                 obj['ara-only'] = ApiClient.convertToType(data['ara-only'], 'Boolean');
@@ -181,7 +185,14 @@ ListItems.prototype['accessibility'] = 'regular';
 ListItems.prototype['advanced-filter'] = undefined;
 
 /**
- * Filter by items with ARA functionality enabled
+ * Filter by items that are AI connectors. Folders under the path are still listed. An older gateway or SaaS ignores it and returns the unfiltered list, which --minimal-view cannot reveal because it omits the marker.
+ * @member {Boolean} ai-connector-only
+ * @default false
+ */
+ListItems.prototype['ai-connector-only'] = false;
+
+/**
+ * Filter by AI connectors that an ARA rule lets the caller use
  * @member {Boolean} ara-only
  * @default false
  */
@@ -246,6 +257,7 @@ ListItems.prototype['path'] = undefined;
 ListItems.prototype['sra-only'] = false;
 
 /**
+ * The item sub types to filter by: generic, password, file, a dynamic secret type (e.g. aws, mysql) or a rotated secret target type. Items match when any value matches. A rotated secret on a linked target matches linked, not its parent target type.
  * @member {Array.<String>} sub-types
  */
 ListItems.prototype['sub-types'] = undefined;

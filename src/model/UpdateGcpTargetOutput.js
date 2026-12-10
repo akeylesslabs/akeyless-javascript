@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateGcpTargetOutput model module.
  * @module model/UpdateGcpTargetOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UpdateGcpTargetOutput {
     /**

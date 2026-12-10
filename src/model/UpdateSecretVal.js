@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateSecretVal model module.
  * @module model/UpdateSecretVal
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UpdateSecretVal {
     /**
@@ -179,7 +179,7 @@ UpdateSecretVal.RequiredProperties = ["name", "value"];
 UpdateSecretVal.prototype['accessibility'] = 'regular';
 
 /**
- * For Password Management use, additional fields
+ * Additional fields, for type 'password' or for a json/key-value format secret
  * @member {Object.<String, String>} custom-field
  */
 UpdateSecretVal.prototype['custom-field'] = undefined;

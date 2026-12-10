@@ -13,6 +13,7 @@
 
 
 import ApiClient from "../ApiClient";
+import AIConnectorOutput from '../model/AIConnectorOutput';
 import AccountCustomField from '../model/AccountCustomField';
 import AccountCustomFieldCreate from '../model/AccountCustomFieldCreate';
 import AccountCustomFieldCreateOutput from '../model/AccountCustomFieldCreateOutput';
@@ -21,6 +22,9 @@ import AccountCustomFieldGet from '../model/AccountCustomFieldGet';
 import AccountCustomFieldGetOutput from '../model/AccountCustomFieldGetOutput';
 import AccountCustomFieldList from '../model/AccountCustomFieldList';
 import AccountCustomFieldUpdate from '../model/AccountCustomFieldUpdate';
+import AiConnectorAdd from '../model/AiConnectorAdd';
+import AiConnectorList from '../model/AiConnectorList';
+import AiConnectorRemove from '../model/AiConnectorRemove';
 import AkeylessGatewayConfig from '../model/AkeylessGatewayConfig';
 import AliasDetails from '../model/AliasDetails';
 import AllAnalyticsData from '../model/AllAnalyticsData';
@@ -791,6 +795,7 @@ import TargetCreateEks from '../model/TargetCreateEks';
 import TargetCreateF5BigIp from '../model/TargetCreateF5BigIp';
 import TargetCreateGcp from '../model/TargetCreateGcp';
 import TargetCreateGemini from '../model/TargetCreateGemini';
+import TargetCreateGenericACME from '../model/TargetCreateGenericACME';
 import TargetCreateGithub from '../model/TargetCreateGithub';
 import TargetCreateGitlab from '../model/TargetCreateGitlab';
 import TargetCreateGke from '../model/TargetCreateGke';
@@ -839,6 +844,7 @@ import TargetUpdateEks from '../model/TargetUpdateEks';
 import TargetUpdateF5BigIp from '../model/TargetUpdateF5BigIp';
 import TargetUpdateGcp from '../model/TargetUpdateGcp';
 import TargetUpdateGemini from '../model/TargetUpdateGemini';
+import TargetUpdateGenericACME from '../model/TargetUpdateGenericACME';
 import TargetUpdateGithub from '../model/TargetUpdateGithub';
 import TargetUpdateGitlab from '../model/TargetUpdateGitlab';
 import TargetUpdateGke from '../model/TargetUpdateGke';
@@ -1009,7 +1015,7 @@ import VerifyRsaSsaPss from '../model/VerifyRsaSsaPss';
 /**
 * V2 service.
 * @module api/V2Api
-* @version 5.0.45
+* @version 5.0.46
 */
 export default class V2Api {
 
@@ -1247,6 +1253,135 @@ export default class V2Api {
      */
     accountCustomFieldUpdate(accountCustomFieldUpdate) {
       return this.accountCustomFieldUpdateWithHttpInfo(accountCustomFieldUpdate)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAdd} aiConnectorAdd 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddWithHttpInfo(aiConnectorAdd) {
+      let postBody = aiConnectorAdd;
+      // verify the required parameter 'aiConnectorAdd' is set
+      if (aiConnectorAdd === undefined || aiConnectorAdd === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAdd' when calling aiConnectorAdd");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAdd} aiConnectorAdd 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAdd(aiConnectorAdd) {
+      return this.aiConnectorAddWithHttpInfo(aiConnectorAdd)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorList} aiConnectorList 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ListItemsInPathOutput} and HTTP response
+     */
+    aiConnectorListWithHttpInfo(aiConnectorList) {
+      let postBody = aiConnectorList;
+      // verify the required parameter 'aiConnectorList' is set
+      if (aiConnectorList === undefined || aiConnectorList === null) {
+        throw new Error("Missing the required parameter 'aiConnectorList' when calling aiConnectorList");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ListItemsInPathOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-list', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorList} aiConnectorList 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ListItemsInPathOutput}
+     */
+    aiConnectorList(aiConnectorList) {
+      return this.aiConnectorListWithHttpInfo(aiConnectorList)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorRemove} aiConnectorRemove 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorRemoveWithHttpInfo(aiConnectorRemove) {
+      let postBody = aiConnectorRemove;
+      // verify the required parameter 'aiConnectorRemove' is set
+      if (aiConnectorRemove === undefined || aiConnectorRemove === null) {
+        throw new Error("Missing the required parameter 'aiConnectorRemove' when calling aiConnectorRemove");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-remove', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorRemove} aiConnectorRemove 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorRemove(aiConnectorRemove) {
+      return this.aiConnectorRemoveWithHttpInfo(aiConnectorRemove)
         .then(function(response_and_data) {
           return response_and_data.data;
         });
@@ -23188,6 +23323,49 @@ export default class V2Api {
 
 
     /**
+     * @param {module:model/TargetCreateGenericACME} targetCreateGenericACME 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/TargetCreateOutput} and HTTP response
+     */
+    targetCreateGenericACMEWithHttpInfo(targetCreateGenericACME) {
+      let postBody = targetCreateGenericACME;
+      // verify the required parameter 'targetCreateGenericACME' is set
+      if (targetCreateGenericACME === undefined || targetCreateGenericACME === null) {
+        throw new Error("Missing the required parameter 'targetCreateGenericACME' when calling targetCreateGenericACME");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = TargetCreateOutput;
+      return this.apiClient.callApi(
+        '/target-create-acme', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/TargetCreateGenericACME} targetCreateGenericACME 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/TargetCreateOutput}
+     */
+    targetCreateGenericACME(targetCreateGenericACME) {
+      return this.targetCreateGenericACMEWithHttpInfo(targetCreateGenericACME)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
      * @param {module:model/TargetCreateGithub} targetCreateGithub 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/TargetCreateOutput} and HTTP response
      */
@@ -25202,6 +25380,49 @@ export default class V2Api {
      */
     targetUpdateGemini(targetUpdateGemini) {
       return this.targetUpdateGeminiWithHttpInfo(targetUpdateGemini)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/TargetUpdateGenericACME} targetUpdateGenericACME 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/TargetUpdateOutput} and HTTP response
+     */
+    targetUpdateGenericACMEWithHttpInfo(targetUpdateGenericACME) {
+      let postBody = targetUpdateGenericACME;
+      // verify the required parameter 'targetUpdateGenericACME' is set
+      if (targetUpdateGenericACME === undefined || targetUpdateGenericACME === null) {
+        throw new Error("Missing the required parameter 'targetUpdateGenericACME' when calling targetUpdateGenericACME");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = TargetUpdateOutput;
+      return this.apiClient.callApi(
+        '/target-update-acme', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/TargetUpdateGenericACME} targetUpdateGenericACME 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/TargetUpdateOutput}
+     */
+    targetUpdateGenericACME(targetUpdateGenericACME) {
+      return this.targetUpdateGenericACMEWithHttpInfo(targetUpdateGenericACME)
         .then(function(response_and_data) {
           return response_and_data.data;
         });

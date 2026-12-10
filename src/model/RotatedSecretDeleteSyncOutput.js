@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretDeleteSyncOutput model module.
  * @module model/RotatedSecretDeleteSyncOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class RotatedSecretDeleteSyncOutput {
     /**

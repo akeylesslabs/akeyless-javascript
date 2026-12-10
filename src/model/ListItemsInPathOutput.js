@@ -17,7 +17,7 @@ import Item from './Item';
 /**
  * The ListItemsInPathOutput model module.
  * @module model/ListItemsInPathOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class ListItemsInPathOutput {
     /**

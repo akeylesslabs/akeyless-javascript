@@ -17,7 +17,7 @@ import DSProducerDetails from './DSProducerDetails';
 /**
  * The GatewayUpdateProducerNativeK8SOutput model module.
  * @module model/GatewayUpdateProducerNativeK8SOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayUpdateProducerNativeK8SOutput {
     /**

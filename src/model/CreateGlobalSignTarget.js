@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateGlobalSignTarget model module.
  * @module model/CreateGlobalSignTarget
- * @version 5.0.45
+ * @version 5.0.46
  */
 class CreateGlobalSignTarget {
     /**

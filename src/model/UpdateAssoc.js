@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateAssoc model module.
  * @module model/UpdateAssoc
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UpdateAssoc {
     /**

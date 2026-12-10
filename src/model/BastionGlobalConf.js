@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The BastionGlobalConf model module.
  * @module model/BastionGlobalConf
- * @version 5.0.45
+ * @version 5.0.46
  */
 class BastionGlobalConf {
     /**
@@ -47,11 +47,17 @@ class BastionGlobalConf {
         if (data) {
             obj = obj || new BastionGlobalConf();
 
+            if (data.hasOwnProperty('allowed_access_ids')) {
+                obj['allowed_access_ids'] = ApiClient.convertToType(data['allowed_access_ids'], ['String']);
+            }
             if (data.hasOwnProperty('allowed_bastion_urls')) {
                 obj['allowed_bastion_urls'] = ApiClient.convertToType(data['allowed_bastion_urls'], ['String']);
             }
             if (data.hasOwnProperty('allowed_ssh_url')) {
                 obj['allowed_ssh_url'] = ApiClient.convertToType(data['allowed_ssh_url'], 'String');
+            }
+            if (data.hasOwnProperty('blocked_access_ids')) {
+                obj['blocked_access_ids'] = ApiClient.convertToType(data['blocked_access_ids'], ['String']);
             }
             if (data.hasOwnProperty('default_session_ttl_minutes')) {
                 obj['default_session_ttl_minutes'] = ApiClient.convertToType(data['default_session_ttl_minutes'], 'Number');
@@ -76,12 +82,20 @@ class BastionGlobalConf {
      */
     static validateJSON(data) {
         // ensure the json data is an array
+        if (!Array.isArray(data['allowed_access_ids'])) {
+            throw new Error("Expected the field `allowed_access_ids` to be an array in the JSON data but got " + data['allowed_access_ids']);
+        }
+        // ensure the json data is an array
         if (!Array.isArray(data['allowed_bastion_urls'])) {
             throw new Error("Expected the field `allowed_bastion_urls` to be an array in the JSON data but got " + data['allowed_bastion_urls']);
         }
         // ensure the json data is a string
         if (data['allowed_ssh_url'] && !(typeof data['allowed_ssh_url'] === 'string' || data['allowed_ssh_url'] instanceof String)) {
             throw new Error("Expected the field `allowed_ssh_url` to be a primitive type in the JSON string but got " + data['allowed_ssh_url']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['blocked_access_ids'])) {
+            throw new Error("Expected the field `blocked_access_ids` to be an array in the JSON data but got " + data['blocked_access_ids']);
         }
         // ensure the json data is a string
         if (data['rdp_username_sub_claim'] && !(typeof data['rdp_username_sub_claim'] === 'string' || data['rdp_username_sub_claim'] instanceof String)) {
@@ -101,6 +115,12 @@ class BastionGlobalConf {
 
 
 /**
+ * Access IDs allowed to open a Remote Access session. An empty list allows every caller that passes RBAC
+ * @member {Array.<String>} allowed_access_ids
+ */
+BastionGlobalConf.prototype['allowed_access_ids'] = undefined;
+
+/**
  * @member {Array.<String>} allowed_bastion_urls
  */
 BastionGlobalConf.prototype['allowed_bastion_urls'] = undefined;
@@ -109,6 +129,12 @@ BastionGlobalConf.prototype['allowed_bastion_urls'] = undefined;
  * @member {String} allowed_ssh_url
  */
 BastionGlobalConf.prototype['allowed_ssh_url'] = undefined;
+
+/**
+ * Access IDs refused a Remote Access session, even when allowed
+ * @member {Array.<String>} blocked_access_ids
+ */
+BastionGlobalConf.prototype['blocked_access_ids'] = undefined;
 
 /**
  * @member {Number} default_session_ttl_minutes

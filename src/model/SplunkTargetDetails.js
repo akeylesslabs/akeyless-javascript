@@ -17,7 +17,7 @@ import SplunkPayload from './SplunkPayload';
 /**
  * The SplunkTargetDetails model module.
  * @module model/SplunkTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class SplunkTargetDetails {
     /**
@@ -54,6 +54,9 @@ class SplunkTargetDetails {
             }
             if (data.hasOwnProperty('auth_mode')) {
                 obj['auth_mode'] = ApiClient.convertToType(data['auth_mode'], 'String');
+            }
+            if (data.hasOwnProperty('custom_fields')) {
+                obj['custom_fields'] = ApiClient.convertToType(data['custom_fields'], {'String': 'String'});
             }
             if (data.hasOwnProperty('password')) {
                 obj['password'] = ApiClient.convertToType(data['password'], 'String');
@@ -138,6 +141,11 @@ SplunkTargetDetails.prototype['audience'] = undefined;
  * @member {String} auth_mode
  */
 SplunkTargetDetails.prototype['auth_mode'] = undefined;
+
+/**
+ * @member {Object.<String, String>} custom_fields
+ */
+SplunkTargetDetails.prototype['custom_fields'] = undefined;
 
 /**
  * @member {String} password

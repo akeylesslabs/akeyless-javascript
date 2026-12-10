@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The KmipSetServerState model module.
  * @module model/KmipSetServerState
- * @version 5.0.45
+ * @version 5.0.46
  */
 class KmipSetServerState {
     /**

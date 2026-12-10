@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateLdapTarget model module.
  * @module model/UpdateLdapTarget
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UpdateLdapTarget {
     /**
@@ -65,6 +65,9 @@ class UpdateLdapTarget {
             }
             if (data.hasOwnProperty('comment')) {
                 obj['comment'] = ApiClient.convertToType(data['comment'], 'String');
+            }
+            if (data.hasOwnProperty('custom-field')) {
+                obj['custom-field'] = ApiClient.convertToType(data['custom-field'], {'String': 'String'});
             }
             if (data.hasOwnProperty('description')) {
                 obj['description'] = ApiClient.convertToType(data['description'], 'String');
@@ -238,6 +241,12 @@ UpdateLdapTarget.prototype['bind-dn-password'] = undefined;
  * @member {String} comment
  */
 UpdateLdapTarget.prototype['comment'] = undefined;
+
+/**
+ * Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2
+ * @member {Object.<String, String>} custom-field
+ */
+UpdateLdapTarget.prototype['custom-field'] = undefined;
 
 /**
  * Description of the object

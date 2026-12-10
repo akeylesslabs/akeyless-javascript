@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The EsmDelete model module.
  * @module model/EsmDelete
- * @version 5.0.45
+ * @version 5.0.46
  */
 class EsmDelete {
     /**

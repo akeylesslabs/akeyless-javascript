@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretUpdateDockerhub model module.
  * @module model/RotatedSecretUpdateDockerhub
- * @version 5.0.45
+ * @version 5.0.46
  */
 class RotatedSecretUpdateDockerhub {
     /**
@@ -280,7 +280,7 @@ RotatedSecretUpdateDockerhub.RequiredProperties = ["name"];
 RotatedSecretUpdateDockerhub.prototype['add-tag'] = undefined;
 
 /**
- * Enable or disable Agentic Runtime Authority rule enforcement for this item. When false, user-defined input/output rules are stored but not enforced; the base security validation still runs.  AraEnabled is tri-state (nil/true/false), not a plain bool: it self-encodes its wire value (see akl.OptionalBool) so an explicit false survives the curl-proxy relay instead of being dropped like a default-false bool flag.
+ * Deprecated, use update-item. Enable or disable Agentic Runtime Authority rule enforcement for this item.
  * @member {Boolean} ara-enabled
  */
 RotatedSecretUpdateDockerhub.prototype['ara-enabled'] = undefined;
@@ -311,19 +311,19 @@ RotatedSecretUpdateDockerhub.prototype['delete_protection'] = undefined;
 RotatedSecretUpdateDockerhub.prototype['description'] = 'default_metadata';
 
 /**
- * EnableAra is the documented spelling of AraEnabled. Both set the same field; --ara-enabled shipped first and stays as an undocumented alias so existing scripts and the Terraform provider keep working.
+ * Deprecated, use update-item. Turns Agentic Runtime Authority on or off for this item.
  * @member {Boolean} enable-agentic-runtime-authority
  */
 RotatedSecretUpdateDockerhub.prototype['enable-agentic-runtime-authority'] = undefined;
 
 /**
- * Turns on AI Quorum checks for this item.
+ * Deprecated, use update-item. Turns on AI Quorum checks for this item.
  * @member {Boolean} enable-ai-quorum
  */
 RotatedSecretUpdateDockerhub.prototype['enable-ai-quorum'] = undefined;
 
 /**
- * Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)
+ * Deprecated, use update-item. Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)
  * @member {Array.<String>} input-rule
  */
 RotatedSecretUpdateDockerhub.prototype['input-rule'] = undefined;
@@ -383,7 +383,7 @@ RotatedSecretUpdateDockerhub.prototype['name'] = undefined;
 RotatedSecretUpdateDockerhub.prototype['new-name'] = undefined;
 
 /**
- * Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
+ * Deprecated, use update-item. Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
  * @member {Array.<String>} output-rule
  */
 RotatedSecretUpdateDockerhub.prototype['output-rule'] = undefined;

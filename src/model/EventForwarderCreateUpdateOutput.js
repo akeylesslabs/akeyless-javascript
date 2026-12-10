@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The EventForwarderCreateUpdateOutput model module.
  * @module model/EventForwarderCreateUpdateOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class EventForwarderCreateUpdateOutput {
     /**

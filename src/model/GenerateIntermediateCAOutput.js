@@ -16,11 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The GenerateIntermediateCAOutput model module.
  * @module model/GenerateIntermediateCAOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GenerateIntermediateCAOutput {
     /**
      * Constructs a new <code>GenerateIntermediateCAOutput</code>.
+     * The SCEP URL is not returned: build it as &lt;device-reachable Gateway URL&gt;/scep/&lt;issuer_display_id&gt;.
      * @alias module:model/GenerateIntermediateCAOutput
      */
     constructor() { 
@@ -47,9 +48,6 @@ class GenerateIntermediateCAOutput {
         if (data) {
             obj = obj || new GenerateIntermediateCAOutput();
 
-            if (data.hasOwnProperty('certificate_name')) {
-                obj['certificate_name'] = ApiClient.convertToType(data['certificate_name'], 'String');
-            }
             if (data.hasOwnProperty('issuer_display_id')) {
                 obj['issuer_display_id'] = ApiClient.convertToType(data['issuer_display_id'], 'String');
             }
@@ -59,8 +57,8 @@ class GenerateIntermediateCAOutput {
             if (data.hasOwnProperty('key_name')) {
                 obj['key_name'] = ApiClient.convertToType(data['key_name'], 'String');
             }
-            if (data.hasOwnProperty('scep_url')) {
-                obj['scep_url'] = ApiClient.convertToType(data['scep_url'], 'String');
+            if (data.hasOwnProperty('ra_key_name')) {
+                obj['ra_key_name'] = ApiClient.convertToType(data['ra_key_name'], 'String');
             }
         }
         return obj;
@@ -72,10 +70,6 @@ class GenerateIntermediateCAOutput {
      * @return {boolean} to indicate whether the JSON data is valid with respect to <code>GenerateIntermediateCAOutput</code>.
      */
     static validateJSON(data) {
-        // ensure the json data is a string
-        if (data['certificate_name'] && !(typeof data['certificate_name'] === 'string' || data['certificate_name'] instanceof String)) {
-            throw new Error("Expected the field `certificate_name` to be a primitive type in the JSON string but got " + data['certificate_name']);
-        }
         // ensure the json data is a string
         if (data['issuer_display_id'] && !(typeof data['issuer_display_id'] === 'string' || data['issuer_display_id'] instanceof String)) {
             throw new Error("Expected the field `issuer_display_id` to be a primitive type in the JSON string but got " + data['issuer_display_id']);
@@ -89,8 +83,8 @@ class GenerateIntermediateCAOutput {
             throw new Error("Expected the field `key_name` to be a primitive type in the JSON string but got " + data['key_name']);
         }
         // ensure the json data is a string
-        if (data['scep_url'] && !(typeof data['scep_url'] === 'string' || data['scep_url'] instanceof String)) {
-            throw new Error("Expected the field `scep_url` to be a primitive type in the JSON string but got " + data['scep_url']);
+        if (data['ra_key_name'] && !(typeof data['ra_key_name'] === 'string' || data['ra_key_name'] instanceof String)) {
+            throw new Error("Expected the field `ra_key_name` to be a primitive type in the JSON string but got " + data['ra_key_name']);
         }
 
         return true;
@@ -100,11 +94,6 @@ class GenerateIntermediateCAOutput {
 }
 
 
-
-/**
- * @member {String} certificate_name
- */
-GenerateIntermediateCAOutput.prototype['certificate_name'] = undefined;
 
 /**
  * @member {String} issuer_display_id
@@ -122,9 +111,9 @@ GenerateIntermediateCAOutput.prototype['issuer_name'] = undefined;
 GenerateIntermediateCAOutput.prototype['key_name'] = undefined;
 
 /**
- * @member {String} scep_url
+ * @member {String} ra_key_name
  */
-GenerateIntermediateCAOutput.prototype['scep_url'] = undefined;
+GenerateIntermediateCAOutput.prototype['ra_key_name'] = undefined;
 
 
 

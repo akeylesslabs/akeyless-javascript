@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The WindowsTargetDetails model module.
  * @module model/WindowsTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class WindowsTargetDetails {
     /**
@@ -53,6 +53,9 @@ class WindowsTargetDetails {
             }
             if (data.hasOwnProperty('connection_type')) {
                 obj['connection_type'] = ApiClient.convertToType(data['connection_type'], 'String');
+            }
+            if (data.hasOwnProperty('custom_fields')) {
+                obj['custom_fields'] = ApiClient.convertToType(data['custom_fields'], {'String': 'String'});
             }
             if (data.hasOwnProperty('domain_name')) {
                 obj['domain_name'] = ApiClient.convertToType(data['domain_name'], 'String');
@@ -128,6 +131,11 @@ WindowsTargetDetails.prototype['certificate'] = undefined;
  * @member {String} connection_type
  */
 WindowsTargetDetails.prototype['connection_type'] = undefined;
+
+/**
+ * @member {Object.<String, String>} custom_fields
+ */
+WindowsTargetDetails.prototype['custom_fields'] = undefined;
 
 /**
  * @member {String} domain_name

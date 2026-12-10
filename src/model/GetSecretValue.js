@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GetSecretValue model module.
  * @module model/GetSecretValue
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GetSecretValue {
     /**

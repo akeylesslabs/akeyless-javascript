@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreatePKICertIssuerOutput model module.
  * @module model/CreatePKICertIssuerOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class CreatePKICertIssuerOutput {
     /**
@@ -50,6 +50,9 @@ class CreatePKICertIssuerOutput {
             if (data.hasOwnProperty('name')) {
                 obj['name'] = ApiClient.convertToType(data['name'], 'String');
             }
+            if (data.hasOwnProperty('ra_key_name')) {
+                obj['ra_key_name'] = ApiClient.convertToType(data['ra_key_name'], 'String');
+            }
         }
         return obj;
     }
@@ -64,6 +67,10 @@ class CreatePKICertIssuerOutput {
         if (data['name'] && !(typeof data['name'] === 'string' || data['name'] instanceof String)) {
             throw new Error("Expected the field `name` to be a primitive type in the JSON string but got " + data['name']);
         }
+        // ensure the json data is a string
+        if (data['ra_key_name'] && !(typeof data['ra_key_name'] === 'string' || data['ra_key_name'] instanceof String)) {
+            throw new Error("Expected the field `ra_key_name` to be a primitive type in the JSON string but got " + data['ra_key_name']);
+        }
 
         return true;
     }
@@ -77,6 +84,11 @@ class CreatePKICertIssuerOutput {
  * @member {String} name
  */
 CreatePKICertIssuerOutput.prototype['name'] = undefined;
+
+/**
+ * @member {String} ra_key_name
+ */
+CreatePKICertIssuerOutput.prototype['ra_key_name'] = undefined;
 
 
 

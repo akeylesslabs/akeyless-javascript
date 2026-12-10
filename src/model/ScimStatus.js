@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ScimStatus model module.
  * @module model/ScimStatus
- * @version 5.0.45
+ * @version 5.0.46
  */
 class ScimStatus {
     /**

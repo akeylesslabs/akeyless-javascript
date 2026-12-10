@@ -17,7 +17,7 @@ import Item from './Item';
 /**
  * The ListItemsOutput model module.
  * @module model/ListItemsOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class ListItemsOutput {
     /**
@@ -54,8 +54,17 @@ class ListItemsOutput {
             if (data.hasOwnProperty('items')) {
                 obj['items'] = ApiClient.convertToType(data['items'], [Item]);
             }
+            if (data.hasOwnProperty('key_details_included')) {
+                obj['key_details_included'] = ApiClient.convertToType(data['key_details_included'], 'Boolean');
+            }
+            if (data.hasOwnProperty('key_details_partial')) {
+                obj['key_details_partial'] = ApiClient.convertToType(data['key_details_partial'], 'Boolean');
+            }
             if (data.hasOwnProperty('next_page')) {
                 obj['next_page'] = ApiClient.convertToType(data['next_page'], 'String');
+            }
+            if (data.hasOwnProperty('protection_key_names_partial')) {
+                obj['protection_key_names_partial'] = ApiClient.convertToType(data['protection_key_names_partial'], 'Boolean');
             }
         }
         return obj;
@@ -101,9 +110,27 @@ ListItemsOutput.prototype['has_next'] = undefined;
 ListItemsOutput.prototype['items'] = undefined;
 
 /**
+ * KeyDetailsIncluded is set when WithKeyDetails was asked for and served; a server without the option leaves it false.
+ * @member {Boolean} key_details_included
+ */
+ListItemsOutput.prototype['key_details_included'] = undefined;
+
+/**
+ * KeyDetailsPartial is set when the key details of some keys of this page could not be read: those keys are listed without them.
+ * @member {Boolean} key_details_partial
+ */
+ListItemsOutput.prototype['key_details_partial'] = undefined;
+
+/**
  * @member {String} next_page
  */
 ListItemsOutput.prototype['next_page'] = undefined;
+
+/**
+ * ProtectionKeyNamesPartial is set when WithProtectionKeyName was asked for and the protection keys of some secrets of this page could not be read: those secrets are listed without the name.
+ * @member {Boolean} protection_key_names_partial
+ */
+ListItemsOutput.prototype['protection_key_names_partial'] = undefined;
 
 
 

@@ -17,7 +17,7 @@ import AWSGatewayCloudIdentityExternalIdOpt from './AWSGatewayCloudIdentityExter
 /**
  * The AliCloudTargetDetails model module.
  * @module model/AliCloudTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class AliCloudTargetDetails {
     /**
@@ -53,6 +53,9 @@ class AliCloudTargetDetails {
             }
             if (data.hasOwnProperty('access_key_id')) {
                 obj['access_key_id'] = ApiClient.convertToType(data['access_key_id'], 'String');
+            }
+            if (data.hasOwnProperty('custom_fields')) {
+                obj['custom_fields'] = ApiClient.convertToType(data['custom_fields'], {'String': 'String'});
             }
             if (data.hasOwnProperty('gw_cloud_identity_external_id_opt')) {
                 obj['gw_cloud_identity_external_id_opt'] = AWSGatewayCloudIdentityExternalIdOpt.constructFromObject(data['gw_cloud_identity_external_id_opt']);
@@ -114,6 +117,11 @@ AliCloudTargetDetails.prototype['access_key'] = undefined;
  * @member {String} access_key_id
  */
 AliCloudTargetDetails.prototype['access_key_id'] = undefined;
+
+/**
+ * @member {Object.<String, String>} custom_fields
+ */
+AliCloudTargetDetails.prototype['custom_fields'] = undefined;
 
 /**
  * @member {module:model/AWSGatewayCloudIdentityExternalIdOpt} gw_cloud_identity_external_id_opt

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The LockTarget model module.
  * @module model/LockTarget
- * @version 5.0.45
+ * @version 5.0.46
  */
 class LockTarget {
     /**

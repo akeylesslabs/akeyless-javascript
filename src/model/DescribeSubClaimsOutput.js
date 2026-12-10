@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DescribeSubClaimsOutput model module.
  * @module model/DescribeSubClaimsOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class DescribeSubClaimsOutput {
     /**

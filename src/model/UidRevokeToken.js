@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UidRevokeToken model module.
  * @module model/UidRevokeToken
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UidRevokeToken {
     /**

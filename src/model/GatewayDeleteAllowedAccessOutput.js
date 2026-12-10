@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayDeleteAllowedAccessOutput model module.
  * @module model/GatewayDeleteAllowedAccessOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayDeleteAllowedAccessOutput {
     /**

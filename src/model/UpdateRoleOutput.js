@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateRoleOutput model module.
  * @module model/UpdateRoleOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UpdateRoleOutput {
     /**

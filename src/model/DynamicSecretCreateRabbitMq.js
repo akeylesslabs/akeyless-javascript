@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretCreateRabbitMq model module.
  * @module model/DynamicSecretCreateRabbitMq
- * @version 5.0.45
+ * @version 5.0.46
  */
 class DynamicSecretCreateRabbitMq {
     /**
@@ -290,7 +290,7 @@ class DynamicSecretCreateRabbitMq {
 DynamicSecretCreateRabbitMq.RequiredProperties = ["name"];
 
 /**
- * Enable or disable Agentic Runtime Authority rule enforcement for this item. Mirrors commands.AgenticRulesParams.AraEnabled.
+ * Deprecated, use update-item. Enable or disable Agentic Runtime Authority rule enforcement for this item.
  * @member {Boolean} ara-enabled
  */
 DynamicSecretCreateRabbitMq.prototype['ara-enabled'] = undefined;
@@ -308,19 +308,19 @@ DynamicSecretCreateRabbitMq.prototype['delete_protection'] = undefined;
 DynamicSecretCreateRabbitMq.prototype['description'] = undefined;
 
 /**
- * EnableAra is the documented spelling of AraEnabled; --ara-enabled shipped first and stays as an undocumented alias.
+ * Deprecated, use update-item. Turns Agentic Runtime Authority on or off for this item.
  * @member {Boolean} enable-agentic-runtime-authority
  */
 DynamicSecretCreateRabbitMq.prototype['enable-agentic-runtime-authority'] = undefined;
 
 /**
- * Turns on AI Quorum checks for this item.
+ * Deprecated, use update-item. Turns on AI Quorum checks for this item.
  * @member {Boolean} enable-ai-quorum
  */
 DynamicSecretCreateRabbitMq.prototype['enable-ai-quorum'] = undefined;
 
 /**
- * Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input) Mirrors commands.AgenticRulesParams — kept separate because ResourceDS cannot embed it (different package, different struct layout).
+ * Deprecated, use update-item. Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)
  * @member {Array.<String>} input-rule
  */
 DynamicSecretCreateRabbitMq.prototype['input-rule'] = undefined;
@@ -345,7 +345,7 @@ DynamicSecretCreateRabbitMq.prototype['json'] = false;
 DynamicSecretCreateRabbitMq.prototype['name'] = undefined;
 
 /**
- * Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
+ * Deprecated, use update-item. Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
  * @member {Array.<String>} output-rule
  */
 DynamicSecretCreateRabbitMq.prototype['output-rule'] = undefined;

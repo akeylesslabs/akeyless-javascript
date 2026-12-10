@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateGoogleTrust model module.
  * @module model/TargetUpdateGoogleTrust
- * @version 5.0.45
+ * @version 5.0.46
  */
 class TargetUpdateGoogleTrust {
     /**

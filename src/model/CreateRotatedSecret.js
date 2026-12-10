@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateRotatedSecret model module.
  * @module model/CreateRotatedSecret
- * @version 5.0.45
+ * @version 5.0.46
  */
 class CreateRotatedSecret {
     /**
@@ -612,7 +612,7 @@ CreateRotatedSecret.prototype['name'] = undefined;
 CreateRotatedSecret.prototype['password-length'] = undefined;
 
 /**
- * StringOrBool accepts JSON strings, booleans, and numbers for backward compatibility with older SDK versions that send boolean values for rotate-after-disconnect.
+ * Rotate after SRA session ends [false/true/0 (immediate) or minutes to delay]
  * @member {String} rotate-after-disconnect
  */
 CreateRotatedSecret.prototype['rotate-after-disconnect'] = undefined;

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateAuthMethodSAML model module.
  * @module model/CreateAuthMethodSAML
- * @version 5.0.45
+ * @version 5.0.46
  */
 class CreateAuthMethodSAML {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodCreateUniversalIdentity model module.
  * @module model/AuthMethodCreateUniversalIdentity
- * @version 5.0.45
+ * @version 5.0.46
  */
 class AuthMethodCreateUniversalIdentity {
     /**

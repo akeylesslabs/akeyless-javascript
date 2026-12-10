@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetCreateWindows model module.
  * @module model/TargetCreateWindows
- * @version 5.0.45
+ * @version 5.0.46
  */
 class TargetCreateWindows {
     /**
@@ -65,6 +65,9 @@ class TargetCreateWindows {
             }
             if (data.hasOwnProperty('connection-type')) {
                 obj['connection-type'] = ApiClient.convertToType(data['connection-type'], 'String');
+            }
+            if (data.hasOwnProperty('custom-field')) {
+                obj['custom-field'] = ApiClient.convertToType(data['custom-field'], {'String': 'String'});
             }
             if (data.hasOwnProperty('delete_protection')) {
                 obj['delete_protection'] = ApiClient.convertToType(data['delete_protection'], 'String');
@@ -233,6 +236,12 @@ TargetCreateWindows.prototype['certificate'] = undefined;
  * @default 'credentials'
  */
 TargetCreateWindows.prototype['connection-type'] = 'credentials';
+
+/**
+ * Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2
+ * @member {Object.<String, String>} custom-field
+ */
+TargetCreateWindows.prototype['custom-field'] = undefined;
 
 /**
  * Protection from accidental deletion of this object [true/false]

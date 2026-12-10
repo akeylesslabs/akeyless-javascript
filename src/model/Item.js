@@ -29,7 +29,7 @@ import TargetItemVersion from './TargetItemVersion';
 /**
  * The Item model module.
  * @module model/Item
- * @version 5.0.45
+ * @version 5.0.46
  */
 class Item {
     /**
@@ -74,6 +74,9 @@ class Item {
             }
             if (data.hasOwnProperty('bastion_details')) {
                 obj['bastion_details'] = BastionsList.constructFromObject(data['bastion_details']);
+            }
+            if (data.hasOwnProperty('cert_issuer_scep_ra_key_name')) {
+                obj['cert_issuer_scep_ra_key_name'] = ApiClient.convertToType(data['cert_issuer_scep_ra_key_name'], 'String');
             }
             if (data.hasOwnProperty('cert_issuer_signer_key_name')) {
                 obj['cert_issuer_signer_key_name'] = ApiClient.convertToType(data['cert_issuer_signer_key_name'], 'String');
@@ -186,6 +189,9 @@ class Item {
             if (data.hasOwnProperty('rotation_interval')) {
                 obj['rotation_interval'] = ApiClient.convertToType(data['rotation_interval'], 'Number');
             }
+            if (data.hasOwnProperty('rotator_target_with_customer_fragment')) {
+                obj['rotator_target_with_customer_fragment'] = ApiClient.convertToType(data['rotator_target_with_customer_fragment'], 'Boolean');
+            }
             if (data.hasOwnProperty('shared_by')) {
                 obj['shared_by'] = RuleAssigner.constructFromObject(data['shared_by']);
             }
@@ -219,6 +225,10 @@ class Item {
         // validate the optional field `bastion_details`
         if (data['bastion_details']) { // data not null
           BastionsList.validateJSON(data['bastion_details']);
+        }
+        // ensure the json data is a string
+        if (data['cert_issuer_scep_ra_key_name'] && !(typeof data['cert_issuer_scep_ra_key_name'] === 'string' || data['cert_issuer_scep_ra_key_name'] instanceof String)) {
+            throw new Error("Expected the field `cert_issuer_scep_ra_key_name` to be a primitive type in the JSON string but got " + data['cert_issuer_scep_ra_key_name']);
         }
         // ensure the json data is a string
         if (data['cert_issuer_signer_key_name'] && !(typeof data['cert_issuer_signer_key_name'] === 'string' || data['cert_issuer_signer_key_name'] instanceof String)) {
@@ -397,6 +407,11 @@ Item.prototype['auto_rotate'] = undefined;
  * @member {module:model/BastionsList} bastion_details
  */
 Item.prototype['bastion_details'] = undefined;
+
+/**
+ * @member {String} cert_issuer_scep_ra_key_name
+ */
+Item.prototype['cert_issuer_scep_ra_key_name'] = undefined;
 
 /**
  * @member {String} cert_issuer_signer_key_name
@@ -583,6 +598,12 @@ Item.prototype['public_value'] = undefined;
  * @member {Number} rotation_interval
  */
 Item.prototype['rotation_interval'] = undefined;
+
+/**
+ * For rotated secrets with rotator type target: whether the protection key of the associated target's current version, which protects the rotated credentials, is backed by a customer fragment. Older target versions keep the key they were saved with. The key name is not returned on purpose: a caller of describe-item may not be allowed to describe the target or its key
+ * @member {Boolean} rotator_target_with_customer_fragment
+ */
+Item.prototype['rotator_target_with_customer_fragment'] = undefined;
 
 /**
  * @member {module:model/RuleAssigner} shared_by

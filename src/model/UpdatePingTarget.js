@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdatePingTarget model module.
  * @module model/UpdatePingTarget
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UpdatePingTarget {
     /**

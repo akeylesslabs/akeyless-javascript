@@ -9,6 +9,9 @@ Method | HTTP request | Description
 [**accountCustomFieldGet**](V2Api.md#accountCustomFieldGet) | **POST** /account-custom-field-get | Get an account custom field by ID.
 [**accountCustomFieldList**](V2Api.md#accountCustomFieldList) | **POST** /account-custom-field-list | List all account custom fields.
 [**accountCustomFieldUpdate**](V2Api.md#accountCustomFieldUpdate) | **POST** /account-custom-field-update | Update a custom field.
+[**aiConnectorAdd**](V2Api.md#aiConnectorAdd) | **POST** /ai-connector-add | 
+[**aiConnectorList**](V2Api.md#aiConnectorList) | **POST** /ai-connector-list | 
+[**aiConnectorRemove**](V2Api.md#aiConnectorRemove) | **POST** /ai-connector-remove | 
 [**aliasDetails**](V2Api.md#aliasDetails) | **POST** /alias-details | 
 [**assocRoleAuthMethod**](V2Api.md#assocRoleAuthMethod) | **POST** /assoc-role-am | 
 [**assocTargetItem**](V2Api.md#assocTargetItem) | **POST** /assoc-target-item | 
@@ -520,6 +523,7 @@ Method | HTTP request | Description
 [**targetCreateF5BigIp**](V2Api.md#targetCreateF5BigIp) | **POST** /target-create-f5-big-ip | 
 [**targetCreateGcp**](V2Api.md#targetCreateGcp) | **POST** /target-create-gcp | 
 [**targetCreateGemini**](V2Api.md#targetCreateGemini) | **POST** /target-create-gemini | 
+[**targetCreateGenericACME**](V2Api.md#targetCreateGenericACME) | **POST** /target-create-acme | 
 [**targetCreateGithub**](V2Api.md#targetCreateGithub) | **POST** /target-create-github | 
 [**targetCreateGitlab**](V2Api.md#targetCreateGitlab) | **POST** /target-create-gitlab | 
 [**targetCreateGke**](V2Api.md#targetCreateGke) | **POST** /target-create-gke | 
@@ -567,6 +571,7 @@ Method | HTTP request | Description
 [**targetUpdateF5BigIp**](V2Api.md#targetUpdateF5BigIp) | **POST** /target-update-f5-big-ip | 
 [**targetUpdateGcp**](V2Api.md#targetUpdateGcp) | **POST** /target-update-gcp | 
 [**targetUpdateGemini**](V2Api.md#targetUpdateGemini) | **POST** /target-update-gemini | 
+[**targetUpdateGenericACME**](V2Api.md#targetUpdateGenericACME) | **POST** /target-update-acme | 
 [**targetUpdateGithub**](V2Api.md#targetUpdateGithub) | **POST** /target-update-github | 
 [**targetUpdateGitlab**](V2Api.md#targetUpdateGitlab) | **POST** /target-update-gitlab | 
 [**targetUpdateGke**](V2Api.md#targetUpdateGke) | **POST** /target-update-gke | 
@@ -884,6 +889,132 @@ Name | Type | Description  | Notes
 ### Return type
 
 **Object**
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAdd
+
+> AIConnectorOutput aiConnectorAdd(aiConnectorAdd)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAdd = new akeyless.AiConnectorAdd(); // AiConnectorAdd | 
+apiInstance.aiConnectorAdd(aiConnectorAdd).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAdd** | [**AiConnectorAdd**](AiConnectorAdd.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorList
+
+> ListItemsInPathOutput aiConnectorList(aiConnectorList)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorList = new akeyless.AiConnectorList(); // AiConnectorList | 
+apiInstance.aiConnectorList(aiConnectorList).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorList** | [**AiConnectorList**](AiConnectorList.md)|  | 
+
+### Return type
+
+[**ListItemsInPathOutput**](ListItemsInPathOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorRemove
+
+> AIConnectorOutput aiConnectorRemove(aiConnectorRemove)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorRemove = new akeyless.AiConnectorRemove(); // AiConnectorRemove | 
+apiInstance.aiConnectorRemove(aiConnectorRemove).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorRemove** | [**AiConnectorRemove**](AiConnectorRemove.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
 
 ### Authorization
 
@@ -22397,6 +22528,48 @@ No authorization required
 - **Accept**: application/json
 
 
+## targetCreateGenericACME
+
+> TargetCreateOutput targetCreateGenericACME(targetCreateGenericACME)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let targetCreateGenericACME = new akeyless.TargetCreateGenericACME(); // TargetCreateGenericACME | 
+apiInstance.targetCreateGenericACME(targetCreateGenericACME).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **targetCreateGenericACME** | [**TargetCreateGenericACME**](TargetCreateGenericACME.md)|  | 
+
+### Return type
+
+[**TargetCreateOutput**](TargetCreateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
 ## targetCreateGithub
 
 > TargetCreateOutput targetCreateGithub(targetCreateGithub)
@@ -24356,6 +24529,48 @@ apiInstance.targetUpdateGemini(targetUpdateGemini).then((data) => {
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **targetUpdateGemini** | [**TargetUpdateGemini**](TargetUpdateGemini.md)|  | 
+
+### Return type
+
+[**TargetUpdateOutput**](TargetUpdateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## targetUpdateGenericACME
+
+> TargetUpdateOutput targetUpdateGenericACME(targetUpdateGenericACME)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let targetUpdateGenericACME = new akeyless.TargetUpdateGenericACME(); // TargetUpdateGenericACME | 
+apiInstance.targetUpdateGenericACME(targetUpdateGenericACME).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **targetUpdateGenericACME** | [**TargetUpdateGenericACME**](TargetUpdateGenericACME.md)|  | 
 
 ### Return type
 

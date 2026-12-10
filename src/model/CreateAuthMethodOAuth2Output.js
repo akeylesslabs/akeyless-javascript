@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateAuthMethodOAuth2Output model module.
  * @module model/CreateAuthMethodOAuth2Output
- * @version 5.0.45
+ * @version 5.0.46
  */
 class CreateAuthMethodOAuth2Output {
     /**

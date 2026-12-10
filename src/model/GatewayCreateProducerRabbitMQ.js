@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayCreateProducerRabbitMQ model module.
  * @module model/GatewayCreateProducerRabbitMQ
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayCreateProducerRabbitMQ {
     /**
@@ -283,7 +283,7 @@ class GatewayCreateProducerRabbitMQ {
 GatewayCreateProducerRabbitMQ.RequiredProperties = ["name"];
 
 /**
- * Enable or disable Agentic Runtime Authority rule enforcement for this item. Mirrors commands.AgenticRulesParams.AraEnabled.
+ * Deprecated, use update-item. Enable or disable Agentic Runtime Authority rule enforcement for this item.
  * @member {Boolean} ara-enabled
  */
 GatewayCreateProducerRabbitMQ.prototype['ara-enabled'] = undefined;
@@ -295,19 +295,19 @@ GatewayCreateProducerRabbitMQ.prototype['ara-enabled'] = undefined;
 GatewayCreateProducerRabbitMQ.prototype['delete_protection'] = undefined;
 
 /**
- * EnableAra is the documented spelling of AraEnabled; --ara-enabled shipped first and stays as an undocumented alias.
+ * Deprecated, use update-item. Turns Agentic Runtime Authority on or off for this item.
  * @member {Boolean} enable-agentic-runtime-authority
  */
 GatewayCreateProducerRabbitMQ.prototype['enable-agentic-runtime-authority'] = undefined;
 
 /**
- * Turns on AI Quorum checks for this item.
+ * Deprecated, use update-item. Turns on AI Quorum checks for this item.
  * @member {Boolean} enable-ai-quorum
  */
 GatewayCreateProducerRabbitMQ.prototype['enable-ai-quorum'] = undefined;
 
 /**
- * Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input) Mirrors commands.AgenticRulesParams — kept separate because ResourceDS cannot embed it (different package, different struct layout).
+ * Deprecated, use update-item. Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)
  * @member {Array.<String>} input-rule
  */
 GatewayCreateProducerRabbitMQ.prototype['input-rule'] = undefined;
@@ -332,7 +332,7 @@ GatewayCreateProducerRabbitMQ.prototype['json'] = false;
 GatewayCreateProducerRabbitMQ.prototype['name'] = undefined;
 
 /**
- * Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
+ * Deprecated, use update-item. Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
  * @member {Array.<String>} output-rule
  */
 GatewayCreateProducerRabbitMQ.prototype['output-rule'] = undefined;

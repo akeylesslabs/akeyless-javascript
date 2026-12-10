@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RequestAccess model module.
  * @module model/RequestAccess
- * @version 5.0.45
+ * @version 5.0.46
  */
 class RequestAccess {
     /**

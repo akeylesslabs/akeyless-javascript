@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The WebTargetDetails model module.
  * @module model/WebTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class WebTargetDetails {
     /**
@@ -47,6 +47,9 @@ class WebTargetDetails {
         if (data) {
             obj = obj || new WebTargetDetails();
 
+            if (data.hasOwnProperty('custom_fields')) {
+                obj['custom_fields'] = ApiClient.convertToType(data['custom_fields'], {'String': 'String'});
+            }
             if (data.hasOwnProperty('url')) {
                 obj['url'] = ApiClient.convertToType(data['url'], 'String');
             }
@@ -72,6 +75,11 @@ class WebTargetDetails {
 }
 
 
+
+/**
+ * @member {Object.<String, String>} custom_fields
+ */
+WebTargetDetails.prototype['custom_fields'] = undefined;
 
 /**
  * @member {String} url

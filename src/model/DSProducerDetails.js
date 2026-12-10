@@ -16,6 +16,7 @@ import AWSGatewayCloudIdentityExternalIdOpt from './AWSGatewayCloudIdentityExter
 import AgenticRules from './AgenticRules';
 import ItemCustomFieldsDetails from './ItemCustomFieldsDetails';
 import ItemTargetAssociation from './ItemTargetAssociation';
+import OracleStandbyDetails from './OracleStandbyDetails';
 import PasswordPolicyInfo from './PasswordPolicyInfo';
 import SecureRemoteAccess from './SecureRemoteAccess';
 import WalletDetails from './WalletDetails';
@@ -23,7 +24,7 @@ import WalletDetails from './WalletDetails';
 /**
  * The DSProducerDetails model module.
  * @module model/DSProducerDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class DSProducerDetails {
     /**
@@ -338,6 +339,9 @@ class DSProducerDetails {
             }
             if (data.hasOwnProperty('create_sync_url')) {
                 obj['create_sync_url'] = ApiClient.convertToType(data['create_sync_url'], 'String');
+            }
+            if (data.hasOwnProperty('custom_fields')) {
+                obj['custom_fields'] = ApiClient.convertToType(data['custom_fields'], {'String': 'String'});
             }
             if (data.hasOwnProperty('db_client_id')) {
                 obj['db_client_id'] = ApiClient.convertToType(data['db_client_id'], 'String');
@@ -779,6 +783,9 @@ class DSProducerDetails {
             }
             if (data.hasOwnProperty('oracle_revocation_statements')) {
                 obj['oracle_revocation_statements'] = ApiClient.convertToType(data['oracle_revocation_statements'], 'String');
+            }
+            if (data.hasOwnProperty('oracle_standby_details')) {
+                obj['oracle_standby_details'] = OracleStandbyDetails.constructFromObject(data['oracle_standby_details']);
             }
             if (data.hasOwnProperty('oracle_wallet_details')) {
                 obj['oracle_wallet_details'] = WalletDetails.constructFromObject(data['oracle_wallet_details']);
@@ -1867,6 +1874,10 @@ class DSProducerDetails {
         if (data['oracle_revocation_statements'] && !(typeof data['oracle_revocation_statements'] === 'string' || data['oracle_revocation_statements'] instanceof String)) {
             throw new Error("Expected the field `oracle_revocation_statements` to be a primitive type in the JSON string but got " + data['oracle_revocation_statements']);
         }
+        // validate the optional field `oracle_standby_details`
+        if (data['oracle_standby_details']) { // data not null
+          OracleStandbyDetails.validateJSON(data['oracle_standby_details']);
+        }
         // validate the optional field `oracle_wallet_details`
         if (data['oracle_wallet_details']) { // data not null
           WalletDetails.validateJSON(data['oracle_wallet_details']);
@@ -2578,6 +2589,11 @@ DSProducerDetails.prototype['connection_type'] = undefined;
  * @member {String} create_sync_url
  */
 DSProducerDetails.prototype['create_sync_url'] = undefined;
+
+/**
+ * @member {Object.<String, String>} custom_fields
+ */
+DSProducerDetails.prototype['custom_fields'] = undefined;
 
 /**
  * @member {String} db_client_id
@@ -3334,6 +3350,11 @@ DSProducerDetails.prototype['oracle_creation_statements'] = undefined;
  * @member {String} oracle_revocation_statements
  */
 DSProducerDetails.prototype['oracle_revocation_statements'] = undefined;
+
+/**
+ * @member {module:model/OracleStandbyDetails} oracle_standby_details
+ */
+DSProducerDetails.prototype['oracle_standby_details'] = undefined;
 
 /**
  * @member {module:model/WalletDetails} oracle_wallet_details

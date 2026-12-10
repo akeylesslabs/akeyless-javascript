@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateRabbitMQTarget model module.
  * @module model/CreateRabbitMQTarget
- * @version 5.0.45
+ * @version 5.0.46
  */
 class CreateRabbitMQTarget {
     /**

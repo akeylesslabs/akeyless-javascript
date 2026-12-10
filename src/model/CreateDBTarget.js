@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateDBTarget model module.
  * @module model/CreateDBTarget
- * @version 5.0.45
+ * @version 5.0.46
  */
 class CreateDBTarget {
     /**
@@ -42,6 +42,8 @@ class CreateDBTarget {
         obj['db-type'] = dbType;
         obj['json'] = false;
         obj['name'] = name;
+        obj['oracle-standby-port'] = 'the primary port). Requires --oracle-standby-host.';
+        obj['oracle-standby-service'] = '--oracle-service-name). Requires --oracle-standby-host.';
         obj['ssl'] = false;
     }
 
@@ -143,8 +145,23 @@ class CreateDBTarget {
             if (data.hasOwnProperty('name')) {
                 obj['name'] = ApiClient.convertToType(data['name'], 'String');
             }
+            if (data.hasOwnProperty('oracle-failover-timeout')) {
+                obj['oracle-failover-timeout'] = ApiClient.convertToType(data['oracle-failover-timeout'], 'Number');
+            }
             if (data.hasOwnProperty('oracle-service-name')) {
                 obj['oracle-service-name'] = ApiClient.convertToType(data['oracle-service-name'], 'String');
+            }
+            if (data.hasOwnProperty('oracle-standby-host')) {
+                obj['oracle-standby-host'] = ApiClient.convertToType(data['oracle-standby-host'], 'String');
+            }
+            if (data.hasOwnProperty('oracle-standby-port')) {
+                obj['oracle-standby-port'] = ApiClient.convertToType(data['oracle-standby-port'], 'String');
+            }
+            if (data.hasOwnProperty('oracle-standby-remove')) {
+                obj['oracle-standby-remove'] = ApiClient.convertToType(data['oracle-standby-remove'], 'Boolean');
+            }
+            if (data.hasOwnProperty('oracle-standby-service')) {
+                obj['oracle-standby-service'] = ApiClient.convertToType(data['oracle-standby-service'], 'String');
             }
             if (data.hasOwnProperty('oracle-wallet-login-type')) {
                 obj['oracle-wallet-login-type'] = ApiClient.convertToType(data['oracle-wallet-login-type'], 'String');
@@ -313,6 +330,18 @@ class CreateDBTarget {
         // ensure the json data is a string
         if (data['oracle-service-name'] && !(typeof data['oracle-service-name'] === 'string' || data['oracle-service-name'] instanceof String)) {
             throw new Error("Expected the field `oracle-service-name` to be a primitive type in the JSON string but got " + data['oracle-service-name']);
+        }
+        // ensure the json data is a string
+        if (data['oracle-standby-host'] && !(typeof data['oracle-standby-host'] === 'string' || data['oracle-standby-host'] instanceof String)) {
+            throw new Error("Expected the field `oracle-standby-host` to be a primitive type in the JSON string but got " + data['oracle-standby-host']);
+        }
+        // ensure the json data is a string
+        if (data['oracle-standby-port'] && !(typeof data['oracle-standby-port'] === 'string' || data['oracle-standby-port'] instanceof String)) {
+            throw new Error("Expected the field `oracle-standby-port` to be a primitive type in the JSON string but got " + data['oracle-standby-port']);
+        }
+        // ensure the json data is a string
+        if (data['oracle-standby-service'] && !(typeof data['oracle-standby-service'] === 'string' || data['oracle-standby-service'] instanceof String)) {
+            throw new Error("Expected the field `oracle-standby-service` to be a primitive type in the JSON string but got " + data['oracle-standby-service']);
         }
         // ensure the json data is a string
         if (data['oracle-wallet-login-type'] && !(typeof data['oracle-wallet-login-type'] === 'string' || data['oracle-wallet-login-type'] instanceof String)) {
@@ -556,10 +585,40 @@ CreateDBTarget.prototype['mongodb-uri-options'] = undefined;
 CreateDBTarget.prototype['name'] = undefined;
 
 /**
+ * Connection timeout per host in seconds, 1-60 (default 3). Requires --oracle-standby-host.
+ * @member {Number} oracle-failover-timeout
+ */
+CreateDBTarget.prototype['oracle-failover-timeout'] = undefined;
+
+/**
  * Oracle db service name
  * @member {String} oracle-service-name
  */
 CreateDBTarget.prototype['oracle-service-name'] = undefined;
+
+/**
+ * Standby DB host. Setting it turns on Primary + Standby mode. On update, the standby flags replace the stored standby.
+ * @member {String} oracle-standby-host
+ */
+CreateDBTarget.prototype['oracle-standby-host'] = undefined;
+
+/**
+ * @member {String} oracle-standby-port
+ * @default 'the primary port). Requires --oracle-standby-host.'
+ */
+CreateDBTarget.prototype['oracle-standby-port'] = 'the primary port). Requires --oracle-standby-host.';
+
+/**
+ * Remove the standby and return the target to Single Host mode (update only).
+ * @member {Boolean} oracle-standby-remove
+ */
+CreateDBTarget.prototype['oracle-standby-remove'] = undefined;
+
+/**
+ * @member {String} oracle-standby-service
+ * @default '--oracle-service-name). Requires --oracle-standby-host.'
+ */
+CreateDBTarget.prototype['oracle-standby-service'] = '--oracle-service-name). Requires --oracle-standby-host.';
 
 /**
  * Oracle Wallet login type (password/mtls)

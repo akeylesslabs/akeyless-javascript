@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayCreateProducerNativeK8S model module.
  * @module model/GatewayCreateProducerNativeK8S
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayCreateProducerNativeK8S {
     /**
@@ -316,7 +316,7 @@ class GatewayCreateProducerNativeK8S {
 GatewayCreateProducerNativeK8S.RequiredProperties = ["name"];
 
 /**
- * Enable or disable Agentic Runtime Authority rule enforcement for this item. Mirrors commands.AgenticRulesParams.AraEnabled.
+ * Deprecated, use update-item. Enable or disable Agentic Runtime Authority rule enforcement for this item.
  * @member {Boolean} ara-enabled
  */
 GatewayCreateProducerNativeK8S.prototype['ara-enabled'] = undefined;
@@ -334,19 +334,19 @@ GatewayCreateProducerNativeK8S.prototype['custom-username-template'] = undefined
 GatewayCreateProducerNativeK8S.prototype['delete_protection'] = undefined;
 
 /**
- * EnableAra is the documented spelling of AraEnabled; --ara-enabled shipped first and stays as an undocumented alias.
+ * Deprecated, use update-item. Turns Agentic Runtime Authority on or off for this item.
  * @member {Boolean} enable-agentic-runtime-authority
  */
 GatewayCreateProducerNativeK8S.prototype['enable-agentic-runtime-authority'] = undefined;
 
 /**
- * Turns on AI Quorum checks for this item.
+ * Deprecated, use update-item. Turns on AI Quorum checks for this item.
  * @member {Boolean} enable-ai-quorum
  */
 GatewayCreateProducerNativeK8S.prototype['enable-ai-quorum'] = undefined;
 
 /**
- * Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input) Mirrors commands.AgenticRulesParams — kept separate because ResourceDS cannot embed it (different package, different struct layout).
+ * Deprecated, use update-item. Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)
  * @member {Array.<String>} input-rule
  */
 GatewayCreateProducerNativeK8S.prototype['input-rule'] = undefined;
@@ -443,7 +443,7 @@ GatewayCreateProducerNativeK8S.prototype['k8s-service-account-type'] = undefined
 GatewayCreateProducerNativeK8S.prototype['name'] = undefined;
 
 /**
- * Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
+ * Deprecated, use update-item. Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
  * @member {Array.<String>} output-rule
  */
 GatewayCreateProducerNativeK8S.prototype['output-rule'] = undefined;

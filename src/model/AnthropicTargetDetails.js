@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AnthropicTargetDetails model module.
  * @module model/AnthropicTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class AnthropicTargetDetails {
     /**
@@ -53,6 +53,9 @@ class AnthropicTargetDetails {
             }
             if (data.hasOwnProperty('api_key')) {
                 obj['api_key'] = ApiClient.convertToType(data['api_key'], 'String');
+            }
+            if (data.hasOwnProperty('compliance_key')) {
+                obj['compliance_key'] = ApiClient.convertToType(data['compliance_key'], 'String');
             }
             if (data.hasOwnProperty('use_gw_cloud_identity')) {
                 obj['use_gw_cloud_identity'] = ApiClient.convertToType(data['use_gw_cloud_identity'], 'Boolean');
@@ -92,6 +95,10 @@ class AnthropicTargetDetails {
         // ensure the json data is a string
         if (data['api_key'] && !(typeof data['api_key'] === 'string' || data['api_key'] instanceof String)) {
             throw new Error("Expected the field `api_key` to be a primitive type in the JSON string but got " + data['api_key']);
+        }
+        // ensure the json data is a string
+        if (data['compliance_key'] && !(typeof data['compliance_key'] === 'string' || data['compliance_key'] instanceof String)) {
+            throw new Error("Expected the field `compliance_key` to be a primitive type in the JSON string but got " + data['compliance_key']);
         }
         // ensure the json data is a string
         if (data['wif_azure_audience'] && !(typeof data['wif_azure_audience'] === 'string' || data['wif_azure_audience'] instanceof String)) {
@@ -137,6 +144,12 @@ AnthropicTargetDetails.prototype['anthropic_url'] = undefined;
 AnthropicTargetDetails.prototype['api_key'] = undefined;
 
 /**
+ * ComplianceKey is an optional Compliance key (sk-ant-api01-...) created in claude.ai > Organization settings > API. It is a second credential next to the API key or the Gateway Cloud Identity, never a replacement: the ISI scanner reads the Compliance API with it. Allowed in both credential modes.
+ * @member {String} compliance_key
+ */
+AnthropicTargetDetails.prototype['compliance_key'] = undefined;
+
+/**
  * UseGatewayCloudIdentity authenticates with Anthropic Workload Identity Federation instead of ApiKey: the Gateway exchanges its own identity token for a short-lived Anthropic access token. ApiKey must be empty. See go/src/targets/llm/anthropic_wif_client.go.
  * @member {Boolean} use_gw_cloud_identity
  */
@@ -155,7 +168,7 @@ AnthropicTargetDetails.prototype['wif_azure_audience'] = undefined;
 AnthropicTargetDetails.prototype['wif_federation_rule_id'] = undefined;
 
 /**
- * WIFIdentityTokenSource selects where the Gateway takes its identity token: file (default, projected Kubernetes or SPIFFE token), gcp (Google Cloud metadata server), aws (STS web identity token) or azure (Microsoft Entra ID).
+ * WIFIdentityTokenSource selects where the Gateway takes its identity token: file (default, projected Kubernetes or SPIFFE token), kubernetes (TokenRequest for the Gateway's own service account), gcp (Google Cloud metadata server), aws (STS web identity token) or azure (Microsoft Entra ID).
  * @member {String} wif_identity_token_source
  */
 AnthropicTargetDetails.prototype['wif_identity_token_source'] = undefined;

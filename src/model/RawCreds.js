@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RawCreds model module.
  * @module model/RawCreds
- * @version 5.0.45
+ * @version 5.0.46
  */
 class RawCreds {
     /**

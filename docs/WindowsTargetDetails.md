@@ -6,6 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **certificate** | **String** |  | [optional] 
 **connectionType** | **String** |  | [optional] 
+**customFields** | **{String: String}** |  | [optional] 
 **domainName** | **String** |  | [optional] 
 **hostname** | **String** |  | [optional] 
 **password** | **String** |  | [optional] 

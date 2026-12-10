@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AzureTargetDetails model module.
  * @module model/AzureTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class AzureTargetDetails {
     /**
@@ -73,6 +73,9 @@ class AzureTargetDetails {
             }
             if (data.hasOwnProperty('connection_type')) {
                 obj['connection_type'] = ApiClient.convertToType(data['connection_type'], 'String');
+            }
+            if (data.hasOwnProperty('custom_fields')) {
+                obj['custom_fields'] = ApiClient.convertToType(data['custom_fields'], {'String': 'String'});
             }
             if (data.hasOwnProperty('expiration_date')) {
                 obj['expiration_date'] = ApiClient.convertToType(data['expiration_date'], 'Date');
@@ -186,6 +189,11 @@ AzureTargetDetails.prototype['azure_username'] = undefined;
  * @member {String} connection_type
  */
 AzureTargetDetails.prototype['connection_type'] = undefined;
+
+/**
+ * @member {Object.<String, String>} custom_fields
+ */
+AzureTargetDetails.prototype['custom_fields'] = undefined;
 
 /**
  * @member {Date} expiration_date

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AzurePayload model module.
  * @module model/AzurePayload
- * @version 5.0.45
+ * @version 5.0.46
  */
 class AzurePayload {
     /**
@@ -47,6 +47,9 @@ class AzurePayload {
         if (data) {
             obj = obj || new AzurePayload();
 
+            if (data.hasOwnProperty('azure_target_id')) {
+                obj['azure_target_id'] = ApiClient.convertToType(data['azure_target_id'], 'Number');
+            }
             if (data.hasOwnProperty('client')) {
                 obj['client'] = ApiClient.convertToType(data['client'], 'String');
             }
@@ -93,6 +96,11 @@ class AzurePayload {
 }
 
 
+
+/**
+ * @member {Number} azure_target_id
+ */
+AzurePayload.prototype['azure_target_id'] = undefined;
 
 /**
  * @member {String} client

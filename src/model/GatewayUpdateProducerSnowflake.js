@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateProducerSnowflake model module.
  * @module model/GatewayUpdateProducerSnowflake
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayUpdateProducerSnowflake {
     /**
@@ -297,7 +297,7 @@ GatewayUpdateProducerSnowflake.prototype['account-password'] = undefined;
 GatewayUpdateProducerSnowflake.prototype['account-username'] = undefined;
 
 /**
- * Enable or disable Agentic Runtime Authority rule enforcement for this item. Mirrors commands.AgenticRulesParams.AraEnabled.
+ * Deprecated, use update-item. Enable or disable Agentic Runtime Authority rule enforcement for this item.
  * @member {Boolean} ara-enabled
  */
 GatewayUpdateProducerSnowflake.prototype['ara-enabled'] = undefined;
@@ -328,19 +328,19 @@ GatewayUpdateProducerSnowflake.prototype['db-name'] = undefined;
 GatewayUpdateProducerSnowflake.prototype['delete_protection'] = undefined;
 
 /**
- * EnableAra is the documented spelling of AraEnabled; --ara-enabled shipped first and stays as an undocumented alias.
+ * Deprecated, use update-item. Turns Agentic Runtime Authority on or off for this item.
  * @member {Boolean} enable-agentic-runtime-authority
  */
 GatewayUpdateProducerSnowflake.prototype['enable-agentic-runtime-authority'] = undefined;
 
 /**
- * Turns on AI Quorum checks for this item.
+ * Deprecated, use update-item. Turns on AI Quorum checks for this item.
  * @member {Boolean} enable-ai-quorum
  */
 GatewayUpdateProducerSnowflake.prototype['enable-ai-quorum'] = undefined;
 
 /**
- * Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input) Mirrors commands.AgenticRulesParams — kept separate because ResourceDS cannot embed it (different package, different struct layout).
+ * Deprecated, use update-item. Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)
  * @member {Array.<String>} input-rule
  */
 GatewayUpdateProducerSnowflake.prototype['input-rule'] = undefined;
@@ -376,7 +376,7 @@ GatewayUpdateProducerSnowflake.prototype['name'] = undefined;
 GatewayUpdateProducerSnowflake.prototype['new-name'] = undefined;
 
 /**
- * Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
+ * Deprecated, use update-item. Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)
  * @member {Array.<String>} output-rule
  */
 GatewayUpdateProducerSnowflake.prototype['output-rule'] = undefined;

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ValidateTokenOutput model module.
  * @module model/ValidateTokenOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class ValidateTokenOutput {
     /**

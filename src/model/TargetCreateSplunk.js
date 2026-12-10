@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetCreateSplunk model module.
  * @module model/TargetCreateSplunk
- * @version 5.0.45
+ * @version 5.0.46
  */
 class TargetCreateSplunk {
     /**
@@ -56,6 +56,9 @@ class TargetCreateSplunk {
 
             if (data.hasOwnProperty('audience')) {
                 obj['audience'] = ApiClient.convertToType(data['audience'], 'String');
+            }
+            if (data.hasOwnProperty('custom-field')) {
+                obj['custom-field'] = ApiClient.convertToType(data['custom-field'], {'String': 'String'});
             }
             if (data.hasOwnProperty('delete_protection')) {
                 obj['delete_protection'] = ApiClient.convertToType(data['delete_protection'], 'String');
@@ -202,6 +205,12 @@ TargetCreateSplunk.RequiredProperties = ["name", "url"];
  * @member {String} audience
  */
 TargetCreateSplunk.prototype['audience'] = undefined;
+
+/**
+ * Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2
+ * @member {Object.<String, String>} custom-field
+ */
+TargetCreateSplunk.prototype['custom-field'] = undefined;
 
 /**
  * Protection from accidental deletion of this object [true/false]

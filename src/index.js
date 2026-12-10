@@ -13,7 +13,9 @@
 
 
 import ApiClient from './ApiClient';
+import AIConnectorOutput from './model/AIConnectorOutput';
 import APIKeyAccessRules from './model/APIKeyAccessRules';
+import ARAAllowedHosts from './model/ARAAllowedHosts';
 import AWSGatewayCloudIdentityExternalIdOpt from './model/AWSGatewayCloudIdentityExternalIdOpt';
 import AWSIAMAccessRules from './model/AWSIAMAccessRules';
 import AWSPayload from './model/AWSPayload';
@@ -39,6 +41,9 @@ import AdminsConfigPart from './model/AdminsConfigPart';
 import AerospikeTargetDetails from './model/AerospikeTargetDetails';
 import AgenticRule from './model/AgenticRule';
 import AgenticRules from './model/AgenticRules';
+import AiConnectorAdd from './model/AiConnectorAdd';
+import AiConnectorList from './model/AiConnectorList';
+import AiConnectorRemove from './model/AiConnectorRemove';
 import AiInsightsConfigPart from './model/AiInsightsConfigPart';
 import AiInsightsSetting from './model/AiInsightsSetting';
 import AiModelEntry from './model/AiModelEntry';
@@ -672,6 +677,7 @@ import GenerateCsr from './model/GenerateCsr';
 import GenerateCsrOutput from './model/GenerateCsrOutput';
 import GenerateIntermediateCA from './model/GenerateIntermediateCA';
 import GenerateIntermediateCAOutput from './model/GenerateIntermediateCAOutput';
+import GenericACMETargetDetails from './model/GenericACMETargetDetails';
 import GetAccountSettings from './model/GetAccountSettings';
 import GetAccountSettingsCommandOutput from './model/GetAccountSettingsCommandOutput';
 import GetAnalyticsData from './model/GetAnalyticsData';
@@ -873,6 +879,7 @@ import OktaTargetDetails from './model/OktaTargetDetails';
 import OnePasswordMigration from './model/OnePasswordMigration';
 import OnePasswordPayload from './model/OnePasswordPayload';
 import OpenAITargetDetails from './model/OpenAITargetDetails';
+import OracleStandbyDetails from './model/OracleStandbyDetails';
 import PKICertificateIssueDetails from './model/PKICertificateIssueDetails';
 import PasswordBreachInfo from './model/PasswordBreachInfo';
 import PasswordExpirationInfo from './model/PasswordExpirationInfo';
@@ -1072,6 +1079,7 @@ import TargetCreateEks from './model/TargetCreateEks';
 import TargetCreateF5BigIp from './model/TargetCreateF5BigIp';
 import TargetCreateGcp from './model/TargetCreateGcp';
 import TargetCreateGemini from './model/TargetCreateGemini';
+import TargetCreateGenericACME from './model/TargetCreateGenericACME';
 import TargetCreateGithub from './model/TargetCreateGithub';
 import TargetCreateGitlab from './model/TargetCreateGitlab';
 import TargetCreateGke from './model/TargetCreateGke';
@@ -1125,6 +1133,7 @@ import TargetUpdateEks from './model/TargetUpdateEks';
 import TargetUpdateF5BigIp from './model/TargetUpdateF5BigIp';
 import TargetUpdateGcp from './model/TargetUpdateGcp';
 import TargetUpdateGemini from './model/TargetUpdateGemini';
+import TargetUpdateGenericACME from './model/TargetUpdateGenericACME';
 import TargetUpdateGithub from './model/TargetUpdateGithub';
 import TargetUpdateGitlab from './model/TargetUpdateGitlab';
 import TargetUpdateGke from './model/TargetUpdateGke';
@@ -1349,7 +1358,7 @@ import V2Api from './api/V2Api';
 * </pre>
 * </p>
 * @module index
-* @version 5.0.45
+* @version 5.0.46
 */
 export {
     /**
@@ -1359,10 +1368,22 @@ export {
     ApiClient,
 
     /**
+     * The AIConnectorOutput model constructor.
+     * @property {module:model/AIConnectorOutput}
+     */
+    AIConnectorOutput,
+
+    /**
      * The APIKeyAccessRules model constructor.
      * @property {module:model/APIKeyAccessRules}
      */
     APIKeyAccessRules,
+
+    /**
+     * The ARAAllowedHosts model constructor.
+     * @property {module:model/ARAAllowedHosts}
+     */
+    ARAAllowedHosts,
 
     /**
      * The AWSGatewayCloudIdentityExternalIdOpt model constructor.
@@ -1513,6 +1534,24 @@ export {
      * @property {module:model/AgenticRules}
      */
     AgenticRules,
+
+    /**
+     * The AiConnectorAdd model constructor.
+     * @property {module:model/AiConnectorAdd}
+     */
+    AiConnectorAdd,
+
+    /**
+     * The AiConnectorList model constructor.
+     * @property {module:model/AiConnectorList}
+     */
+    AiConnectorList,
+
+    /**
+     * The AiConnectorRemove model constructor.
+     * @property {module:model/AiConnectorRemove}
+     */
+    AiConnectorRemove,
 
     /**
      * The AiInsightsConfigPart model constructor.
@@ -5313,6 +5352,12 @@ export {
     GenerateIntermediateCAOutput,
 
     /**
+     * The GenericACMETargetDetails model constructor.
+     * @property {module:model/GenericACMETargetDetails}
+     */
+    GenericACMETargetDetails,
+
+    /**
      * The GetAccountSettings model constructor.
      * @property {module:model/GetAccountSettings}
      */
@@ -6519,6 +6564,12 @@ export {
     OpenAITargetDetails,
 
     /**
+     * The OracleStandbyDetails model constructor.
+     * @property {module:model/OracleStandbyDetails}
+     */
+    OracleStandbyDetails,
+
+    /**
      * The PKICertificateIssueDetails model constructor.
      * @property {module:model/PKICertificateIssueDetails}
      */
@@ -7713,6 +7764,12 @@ export {
     TargetCreateGemini,
 
     /**
+     * The TargetCreateGenericACME model constructor.
+     * @property {module:model/TargetCreateGenericACME}
+     */
+    TargetCreateGenericACME,
+
+    /**
      * The TargetCreateGithub model constructor.
      * @property {module:model/TargetCreateGithub}
      */
@@ -8029,6 +8086,12 @@ export {
      * @property {module:model/TargetUpdateGemini}
      */
     TargetUpdateGemini,
+
+    /**
+     * The TargetUpdateGenericACME model constructor.
+     * @property {module:model/TargetUpdateGenericACME}
+     */
+    TargetUpdateGenericACME,
 
     /**
      * The TargetUpdateGithub model constructor.

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateHashiVaultTarget model module.
  * @module model/UpdateHashiVaultTarget
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UpdateHashiVaultTarget {
     /**
@@ -51,6 +51,9 @@ class UpdateHashiVaultTarget {
         if (data) {
             obj = obj || new UpdateHashiVaultTarget();
 
+            if (data.hasOwnProperty('custom-field')) {
+                obj['custom-field'] = ApiClient.convertToType(data['custom-field'], {'String': 'String'});
+            }
             if (data.hasOwnProperty('description')) {
                 obj['description'] = ApiClient.convertToType(data['description'], 'String');
             }
@@ -179,6 +182,12 @@ class UpdateHashiVaultTarget {
 }
 
 UpdateHashiVaultTarget.RequiredProperties = ["name"];
+
+/**
+ * Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2
+ * @member {Object.<String, String>} custom-field
+ */
+UpdateHashiVaultTarget.prototype['custom-field'] = undefined;
 
 /**
  * Description of the object

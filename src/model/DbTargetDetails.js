@@ -12,12 +12,13 @@
  */
 
 import ApiClient from '../ApiClient';
+import OracleStandbyDetails from './OracleStandbyDetails';
 import WalletDetails from './WalletDetails';
 
 /**
  * The DbTargetDetails model module.
  * @module model/DbTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class DbTargetDetails {
     /**
@@ -105,6 +106,9 @@ class DbTargetDetails {
             }
             if (data.hasOwnProperty('enable_mtls')) {
                 obj['enable_mtls'] = ApiClient.convertToType(data['enable_mtls'], 'Boolean');
+            }
+            if (data.hasOwnProperty('oracle_standby_details')) {
+                obj['oracle_standby_details'] = OracleStandbyDetails.constructFromObject(data['oracle_standby_details']);
             }
             if (data.hasOwnProperty('oracle_wallet_details')) {
                 obj['oracle_wallet_details'] = WalletDetails.constructFromObject(data['oracle_wallet_details']);
@@ -198,6 +202,10 @@ class DbTargetDetails {
         // ensure the json data is a string
         if (data['db_user_name'] && !(typeof data['db_user_name'] === 'string' || data['db_user_name'] instanceof String)) {
             throw new Error("Expected the field `db_user_name` to be a primitive type in the JSON string but got " + data['db_user_name']);
+        }
+        // validate the optional field `oracle_standby_details`
+        if (data['oracle_standby_details']) { // data not null
+          OracleStandbyDetails.validateJSON(data['oracle_standby_details']);
         }
         // validate the optional field `oracle_wallet_details`
         if (data['oracle_wallet_details']) { // data not null
@@ -325,6 +333,11 @@ DbTargetDetails.prototype['db_user_name'] = undefined;
  * @member {Boolean} enable_mtls
  */
 DbTargetDetails.prototype['enable_mtls'] = undefined;
+
+/**
+ * @member {module:model/OracleStandbyDetails} oracle_standby_details
+ */
+DbTargetDetails.prototype['oracle_standby_details'] = undefined;
 
 /**
  * @member {module:model/WalletDetails} oracle_wallet_details

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetCreateAnthropic model module.
  * @module model/TargetCreateAnthropic
- * @version 5.0.45
+ * @version 5.0.46
  */
 class TargetCreateAnthropic {
     /**
@@ -57,6 +57,9 @@ class TargetCreateAnthropic {
             }
             if (data.hasOwnProperty('api-key')) {
                 obj['api-key'] = ApiClient.convertToType(data['api-key'], 'String');
+            }
+            if (data.hasOwnProperty('compliance-key')) {
+                obj['compliance-key'] = ApiClient.convertToType(data['compliance-key'], 'String');
             }
             if (data.hasOwnProperty('delete_protection')) {
                 obj['delete_protection'] = ApiClient.convertToType(data['delete_protection'], 'String');
@@ -135,6 +138,10 @@ class TargetCreateAnthropic {
         // ensure the json data is a string
         if (data['api-key'] && !(typeof data['api-key'] === 'string' || data['api-key'] instanceof String)) {
             throw new Error("Expected the field `api-key` to be a primitive type in the JSON string but got " + data['api-key']);
+        }
+        // ensure the json data is a string
+        if (data['compliance-key'] && !(typeof data['compliance-key'] === 'string' || data['compliance-key'] instanceof String)) {
+            throw new Error("Expected the field `compliance-key` to be a primitive type in the JSON string but got " + data['compliance-key']);
         }
         // ensure the json data is a string
         if (data['delete_protection'] && !(typeof data['delete_protection'] === 'string' || data['delete_protection'] instanceof String)) {
@@ -223,6 +230,12 @@ TargetCreateAnthropic.prototype['anthropic-url'] = 'https://api.anthropic.com';
 TargetCreateAnthropic.prototype['api-key'] = undefined;
 
 /**
+ * Optional Compliance key for ISI scanning, next to the API key or the Gateway cloud identity
+ * @member {String} compliance-key
+ */
+TargetCreateAnthropic.prototype['compliance-key'] = undefined;
+
+/**
  * Protection from accidental deletion of this object [true/false]
  * @member {String} delete_protection
  */
@@ -308,7 +321,7 @@ TargetCreateAnthropic.prototype['wif-azure-audience'] = undefined;
 TargetCreateAnthropic.prototype['wif-federation-rule-id'] = undefined;
 
 /**
- * Where the Gateway reads its identity token: file (default), gcp, aws or azure
+ * Where the Gateway reads its identity token: file (default), kubernetes, gcp, aws or azure
  * @member {String} wif-identity-token-source
  */
 TargetCreateAnthropic.prototype['wif-identity-token-source'] = undefined;

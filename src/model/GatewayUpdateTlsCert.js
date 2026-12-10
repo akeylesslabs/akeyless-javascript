@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateTlsCert model module.
  * @module model/GatewayUpdateTlsCert
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayUpdateTlsCert {
     /**

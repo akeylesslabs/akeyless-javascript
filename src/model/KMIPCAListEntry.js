@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The KMIPCAListEntry model module.
  * @module model/KMIPCAListEntry
- * @version 5.0.45
+ * @version 5.0.46
  */
 class KMIPCAListEntry {
     /**

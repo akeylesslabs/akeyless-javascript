@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The EsmUpdate model module.
  * @module model/EsmUpdate
- * @version 5.0.45
+ * @version 5.0.46
  */
 class EsmUpdate {
     /**

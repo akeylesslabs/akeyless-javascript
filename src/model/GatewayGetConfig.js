@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayGetConfig model module.
  * @module model/GatewayGetConfig
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayGetConfig {
     /**

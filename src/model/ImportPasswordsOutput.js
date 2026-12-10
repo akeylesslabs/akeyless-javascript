@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ImportPasswordsOutput model module.
  * @module model/ImportPasswordsOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class ImportPasswordsOutput {
     /**

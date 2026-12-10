@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateGithubTargetOutput model module.
  * @module model/UpdateGithubTargetOutput
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UpdateGithubTargetOutput {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayCreateMigration model module.
  * @module model/GatewayCreateMigration
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GatewayCreateMigration {
     /**
@@ -1096,7 +1096,7 @@ GatewayCreateMigration.prototype['skip-dry-run'] = 'false';
 GatewayCreateMigration.prototype['target-location'] = undefined;
 
 /**
- * Name of existing target to use to create the migration
+ * Name of an existing target whose credentials the migration uses instead of typed-in credentials (relevant only for AWS, Azure Key Vault, GCP, HashiCorp Vault and K8s migrations)
  * @member {String} target-name
  */
 GatewayCreateMigration.prototype['target-name'] = undefined;

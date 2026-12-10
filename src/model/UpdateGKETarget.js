@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateGKETarget model module.
  * @module model/UpdateGKETarget
- * @version 5.0.45
+ * @version 5.0.46
  */
 class UpdateGKETarget {
     /**

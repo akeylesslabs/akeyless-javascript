@@ -18,7 +18,7 @@ import SshBastionSessionTermination from './SshBastionSessionTermination';
 /**
  * The SshBastionConf model module.
  * @module model/SshBastionConf
- * @version 5.0.45
+ * @version 5.0.46
  */
 class SshBastionConf {
     /**
@@ -49,6 +49,18 @@ class SshBastionConf {
         if (data) {
             obj = obj || new SshBastionConf();
 
+            if (data.hasOwnProperty('allow_agent_forwarding')) {
+                obj['allow_agent_forwarding'] = ApiClient.convertToType(data['allow_agent_forwarding'], 'Boolean');
+            }
+            if (data.hasOwnProperty('allow_port_forwarding')) {
+                obj['allow_port_forwarding'] = ApiClient.convertToType(data['allow_port_forwarding'], 'Boolean');
+            }
+            if (data.hasOwnProperty('capture_keystrokes')) {
+                obj['capture_keystrokes'] = ApiClient.convertToType(data['capture_keystrokes'], 'Boolean');
+            }
+            if (data.hasOwnProperty('capture_output')) {
+                obj['capture_output'] = ApiClient.convertToType(data['capture_output'], 'Boolean');
+            }
             if (data.hasOwnProperty('hide_session_recording')) {
                 obj['hide_session_recording'] = ApiClient.convertToType(data['hide_session_recording'], 'Boolean');
             }
@@ -57,6 +69,15 @@ class SshBastionConf {
             }
             if (data.hasOwnProperty('log_forwarding')) {
                 obj['log_forwarding'] = LogForwardingConfigPart.constructFromObject(data['log_forwarding']);
+            }
+            if (data.hasOwnProperty('mask_patterns')) {
+                obj['mask_patterns'] = ApiClient.convertToType(data['mask_patterns'], ['String']);
+            }
+            if (data.hasOwnProperty('mask_secrets')) {
+                obj['mask_secrets'] = ApiClient.convertToType(data['mask_secrets'], 'Boolean');
+            }
+            if (data.hasOwnProperty('recording_locked')) {
+                obj['recording_locked'] = ApiClient.convertToType(data['recording_locked'], ['String']);
             }
             if (data.hasOwnProperty('session_termination')) {
                 obj['session_termination'] = SshBastionSessionTermination.constructFromObject(data['session_termination']);
@@ -79,6 +100,14 @@ class SshBastionConf {
         if (data['log_forwarding']) { // data not null
           LogForwardingConfigPart.validateJSON(data['log_forwarding']);
         }
+        // ensure the json data is an array
+        if (!Array.isArray(data['mask_patterns'])) {
+            throw new Error("Expected the field `mask_patterns` to be an array in the JSON data but got " + data['mask_patterns']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['recording_locked'])) {
+            throw new Error("Expected the field `recording_locked` to be an array in the JSON data but got " + data['recording_locked']);
+        }
         // validate the optional field `session_termination`
         if (data['session_termination']) { // data not null
           SshBastionSessionTermination.validateJSON(data['session_termination']);
@@ -91,6 +120,30 @@ class SshBastionConf {
 }
 
 
+
+/**
+ * Allow SSH agent forwarding through the bastion, so a session can hop on to further hosts (default false)
+ * @member {Boolean} allow_agent_forwarding
+ */
+SshBastionConf.prototype['allow_agent_forwarding'] = undefined;
+
+/**
+ * Allow SSH port forwarding through the bastion (default false)
+ * @member {Boolean} allow_port_forwarding
+ */
+SshBastionConf.prototype['allow_port_forwarding'] = undefined;
+
+/**
+ * Record every keystroke exactly as entered in SSH session logs, including input typed at hidden prompts such as password prompts (default false)
+ * @member {Boolean} capture_keystrokes
+ */
+SshBastionConf.prototype['capture_keystrokes'] = undefined;
+
+/**
+ * Include the target's terminal output in SSH session logs. When set to false, only executed commands are recorded (default true)
+ * @member {Boolean} capture_output
+ */
+SshBastionConf.prototype['capture_output'] = undefined;
 
 /**
  * @member {Boolean} hide_session_recording
@@ -106,6 +159,24 @@ SshBastionConf.prototype['kexalgs'] = undefined;
  * @member {module:model/LogForwardingConfigPart} log_forwarding
  */
 SshBastionConf.prototype['log_forwarding'] = undefined;
+
+/**
+ * Additional RE2 regular expressions for redacting values from SSH session logs
+ * @member {Array.<String>} mask_patterns
+ */
+SshBastionConf.prototype['mask_patterns'] = undefined;
+
+/**
+ * Redact values that match known secret formats in SSH session logs, replacing them with [masked] (default true)
+ * @member {Boolean} mask_secrets
+ */
+SshBastionConf.prototype['mask_secrets'] = undefined;
+
+/**
+ * Recording settings fixed by a bastion's deployment configuration, shown read only. Ignored on update
+ * @member {Array.<String>} recording_locked
+ */
+SshBastionConf.prototype['recording_locked'] = undefined;
 
 /**
  * @member {module:model/SshBastionSessionTermination} session_termination

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The SSHTargetDetails model module.
  * @module model/SSHTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class SSHTargetDetails {
     /**
@@ -49,6 +49,9 @@ class SSHTargetDetails {
 
             if (data.hasOwnProperty('auth_type')) {
                 obj['auth_type'] = ApiClient.convertToType(data['auth_type'], 'String');
+            }
+            if (data.hasOwnProperty('custom_fields')) {
+                obj['custom_fields'] = ApiClient.convertToType(data['custom_fields'], {'String': 'String'});
             }
             if (data.hasOwnProperty('host')) {
                 obj['host'] = ApiClient.convertToType(data['host'], 'String');
@@ -120,6 +123,11 @@ class SSHTargetDetails {
  * @member {String} auth_type
  */
 SSHTargetDetails.prototype['auth_type'] = undefined;
+
+/**
+ * @member {Object.<String, String>} custom_fields
+ */
+SSHTargetDetails.prototype['custom_fields'] = undefined;
 
 /**
  * @member {String} host

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The MongoDBTargetDetails model module.
  * @module model/MongoDBTargetDetails
- * @version 5.0.45
+ * @version 5.0.46
  */
 class MongoDBTargetDetails {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GrantedRole model module.
  * @module model/GrantedRole
- * @version 5.0.45
+ * @version 5.0.46
  */
 class GrantedRole {
     /**

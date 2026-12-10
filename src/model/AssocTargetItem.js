@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AssocTargetItem model module.
  * @module model/AssocTargetItem
- * @version 5.0.45
+ * @version 5.0.46
  */
 class AssocTargetItem {
     /**
