@@ -18,7 +18,7 @@ import GrantedRole from './GrantedRole';
 /**
  * The GetGroupOutput model module.
  * @module model/GetGroupOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GetGroupOutput {
     /**

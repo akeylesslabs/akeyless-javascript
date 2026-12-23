@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateRole model module.
  * @module model/UpdateRole
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UpdateRole {
     /**
@@ -52,6 +52,9 @@ class UpdateRole {
         if (data) {
             obj = obj || new UpdateRole();
 
+            if (data.hasOwnProperty('add-tag')) {
+                obj['add-tag'] = ApiClient.convertToType(data['add-tag'], ['String']);
+            }
             if (data.hasOwnProperty('analytics-access')) {
                 obj['analytics-access'] = ApiClient.convertToType(data['analytics-access'], 'String');
             }
@@ -97,6 +100,9 @@ class UpdateRole {
             if (data.hasOwnProperty('reverse-rbac-access')) {
                 obj['reverse-rbac-access'] = ApiClient.convertToType(data['reverse-rbac-access'], 'String');
             }
+            if (data.hasOwnProperty('rm-tag')) {
+                obj['rm-tag'] = ApiClient.convertToType(data['rm-tag'], ['String']);
+            }
             if (data.hasOwnProperty('sra-reports-access')) {
                 obj['sra-reports-access'] = ApiClient.convertToType(data['sra-reports-access'], 'String');
             }
@@ -127,6 +133,10 @@ class UpdateRole {
             if (!data.hasOwnProperty(property)) {
                 throw new Error("The required field `" + property + "` is not found in the JSON data: " + JSON.stringify(data));
             }
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['add-tag'])) {
+            throw new Error("Expected the field `add-tag` to be an array in the JSON data but got " + data['add-tag']);
         }
         // ensure the json data is a string
         if (data['analytics-access'] && !(typeof data['analytics-access'] === 'string' || data['analytics-access'] instanceof String)) {
@@ -184,6 +194,10 @@ class UpdateRole {
         if (data['reverse-rbac-access'] && !(typeof data['reverse-rbac-access'] === 'string' || data['reverse-rbac-access'] instanceof String)) {
             throw new Error("Expected the field `reverse-rbac-access` to be a primitive type in the JSON string but got " + data['reverse-rbac-access']);
         }
+        // ensure the json data is an array
+        if (!Array.isArray(data['rm-tag'])) {
+            throw new Error("Expected the field `rm-tag` to be an array in the JSON data but got " + data['rm-tag']);
+        }
         // ensure the json data is a string
         if (data['sra-reports-access'] && !(typeof data['sra-reports-access'] === 'string' || data['sra-reports-access'] instanceof String)) {
             throw new Error("Expected the field `sra-reports-access` to be a primitive type in the JSON string but got " + data['sra-reports-access']);
@@ -212,6 +226,12 @@ class UpdateRole {
 }
 
 UpdateRole.RequiredProperties = ["name"];
+
+/**
+ * List of the new tags that will be attached to this object
+ * @member {Array.<String>} add-tag
+ */
+UpdateRole.prototype['add-tag'] = undefined;
 
 /**
  * Allow this role to view analytics. Currently only 'none', 'own', 'all' values are supported, allowing associated auth methods to view reports produced by the same auth methods.
@@ -305,6 +325,12 @@ UpdateRole.prototype['new-name'] = undefined;
  * @member {String} reverse-rbac-access
  */
 UpdateRole.prototype['reverse-rbac-access'] = undefined;
+
+/**
+ * List of the existing tags that will be removed from this object
+ * @member {Array.<String>} rm-tag
+ */
+UpdateRole.prototype['rm-tag'] = undefined;
 
 /**
  * Allow this role to view SRA Clusters. Currently only 'none', 'scoped', 'all' values are supported.

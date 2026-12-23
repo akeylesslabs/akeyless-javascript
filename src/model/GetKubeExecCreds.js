@@ -16,12 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The GetKubeExecCreds model module.
  * @module model/GetKubeExecCreds
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GetKubeExecCreds {
     /**
      * Constructs a new <code>GetKubeExecCreds</code>.
-     * getKubeExecCreds is a command that gets credentials for authentication with Kubernetes cluster based on a PKI cert issuer.
+     * getKubeExecCreds is a command that gets credentials for authentication with Kubernetes cluster based on a PKI cert issuer. [Deprecated: Use clm create certificate --output-mode kube-exec-creds command]
      * @alias module:model/GetKubeExecCreds
      * @param certIssuerName {String} The name of the PKI certificate issuer
      */

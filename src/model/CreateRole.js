@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateRole model module.
  * @module model/CreateRole
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CreateRole {
     /**
@@ -97,6 +97,9 @@ class CreateRole {
             }
             if (data.hasOwnProperty('sra-reports-access')) {
                 obj['sra-reports-access'] = ApiClient.convertToType(data['sra-reports-access'], 'String');
+            }
+            if (data.hasOwnProperty('tags')) {
+                obj['tags'] = ApiClient.convertToType(data['tags'], ['String']);
             }
             if (data.hasOwnProperty('token')) {
                 obj['token'] = ApiClient.convertToType(data['token'], 'String');
@@ -185,6 +188,10 @@ class CreateRole {
         // ensure the json data is a string
         if (data['sra-reports-access'] && !(typeof data['sra-reports-access'] === 'string' || data['sra-reports-access'] instanceof String)) {
             throw new Error("Expected the field `sra-reports-access` to be a primitive type in the JSON string but got " + data['sra-reports-access']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['tags'])) {
+            throw new Error("Expected the field `tags` to be an array in the JSON data but got " + data['tags']);
         }
         // ensure the json data is a string
         if (data['token'] && !(typeof data['token'] === 'string' || data['token'] instanceof String)) {
@@ -307,6 +314,12 @@ CreateRole.prototype['reverse-rbac-access'] = undefined;
  * @member {String} sra-reports-access
  */
 CreateRole.prototype['sra-reports-access'] = undefined;
+
+/**
+ * Add tags attached to this object
+ * @member {Array.<String>} tags
+ */
+CreateRole.prototype['tags'] = undefined;
 
 /**
  * Authentication token (see `/auth` and `/configure`)

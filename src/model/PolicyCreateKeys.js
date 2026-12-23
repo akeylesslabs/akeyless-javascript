@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The PolicyCreateKeys model module.
  * @module model/PolicyCreateKeys
- * @version 5.0.47
+ * @version 5.0.48
  */
 class PolicyCreateKeys {
     /**

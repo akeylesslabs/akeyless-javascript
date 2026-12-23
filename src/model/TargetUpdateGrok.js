@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateGrok model module.
  * @module model/TargetUpdateGrok
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TargetUpdateGrok {
     /**

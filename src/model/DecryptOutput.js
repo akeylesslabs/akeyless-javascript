@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DecryptOutput model module.
  * @module model/DecryptOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DecryptOutput {
     /**

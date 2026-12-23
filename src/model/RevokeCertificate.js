@@ -16,12 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The RevokeCertificate model module.
  * @module model/RevokeCertificate
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RevokeCertificate {
     /**
      * Constructs a new <code>RevokeCertificate</code>.
-     * RevokeCertificate is a command that revokes a certificate and adds it to the crl
+     * RevokeCertificate is a command that revokes a certificate and adds it to the crl [Deprecated: Use clm revoke certificate command]
      * @alias module:model/RevokeCertificate
      */
     constructor() { 

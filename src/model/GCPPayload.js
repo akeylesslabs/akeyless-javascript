@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GCPPayload model module.
  * @module model/GCPPayload
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GCPPayload {
     /**

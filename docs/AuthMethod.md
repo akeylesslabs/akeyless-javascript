@@ -23,6 +23,7 @@ Name | Type | Description | Notes
 **isApproved** | **Boolean** |  | [optional] 
 **modificationDate** | **Date** |  | [optional] 
 **owner** | **String** |  | [optional] 
+**tags** | **[String]** |  | [optional] 
 **uidExpirationEvents** | [**[UidExpirationEvent]**](UidExpirationEvent.md) |  | [optional] 
 
 

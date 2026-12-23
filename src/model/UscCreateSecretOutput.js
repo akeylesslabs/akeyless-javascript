@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UscCreateSecretOutput model module.
  * @module model/UscCreateSecretOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UscCreateSecretOutput {
     /**

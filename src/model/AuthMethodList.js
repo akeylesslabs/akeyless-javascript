@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodList model module.
  * @module model/AuthMethodList
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AuthMethodList {
     /**
@@ -61,6 +61,9 @@ class AuthMethodList {
             if (data.hasOwnProperty('pagination-token')) {
                 obj['pagination-token'] = ApiClient.convertToType(data['pagination-token'], 'String');
             }
+            if (data.hasOwnProperty('tag')) {
+                obj['tag'] = ApiClient.convertToType(data['tag'], 'String');
+            }
             if (data.hasOwnProperty('token')) {
                 obj['token'] = ApiClient.convertToType(data['token'], 'String');
             }
@@ -91,6 +94,10 @@ class AuthMethodList {
         // ensure the json data is a string
         if (data['pagination-token'] && !(typeof data['pagination-token'] === 'string' || data['pagination-token'] instanceof String)) {
             throw new Error("Expected the field `pagination-token` to be a primitive type in the JSON string but got " + data['pagination-token']);
+        }
+        // ensure the json data is a string
+        if (data['tag'] && !(typeof data['tag'] === 'string' || data['tag'] instanceof String)) {
+            throw new Error("Expected the field `tag` to be a primitive type in the JSON string but got " + data['tag']);
         }
         // ensure the json data is a string
         if (data['token'] && !(typeof data['token'] === 'string' || data['token'] instanceof String)) {
@@ -137,6 +144,12 @@ AuthMethodList.prototype['owner'] = undefined;
  * @member {String} pagination-token
  */
 AuthMethodList.prototype['pagination-token'] = undefined;
+
+/**
+ * Filter by tag
+ * @member {String} tag
+ */
+AuthMethodList.prototype['tag'] = undefined;
 
 /**
  * Authentication token (see `/auth` and `/configure`)

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CustomerFragmentConfig model module.
  * @module model/CustomerFragmentConfig
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CustomerFragmentConfig {
     /**

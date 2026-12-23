@@ -19,7 +19,7 @@ import NullString from './NullString';
 /**
  * The CertificateChainInfo model module.
  * @module model/CertificateChainInfo
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CertificateChainInfo {
     /**

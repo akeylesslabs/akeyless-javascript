@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodUpdateGcp model module.
  * @module model/AuthMethodUpdateGcp
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AuthMethodUpdateGcp {
     /**
@@ -59,6 +59,9 @@ class AuthMethodUpdateGcp {
 
             if (data.hasOwnProperty('access-expires')) {
                 obj['access-expires'] = ApiClient.convertToType(data['access-expires'], 'Number');
+            }
+            if (data.hasOwnProperty('add-tag')) {
+                obj['add-tag'] = ApiClient.convertToType(data['add-tag'], ['String']);
             }
             if (data.hasOwnProperty('allowed-client-type')) {
                 obj['allowed-client-type'] = ApiClient.convertToType(data['allowed-client-type'], ['String']);
@@ -120,6 +123,9 @@ class AuthMethodUpdateGcp {
             if (data.hasOwnProperty('product-type')) {
                 obj['product-type'] = ApiClient.convertToType(data['product-type'], ['String']);
             }
+            if (data.hasOwnProperty('rm-tag')) {
+                obj['rm-tag'] = ApiClient.convertToType(data['rm-tag'], ['String']);
+            }
             if (data.hasOwnProperty('service-account-creds-data')) {
                 obj['service-account-creds-data'] = ApiClient.convertToType(data['service-account-creds-data'], 'String');
             }
@@ -150,6 +156,10 @@ class AuthMethodUpdateGcp {
             if (!data.hasOwnProperty(property)) {
                 throw new Error("The required field `" + property + "` is not found in the JSON data: " + JSON.stringify(data));
             }
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['add-tag'])) {
+            throw new Error("Expected the field `add-tag` to be an array in the JSON data but got " + data['add-tag']);
         }
         // ensure the json data is an array
         if (!Array.isArray(data['allowed-client-type'])) {
@@ -219,6 +229,10 @@ class AuthMethodUpdateGcp {
         if (!Array.isArray(data['product-type'])) {
             throw new Error("Expected the field `product-type` to be an array in the JSON data but got " + data['product-type']);
         }
+        // ensure the json data is an array
+        if (!Array.isArray(data['rm-tag'])) {
+            throw new Error("Expected the field `rm-tag` to be an array in the JSON data but got " + data['rm-tag']);
+        }
         // ensure the json data is a string
         if (data['service-account-creds-data'] && !(typeof data['service-account-creds-data'] === 'string' || data['service-account-creds-data'] instanceof String)) {
             throw new Error("Expected the field `service-account-creds-data` to be a primitive type in the JSON string but got " + data['service-account-creds-data']);
@@ -254,6 +268,12 @@ AuthMethodUpdateGcp.RequiredProperties = ["audience", "name", "type"];
  * @default 0
  */
 AuthMethodUpdateGcp.prototype['access-expires'] = 0;
+
+/**
+ * List of the new tags that will be attached to this object
+ * @member {Array.<String>} add-tag
+ */
+AuthMethodUpdateGcp.prototype['add-tag'] = undefined;
 
 /**
  * limit the auth method usage for specific client types [cli,ui,gateway-admin,sdk,mobile,extension]
@@ -377,6 +397,12 @@ AuthMethodUpdateGcp.prototype['owner'] = undefined;
  * @member {Array.<String>} product-type
  */
 AuthMethodUpdateGcp.prototype['product-type'] = undefined;
+
+/**
+ * List of the existing tags that will be removed from this object
+ * @member {Array.<String>} rm-tag
+ */
+AuthMethodUpdateGcp.prototype['rm-tag'] = undefined;
 
 /**
  * ServiceAccount credentials data instead of giving a file path, base64 encoded

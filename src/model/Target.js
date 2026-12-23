@@ -19,7 +19,7 @@ import TargetItemAssociation from './TargetItemAssociation';
 /**
  * The Target model module.
  * @module model/Target
- * @version 5.0.47
+ * @version 5.0.48
  */
 class Target {
     /**
@@ -73,6 +73,9 @@ class Target {
             }
             if (data.hasOwnProperty('delete_protection')) {
                 obj['delete_protection'] = ApiClient.convertToType(data['delete_protection'], 'Boolean');
+            }
+            if (data.hasOwnProperty('in_recycle_bin')) {
+                obj['in_recycle_bin'] = ApiClient.convertToType(data['in_recycle_bin'], 'Boolean');
             }
             if (data.hasOwnProperty('is_access_request_enabled')) {
                 obj['is_access_request_enabled'] = ApiClient.convertToType(data['is_access_request_enabled'], 'Boolean');
@@ -246,6 +249,12 @@ Target.prototype['creation_date'] = undefined;
  * @member {Boolean} delete_protection
  */
 Target.prototype['delete_protection'] = undefined;
+
+/**
+ * InRecycleBin is read-only: true when the target is in the Recycle Bin.
+ * @member {Boolean} in_recycle_bin
+ */
+Target.prototype['in_recycle_bin'] = undefined;
 
 /**
  * @member {Boolean} is_access_request_enabled

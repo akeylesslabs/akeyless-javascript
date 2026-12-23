@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TmpUserData model module.
  * @module model/TmpUserData
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TmpUserData {
     /**

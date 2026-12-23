@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The SignPKICertWithClassicKey model module.
  * @module model/SignPKICertWithClassicKey
- * @version 5.0.47
+ * @version 5.0.48
  */
 class SignPKICertWithClassicKey {
     /**

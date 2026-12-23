@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UscDeleteSecretOutput model module.
  * @module model/UscDeleteSecretOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UscDeleteSecretOutput {
     /**

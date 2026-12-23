@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayCreateProducerVenafi model module.
  * @module model/GatewayCreateProducerVenafi
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GatewayCreateProducerVenafi {
     /**

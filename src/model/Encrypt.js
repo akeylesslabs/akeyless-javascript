@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The Encrypt model module.
  * @module model/Encrypt
- * @version 5.0.47
+ * @version 5.0.48
  */
 class Encrypt {
     /**

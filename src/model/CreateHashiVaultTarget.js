@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateHashiVaultTarget model module.
  * @module model/CreateHashiVaultTarget
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CreateHashiVaultTarget {
     /**

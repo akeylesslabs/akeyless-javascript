@@ -16,11 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The GetCertificateValue model module.
  * @module model/GetCertificateValue
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GetCertificateValue {
     /**
      * Constructs a new <code>GetCertificateValue</code>.
+     * getCertificateValue is a command that gets a certificate value. [Deprecated: Use clm get certificate command]
      * @alias module:model/GetCertificateValue
      */
     constructor() { 
@@ -55,6 +56,9 @@ class GetCertificateValue {
             }
             if (data.hasOwnProperty('display-id')) {
                 obj['display-id'] = ApiClient.convertToType(data['display-id'], 'String');
+            }
+            if (data.hasOwnProperty('extract-pem')) {
+                obj['extract-pem'] = ApiClient.convertToType(data['extract-pem'], 'Boolean');
             }
             if (data.hasOwnProperty('format')) {
                 obj['format'] = ApiClient.convertToType(data['format'], 'String');
@@ -157,7 +161,13 @@ GetCertificateValue.prototype['cert-issuer-name'] = undefined;
 GetCertificateValue.prototype['display-id'] = undefined;
 
 /**
- * Format to download the certificate in [pem/pfx/jks], pfx/jks require a password
+ * If set, a certificate stored as pfx/p12 is returned as a PEM chain and a PEM private key instead of the stored file
+ * @member {Boolean} extract-pem
+ */
+GetCertificateValue.prototype['extract-pem'] = undefined;
+
+/**
+ * Format to download the certificate in [pem/pfx/jks], jks requires a password, and so does pfx unless the certificate was imported as pfx and --include-private-key is set (then it is downloaded as it is, with its private key)
  * @member {String} format
  * @default 'pem'
  */
@@ -171,7 +181,7 @@ GetCertificateValue.prototype['format'] = 'pem';
 GetCertificateValue.prototype['ignore-cache'] = 'false';
 
 /**
- * If set, includes the private key in the pfx/jks file, only relevant when format is pfx or jks
+ * If set, includes the private key in the pfx/jks file, only relevant when format is pfx or jks. For a certificate imported as pfx, it also lets format pfx without a password return the stored file as it is
  * @member {Boolean} include-private-key
  */
 GetCertificateValue.prototype['include-private-key'] = undefined;
@@ -202,7 +212,7 @@ GetCertificateValue.prototype['leaf-only'] = undefined;
 GetCertificateValue.prototype['name'] = undefined;
 
 /**
- * Password to protect the pfx/jks file, required when format is pfx or jks
+ * Password to protect the pfx/jks file, required when format is jks, and when format is pfx unless the certificate was imported as pfx and --include-private-key is set (then it is downloaded as it is, with its private key)
  * @member {String} password
  */
 GetCertificateValue.prototype['password'] = undefined;

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretUpdateMongodb model module.
  * @module model/RotatedSecretUpdateMongodb
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RotatedSecretUpdateMongodb {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UsageEventSetting model module.
  * @module model/UsageEventSetting
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UsageEventSetting {
     /**

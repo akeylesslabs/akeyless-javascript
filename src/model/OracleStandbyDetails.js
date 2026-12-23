@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The OracleStandbyDetails model module.
  * @module model/OracleStandbyDetails
- * @version 5.0.47
+ * @version 5.0.48
  */
 class OracleStandbyDetails {
     /**

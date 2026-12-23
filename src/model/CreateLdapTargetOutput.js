@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateLdapTargetOutput model module.
  * @module model/CreateLdapTargetOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CreateLdapTargetOutput {
     /**

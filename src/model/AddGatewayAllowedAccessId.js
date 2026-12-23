@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AddGatewayAllowedAccessId model module.
  * @module model/AddGatewayAllowedAccessId
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AddGatewayAllowedAccessId {
     /**

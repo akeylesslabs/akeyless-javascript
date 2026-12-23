@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ShareItem model module.
  * @module model/ShareItem
- * @version 5.0.47
+ * @version 5.0.48
  */
 class ShareItem {
     /**

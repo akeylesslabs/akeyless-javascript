@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The KmipRotateCAOutput model module.
  * @module model/KmipRotateCAOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class KmipRotateCAOutput {
     /**

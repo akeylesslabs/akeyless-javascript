@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateESM model module.
  * @module model/CreateESM
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CreateESM {
     /**

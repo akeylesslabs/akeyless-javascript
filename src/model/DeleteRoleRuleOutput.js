@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DeleteRoleRuleOutput model module.
  * @module model/DeleteRoleRuleOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DeleteRoleRuleOutput {
     /**

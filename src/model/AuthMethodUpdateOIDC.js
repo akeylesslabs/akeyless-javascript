@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodUpdateOIDC model module.
  * @module model/AuthMethodUpdateOIDC
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AuthMethodUpdateOIDC {
     /**
@@ -57,6 +57,9 @@ class AuthMethodUpdateOIDC {
 
             if (data.hasOwnProperty('access-expires')) {
                 obj['access-expires'] = ApiClient.convertToType(data['access-expires'], 'Number');
+            }
+            if (data.hasOwnProperty('add-tag')) {
+                obj['add-tag'] = ApiClient.convertToType(data['add-tag'], ['String']);
             }
             if (data.hasOwnProperty('allowed-client-type')) {
                 obj['allowed-client-type'] = ApiClient.convertToType(data['allowed-client-type'], ['String']);
@@ -124,6 +127,9 @@ class AuthMethodUpdateOIDC {
             if (data.hasOwnProperty('required-scopes-prefix')) {
                 obj['required-scopes-prefix'] = ApiClient.convertToType(data['required-scopes-prefix'], 'String');
             }
+            if (data.hasOwnProperty('rm-tag')) {
+                obj['rm-tag'] = ApiClient.convertToType(data['rm-tag'], ['String']);
+            }
             if (data.hasOwnProperty('scim-bearer-access-id')) {
                 obj['scim-bearer-access-id'] = ApiClient.convertToType(data['scim-bearer-access-id'], 'String');
             }
@@ -163,6 +169,10 @@ class AuthMethodUpdateOIDC {
             if (!data.hasOwnProperty(property)) {
                 throw new Error("The required field `" + property + "` is not found in the JSON data: " + JSON.stringify(data));
             }
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['add-tag'])) {
+            throw new Error("Expected the field `add-tag` to be an array in the JSON data but got " + data['add-tag']);
         }
         // ensure the json data is an array
         if (!Array.isArray(data['allowed-client-type'])) {
@@ -240,6 +250,10 @@ class AuthMethodUpdateOIDC {
         if (data['required-scopes-prefix'] && !(typeof data['required-scopes-prefix'] === 'string' || data['required-scopes-prefix'] instanceof String)) {
             throw new Error("Expected the field `required-scopes-prefix` to be a primitive type in the JSON string but got " + data['required-scopes-prefix']);
         }
+        // ensure the json data is an array
+        if (!Array.isArray(data['rm-tag'])) {
+            throw new Error("Expected the field `rm-tag` to be an array in the JSON data but got " + data['rm-tag']);
+        }
         // ensure the json data is a string
         if (data['scim-bearer-access-id'] && !(typeof data['scim-bearer-access-id'] === 'string' || data['scim-bearer-access-id'] instanceof String)) {
             throw new Error("Expected the field `scim-bearer-access-id` to be a primitive type in the JSON string but got " + data['scim-bearer-access-id']);
@@ -287,6 +301,12 @@ AuthMethodUpdateOIDC.RequiredProperties = ["name", "unique-identifier"];
  * @default 0
  */
 AuthMethodUpdateOIDC.prototype['access-expires'] = 0;
+
+/**
+ * List of the new tags that will be attached to this object
+ * @member {Array.<String>} add-tag
+ */
+AuthMethodUpdateOIDC.prototype['add-tag'] = undefined;
 
 /**
  * limit the auth method usage for specific client types [cli,ui,gateway-admin,sdk,mobile,extension]
@@ -421,6 +441,12 @@ AuthMethodUpdateOIDC.prototype['required-scopes'] = undefined;
  * @member {String} required-scopes-prefix
  */
 AuthMethodUpdateOIDC.prototype['required-scopes-prefix'] = undefined;
+
+/**
+ * List of the existing tags that will be removed from this object
+ * @member {Array.<String>} rm-tag
+ */
+AuthMethodUpdateOIDC.prototype['rm-tag'] = undefined;
 
 /**
  * Access ID of the API Key auth method the IdP uses as the SCIM bearer

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodCreateGcp model module.
  * @module model/AuthMethodCreateGcp
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AuthMethodCreateGcp {
     /**
@@ -120,6 +120,9 @@ class AuthMethodCreateGcp {
             if (data.hasOwnProperty('service-account-creds-data')) {
                 obj['service-account-creds-data'] = ApiClient.convertToType(data['service-account-creds-data'], 'String');
             }
+            if (data.hasOwnProperty('tags')) {
+                obj['tags'] = ApiClient.convertToType(data['tags'], ['String']);
+            }
             if (data.hasOwnProperty('token')) {
                 obj['token'] = ApiClient.convertToType(data['token'], 'String');
             }
@@ -215,6 +218,10 @@ class AuthMethodCreateGcp {
         // ensure the json data is a string
         if (data['service-account-creds-data'] && !(typeof data['service-account-creds-data'] === 'string' || data['service-account-creds-data'] instanceof String)) {
             throw new Error("Expected the field `service-account-creds-data` to be a primitive type in the JSON string but got " + data['service-account-creds-data']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['tags'])) {
+            throw new Error("Expected the field `tags` to be an array in the JSON data but got " + data['tags']);
         }
         // ensure the json data is a string
         if (data['token'] && !(typeof data['token'] === 'string' || data['token'] instanceof String)) {
@@ -370,6 +377,12 @@ AuthMethodCreateGcp.prototype['product-type'] = undefined;
  * @member {String} service-account-creds-data
  */
 AuthMethodCreateGcp.prototype['service-account-creds-data'] = undefined;
+
+/**
+ * Add tags attached to this object
+ * @member {Array.<String>} tags
+ */
+AuthMethodCreateGcp.prototype['tags'] = undefined;
 
 /**
  * Authentication token (see `/auth` and `/configure`)

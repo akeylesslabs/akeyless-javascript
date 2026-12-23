@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodCreateAwsIam model module.
  * @module model/AuthMethodCreateAwsIam
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AuthMethodCreateAwsIam {
     /**
@@ -122,6 +122,9 @@ class AuthMethodCreateAwsIam {
             if (data.hasOwnProperty('sts-url')) {
                 obj['sts-url'] = ApiClient.convertToType(data['sts-url'], 'String');
             }
+            if (data.hasOwnProperty('tags')) {
+                obj['tags'] = ApiClient.convertToType(data['tags'], ['String']);
+            }
             if (data.hasOwnProperty('token')) {
                 obj['token'] = ApiClient.convertToType(data['token'], 'String');
             }
@@ -218,6 +221,10 @@ class AuthMethodCreateAwsIam {
         // ensure the json data is a string
         if (data['sts-url'] && !(typeof data['sts-url'] === 'string' || data['sts-url'] instanceof String)) {
             throw new Error("Expected the field `sts-url` to be a primitive type in the JSON string but got " + data['sts-url']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['tags'])) {
+            throw new Error("Expected the field `tags` to be an array in the JSON data but got " + data['tags']);
         }
         // ensure the json data is a string
         if (data['token'] && !(typeof data['token'] === 'string' || data['token'] instanceof String)) {
@@ -375,6 +382,12 @@ AuthMethodCreateAwsIam.prototype['product-type'] = undefined;
  * @default 'https://sts.amazonaws.com'
  */
 AuthMethodCreateAwsIam.prototype['sts-url'] = 'https://sts.amazonaws.com';
+
+/**
+ * Add tags attached to this object
+ * @member {Array.<String>} tags
+ */
+AuthMethodCreateAwsIam.prototype['tags'] = undefined;
 
 /**
  * Authentication token (see `/auth` and `/configure`)

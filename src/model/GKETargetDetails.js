@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GKETargetDetails model module.
  * @module model/GKETargetDetails
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GKETargetDetails {
     /**

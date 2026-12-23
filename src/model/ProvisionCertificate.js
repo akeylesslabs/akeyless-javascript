@@ -16,12 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The ProvisionCertificate model module.
  * @module model/ProvisionCertificate
- * @version 5.0.47
+ * @version 5.0.48
  */
 class ProvisionCertificate {
     /**
      * Constructs a new <code>ProvisionCertificate</code>.
-     * provisionCertificate is a command that provisions a certificate content to a target
+     * provisionCertificate is a command that provisions a certificate content to a target [Deprecated: Use clm provision target --reprovision command]
      * @alias module:model/ProvisionCertificate
      * @param name {String} Certificate name
      */

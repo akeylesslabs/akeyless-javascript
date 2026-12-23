@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayStopProducer model module.
  * @module model/GatewayStopProducer
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GatewayStopProducer {
     /**

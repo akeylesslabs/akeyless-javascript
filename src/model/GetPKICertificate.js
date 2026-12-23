@@ -16,11 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The GetPKICertificate model module.
  * @module model/GetPKICertificate
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GetPKICertificate {
     /**
      * Constructs a new <code>GetPKICertificate</code>.
+     * GetPKICertificate is a command that generates PKI certificate. [Deprecated: Use clm create certificate command]
      * @alias module:model/GetPKICertificate
      * @param certIssuerName {String} The name of the PKI certificate issuer
      */

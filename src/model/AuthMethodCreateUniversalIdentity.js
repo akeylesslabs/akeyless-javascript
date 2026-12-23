@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodCreateUniversalIdentity model module.
  * @module model/AuthMethodCreateUniversalIdentity
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AuthMethodCreateUniversalIdentity {
     /**
@@ -107,6 +107,9 @@ class AuthMethodCreateUniversalIdentity {
             if (data.hasOwnProperty('product-type')) {
                 obj['product-type'] = ApiClient.convertToType(data['product-type'], ['String']);
             }
+            if (data.hasOwnProperty('tags')) {
+                obj['tags'] = ApiClient.convertToType(data['tags'], ['String']);
+            }
             if (data.hasOwnProperty('token')) {
                 obj['token'] = ApiClient.convertToType(data['token'], 'String');
             }
@@ -177,6 +180,10 @@ class AuthMethodCreateUniversalIdentity {
         // ensure the json data is an array
         if (!Array.isArray(data['product-type'])) {
             throw new Error("Expected the field `product-type` to be an array in the JSON data but got " + data['product-type']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['tags'])) {
+            throw new Error("Expected the field `tags` to be an array in the JSON data but got " + data['tags']);
         }
         // ensure the json data is a string
         if (data['token'] && !(typeof data['token'] === 'string' || data['token'] instanceof String)) {
@@ -304,6 +311,12 @@ AuthMethodCreateUniversalIdentity.prototype['owner'] = undefined;
  * @member {Array.<String>} product-type
  */
 AuthMethodCreateUniversalIdentity.prototype['product-type'] = undefined;
+
+/**
+ * Add tags attached to this object
+ * @member {Array.<String>} tags
+ */
+AuthMethodCreateUniversalIdentity.prototype['tags'] = undefined;
 
 /**
  * Authentication token (see `/auth` and `/configure`)

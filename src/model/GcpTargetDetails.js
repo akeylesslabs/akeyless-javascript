@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GcpTargetDetails model module.
  * @module model/GcpTargetDetails
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GcpTargetDetails {
     /**

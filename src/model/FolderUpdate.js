@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The FolderUpdate model module.
  * @module model/FolderUpdate
- * @version 5.0.47
+ * @version 5.0.48
  */
 class FolderUpdate {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateAuthMethodOCIOutput model module.
  * @module model/UpdateAuthMethodOCIOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UpdateAuthMethodOCIOutput {
     /**

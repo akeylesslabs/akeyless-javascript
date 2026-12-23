@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UidGenerateTokenOutput model module.
  * @module model/UidGenerateTokenOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UidGenerateTokenOutput {
     /**

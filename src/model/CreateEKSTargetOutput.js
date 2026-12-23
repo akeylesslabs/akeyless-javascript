@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateEKSTargetOutput model module.
  * @module model/CreateEKSTargetOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CreateEKSTargetOutput {
     /**

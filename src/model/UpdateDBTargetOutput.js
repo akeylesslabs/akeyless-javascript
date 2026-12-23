@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateDBTargetOutput model module.
  * @module model/UpdateDBTargetOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UpdateDBTargetOutput {
     /**

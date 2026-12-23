@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodUpdateOauth2 model module.
  * @module model/AuthMethodUpdateOauth2
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AuthMethodUpdateOauth2 {
     /**
@@ -57,6 +57,9 @@ class AuthMethodUpdateOauth2 {
 
             if (data.hasOwnProperty('access-expires')) {
                 obj['access-expires'] = ApiClient.convertToType(data['access-expires'], 'Number');
+            }
+            if (data.hasOwnProperty('add-tag')) {
+                obj['add-tag'] = ApiClient.convertToType(data['add-tag'], ['String']);
             }
             if (data.hasOwnProperty('allowed-client-type')) {
                 obj['allowed-client-type'] = ApiClient.convertToType(data['allowed-client-type'], ['String']);
@@ -124,6 +127,9 @@ class AuthMethodUpdateOauth2 {
             if (data.hasOwnProperty('product-type')) {
                 obj['product-type'] = ApiClient.convertToType(data['product-type'], ['String']);
             }
+            if (data.hasOwnProperty('rm-tag')) {
+                obj['rm-tag'] = ApiClient.convertToType(data['rm-tag'], ['String']);
+            }
             if (data.hasOwnProperty('subclaims-delimiters')) {
                 obj['subclaims-delimiters'] = ApiClient.convertToType(data['subclaims-delimiters'], ['String']);
             }
@@ -151,6 +157,10 @@ class AuthMethodUpdateOauth2 {
             if (!data.hasOwnProperty(property)) {
                 throw new Error("The required field `" + property + "` is not found in the JSON data: " + JSON.stringify(data));
             }
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['add-tag'])) {
+            throw new Error("Expected the field `add-tag` to be an array in the JSON data but got " + data['add-tag']);
         }
         // ensure the json data is an array
         if (!Array.isArray(data['allowed-client-type'])) {
@@ -229,6 +239,10 @@ class AuthMethodUpdateOauth2 {
             throw new Error("Expected the field `product-type` to be an array in the JSON data but got " + data['product-type']);
         }
         // ensure the json data is an array
+        if (!Array.isArray(data['rm-tag'])) {
+            throw new Error("Expected the field `rm-tag` to be an array in the JSON data but got " + data['rm-tag']);
+        }
+        // ensure the json data is an array
         if (!Array.isArray(data['subclaims-delimiters'])) {
             throw new Error("Expected the field `subclaims-delimiters` to be an array in the JSON data but got " + data['subclaims-delimiters']);
         }
@@ -259,6 +273,12 @@ AuthMethodUpdateOauth2.RequiredProperties = ["name", "unique-identifier"];
  * @default 0
  */
 AuthMethodUpdateOauth2.prototype['access-expires'] = 0;
+
+/**
+ * List of the new tags that will be attached to this object
+ * @member {Array.<String>} add-tag
+ */
+AuthMethodUpdateOauth2.prototype['add-tag'] = undefined;
 
 /**
  * limit the auth method usage for specific client types [cli,ui,gateway-admin,sdk,mobile,extension]
@@ -393,6 +413,12 @@ AuthMethodUpdateOauth2.prototype['owner'] = undefined;
  * @member {Array.<String>} product-type
  */
 AuthMethodUpdateOauth2.prototype['product-type'] = undefined;
+
+/**
+ * List of the existing tags that will be removed from this object
+ * @member {Array.<String>} rm-tag
+ */
+AuthMethodUpdateOauth2.prototype['rm-tag'] = undefined;
 
 /**
  * A list of additional sub claims delimiters (relevant only for SAML, OIDC, OAuth2/JWT)

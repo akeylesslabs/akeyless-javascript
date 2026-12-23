@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateMigration model module.
  * @module model/GatewayUpdateMigration
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GatewayUpdateMigration {
     /**

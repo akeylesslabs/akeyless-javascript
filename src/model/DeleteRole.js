@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DeleteRole model module.
  * @module model/DeleteRole
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DeleteRole {
     /**

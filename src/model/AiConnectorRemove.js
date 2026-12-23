@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AiConnectorRemove model module.
  * @module model/AiConnectorRemove
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AiConnectorRemove {
     /**

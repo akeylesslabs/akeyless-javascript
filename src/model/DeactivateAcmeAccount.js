@@ -16,12 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The DeactivateAcmeAccount model module.
  * @module model/DeactivateAcmeAccount
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DeactivateAcmeAccount {
     /**
      * Constructs a new <code>DeactivateAcmeAccount</code>.
-     * deactivateAcmeAccount is a command that Deactivates \\ Deletes an acme external account
+     * deactivateAcmeAccount is a command that Deactivates \\ Deletes an acme external account [Deprecated: Use clm acme account deactivate command]
      * @alias module:model/DeactivateAcmeAccount
      * @param acmeAccountId {String} The acme account id to deactivate
      * @param certIssuerName {String} The name of the PKI certificate issuer

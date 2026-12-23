@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RuleAssigner model module.
  * @module model/RuleAssigner
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RuleAssigner {
     /**

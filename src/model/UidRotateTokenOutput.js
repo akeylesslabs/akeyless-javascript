@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UidRotateTokenOutput model module.
  * @module model/UidRotateTokenOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UidRotateTokenOutput {
     /**

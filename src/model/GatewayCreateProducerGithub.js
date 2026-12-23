@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayCreateProducerGithub model module.
  * @module model/GatewayCreateProducerGithub
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GatewayCreateProducerGithub {
     /**

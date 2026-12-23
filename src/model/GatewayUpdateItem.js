@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateItem model module.
  * @module model/GatewayUpdateItem
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GatewayUpdateItem {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GwUpdateRemoteAccessSessionLogsLogzIo model module.
  * @module model/GwUpdateRemoteAccessSessionLogsLogzIo
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GwUpdateRemoteAccessSessionLogsLogzIo {
     /**

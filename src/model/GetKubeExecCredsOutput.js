@@ -17,7 +17,7 @@ import ClientData from './ClientData';
 /**
  * The GetKubeExecCredsOutput model module.
  * @module model/GetKubeExecCredsOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GetKubeExecCredsOutput {
     /**

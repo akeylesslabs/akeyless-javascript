@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateGenericACME model module.
  * @module model/TargetUpdateGenericACME
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TargetUpdateGenericACME {
     /**

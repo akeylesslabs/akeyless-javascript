@@ -18,7 +18,7 @@ import MockPayload from './MockPayload';
 /**
  * The MockMigration model module.
  * @module model/MockMigration
- * @version 5.0.47
+ * @version 5.0.48
  */
 class MockMigration {
     /**

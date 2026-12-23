@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DeleteItemsOutput model module.
  * @module model/DeleteItemsOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DeleteItemsOutput {
     /**

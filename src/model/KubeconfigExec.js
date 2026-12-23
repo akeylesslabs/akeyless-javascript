@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The KubeconfigExec model module.
  * @module model/KubeconfigExec
- * @version 5.0.47
+ * @version 5.0.48
  */
 class KubeconfigExec {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayGetK8SAuthConfigOutput model module.
  * @module model/GatewayGetK8SAuthConfigOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GatewayGetK8SAuthConfigOutput {
     /**
@@ -85,6 +85,9 @@ class GatewayGetK8SAuthConfigOutput {
             }
             if (data.hasOwnProperty('k8s_pub_keys_pem')) {
                 obj['k8s_pub_keys_pem'] = ApiClient.convertToType(data['k8s_pub_keys_pem'], ['String']);
+            }
+            if (data.hasOwnProperty('k8s_tls_server_name')) {
+                obj['k8s_tls_server_name'] = ApiClient.convertToType(data['k8s_tls_server_name'], 'String');
             }
             if (data.hasOwnProperty('k8s_token_reviewer_jwt')) {
                 obj['k8s_token_reviewer_jwt'] = ApiClient.convertToType(data['k8s_token_reviewer_jwt'], 'String');
@@ -157,6 +160,10 @@ class GatewayGetK8SAuthConfigOutput {
         // ensure the json data is an array
         if (!Array.isArray(data['k8s_pub_keys_pem'])) {
             throw new Error("Expected the field `k8s_pub_keys_pem` to be an array in the JSON data but got " + data['k8s_pub_keys_pem']);
+        }
+        // ensure the json data is a string
+        if (data['k8s_tls_server_name'] && !(typeof data['k8s_tls_server_name'] === 'string' || data['k8s_tls_server_name'] instanceof String)) {
+            throw new Error("Expected the field `k8s_tls_server_name` to be a primitive type in the JSON string but got " + data['k8s_tls_server_name']);
         }
         // ensure the json data is a string
         if (data['k8s_token_reviewer_jwt'] && !(typeof data['k8s_token_reviewer_jwt'] === 'string' || data['k8s_token_reviewer_jwt'] instanceof String)) {
@@ -262,6 +269,12 @@ GatewayGetK8SAuthConfigOutput.prototype['k8s_issuer'] = undefined;
  * @member {Array.<String>} k8s_pub_keys_pem
  */
 GatewayGetK8SAuthConfigOutput.prototype['k8s_pub_keys_pem'] = undefined;
+
+/**
+ * K8STLSServerName is the hostname used to verify the API server certificate and sent as TLS SNI
+ * @member {String} k8s_tls_server_name
+ */
+GatewayGetK8SAuthConfigOutput.prototype['k8s_tls_server_name'] = undefined;
 
 /**
  * K8STokenReviewerJWT is the bearer for clusterApiTypeK8s, used during TokenReview API call

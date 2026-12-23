@@ -17,7 +17,7 @@ import DSProducerDetails from './DSProducerDetails';
 /**
  * The GatewayCreateProducerGoogleWorkspaceOutput model module.
  * @module model/GatewayCreateProducerGoogleWorkspaceOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GatewayCreateProducerGoogleWorkspaceOutput {
     /**

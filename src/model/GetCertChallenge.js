@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GetCertChallenge model module.
  * @module model/GetCertChallenge
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GetCertChallenge {
     /**

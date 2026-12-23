@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AcmeAccount model module.
  * @module model/AcmeAccount
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AcmeAccount {
     /**

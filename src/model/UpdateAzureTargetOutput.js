@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateAzureTargetOutput model module.
  * @module model/UpdateAzureTargetOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UpdateAzureTargetOutput {
     /**

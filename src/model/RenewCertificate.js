@@ -16,11 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The RenewCertificate model module.
  * @module model/RenewCertificate
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RenewCertificate {
     /**
      * Constructs a new <code>RenewCertificate</code>.
+     * RenewCertificate is a command that renews a PKI certificate. [Deprecated: Use clm renew certificate command]
      * @alias module:model/RenewCertificate
      */
     constructor() { 

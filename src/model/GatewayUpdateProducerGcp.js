@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateProducerGcp model module.
  * @module model/GatewayUpdateProducerGcp
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GatewayUpdateProducerGcp {
     /**

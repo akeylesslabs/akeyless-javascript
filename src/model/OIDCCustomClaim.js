@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The OIDCCustomClaim model module.
  * @module model/OIDCCustomClaim
- * @version 5.0.47
+ * @version 5.0.48
  */
 class OIDCCustomClaim {
     /**

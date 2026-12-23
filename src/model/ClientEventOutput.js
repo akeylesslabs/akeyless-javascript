@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ClientEventOutput model module.
  * @module model/ClientEventOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class ClientEventOutput {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodCreateAzureAD model module.
  * @module model/AuthMethodCreateAzureAD
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AuthMethodCreateAzureAD {
     /**
@@ -136,6 +136,9 @@ class AuthMethodCreateAzureAD {
             if (data.hasOwnProperty('product-type')) {
                 obj['product-type'] = ApiClient.convertToType(data['product-type'], ['String']);
             }
+            if (data.hasOwnProperty('tags')) {
+                obj['tags'] = ApiClient.convertToType(data['tags'], ['String']);
+            }
             if (data.hasOwnProperty('token')) {
                 obj['token'] = ApiClient.convertToType(data['token'], 'String');
             }
@@ -248,6 +251,10 @@ class AuthMethodCreateAzureAD {
         // ensure the json data is an array
         if (!Array.isArray(data['product-type'])) {
             throw new Error("Expected the field `product-type` to be an array in the JSON data but got " + data['product-type']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['tags'])) {
+            throw new Error("Expected the field `tags` to be an array in the JSON data but got " + data['tags']);
         }
         // ensure the json data is a string
         if (data['token'] && !(typeof data['token'] === 'string' || data['token'] instanceof String)) {
@@ -431,6 +438,12 @@ AuthMethodCreateAzureAD.prototype['owner'] = undefined;
  * @member {Array.<String>} product-type
  */
 AuthMethodCreateAzureAD.prototype['product-type'] = undefined;
+
+/**
+ * Add tags attached to this object
+ * @member {Array.<String>} tags
+ */
+AuthMethodCreateAzureAD.prototype['tags'] = undefined;
 
 /**
  * Authentication token (see `/auth` and `/configure`)

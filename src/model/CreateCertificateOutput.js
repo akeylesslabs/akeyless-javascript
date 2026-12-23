@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateCertificateOutput model module.
  * @module model/CreateCertificateOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CreateCertificateOutput {
     /**

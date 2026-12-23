@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AiInsightsSetting model module.
  * @module model/AiInsightsSetting
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AiInsightsSetting {
     /**

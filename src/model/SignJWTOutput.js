@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The SignJWTOutput model module.
  * @module model/SignJWTOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class SignJWTOutput {
     /**

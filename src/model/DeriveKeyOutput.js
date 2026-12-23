@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DeriveKeyOutput model module.
  * @module model/DeriveKeyOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DeriveKeyOutput {
     /**

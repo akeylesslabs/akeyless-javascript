@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateGitlab model module.
  * @module model/TargetUpdateGitlab
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TargetUpdateGitlab {
     /**

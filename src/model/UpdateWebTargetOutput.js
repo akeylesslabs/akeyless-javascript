@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateWebTargetOutput model module.
  * @module model/UpdateWebTargetOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UpdateWebTargetOutput {
     /**

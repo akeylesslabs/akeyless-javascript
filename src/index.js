@@ -42,8 +42,34 @@ import AerospikeTargetDetails from './model/AerospikeTargetDetails';
 import AgenticRule from './model/AgenticRule';
 import AgenticRules from './model/AgenticRules';
 import AiConnectorAdd from './model/AiConnectorAdd';
+import AiConnectorAddAws from './model/AiConnectorAddAws';
+import AiConnectorAddAzure from './model/AiConnectorAddAzure';
+import AiConnectorAddCassandra from './model/AiConnectorAddCassandra';
+import AiConnectorAddCustom from './model/AiConnectorAddCustom';
+import AiConnectorAddCustomBearerToken from './model/AiConnectorAddCustomBearerToken';
+import AiConnectorAddCustomOAuthAuthCode from './model/AiConnectorAddCustomOAuthAuthCode';
+import AiConnectorAddCustomOAuthClientCreds from './model/AiConnectorAddCustomOAuthClientCreds';
+import AiConnectorAddEks from './model/AiConnectorAddEks';
+import AiConnectorAddGcp from './model/AiConnectorAddGcp';
+import AiConnectorAddGithub from './model/AiConnectorAddGithub';
+import AiConnectorAddGke from './model/AiConnectorAddGke';
+import AiConnectorAddHanaDb from './model/AiConnectorAddHanaDb';
+import AiConnectorAddK8s from './model/AiConnectorAddK8s';
+import AiConnectorAddLdap from './model/AiConnectorAddLdap';
+import AiConnectorAddLinked from './model/AiConnectorAddLinked';
+import AiConnectorAddMongoDb from './model/AiConnectorAddMongoDb';
+import AiConnectorAddMsSql from './model/AiConnectorAddMsSql';
+import AiConnectorAddMySql from './model/AiConnectorAddMySql';
+import AiConnectorAddOracle from './model/AiConnectorAddOracle';
+import AiConnectorAddPostgreSql from './model/AiConnectorAddPostgreSql';
+import AiConnectorAddRedis from './model/AiConnectorAddRedis';
+import AiConnectorAddRedshift from './model/AiConnectorAddRedshift';
+import AiConnectorAddSnowflake from './model/AiConnectorAddSnowflake';
+import AiConnectorAddSsh from './model/AiConnectorAddSsh';
+import AiConnectorAddWindows from './model/AiConnectorAddWindows';
 import AiConnectorList from './model/AiConnectorList';
 import AiConnectorRemove from './model/AiConnectorRemove';
+import AiConnectorUpdateTools from './model/AiConnectorUpdateTools';
 import AiInsightsConfigPart from './model/AiInsightsConfigPart';
 import AiInsightsSetting from './model/AiInsightsSetting';
 import AiModelEntry from './model/AiModelEntry';
@@ -154,6 +180,56 @@ import ClientEvent from './model/ClientEvent';
 import ClientEventOutput from './model/ClientEventOutput';
 import ClientUsageInfo from './model/ClientUsageInfo';
 import ClientsUsageReport from './model/ClientsUsageReport';
+import ClmAcmeAccount from './model/ClmAcmeAccount';
+import ClmAcmeAccountDeactivate from './model/ClmAcmeAccountDeactivate';
+import ClmAcmeAccountList from './model/ClmAcmeAccountList';
+import ClmAcmeAccountListOutput from './model/ClmAcmeAccountListOutput';
+import ClmAcmeEabGenerate from './model/ClmAcmeEabGenerate';
+import ClmAcmeEabGenerateOutput from './model/ClmAcmeEabGenerateOutput';
+import ClmCreateCertificate from './model/ClmCreateCertificate';
+import ClmCreateCertificateOutput from './model/ClmCreateCertificateOutput';
+import ClmCreateChainOfTrust from './model/ClmCreateChainOfTrust';
+import ClmCreateChainOfTrustOutput from './model/ClmCreateChainOfTrustOutput';
+import ClmCreateCsr from './model/ClmCreateCsr';
+import ClmCreateCsrOutput from './model/ClmCreateCsrOutput';
+import ClmCreateExternalCAIssuer from './model/ClmCreateExternalCAIssuer';
+import ClmCreateIntermediateCAIssuer from './model/ClmCreateIntermediateCAIssuer';
+import ClmCreateIntermediateOutput from './model/ClmCreateIntermediateOutput';
+import ClmCreateIssuerOutput from './model/ClmCreateIssuerOutput';
+import ClmCreateRootCAIssuer from './model/ClmCreateRootCAIssuer';
+import ClmCreateSignerKey from './model/ClmCreateSignerKey';
+import ClmCreateSignerKeyOutput from './model/ClmCreateSignerKeyOutput';
+import ClmDeleteCertificate from './model/ClmDeleteCertificate';
+import ClmDeleteIssuer from './model/ClmDeleteIssuer';
+import ClmDeleteParams from './model/ClmDeleteParams';
+import ClmDiscoverRun from './model/ClmDiscoverRun';
+import ClmDiscoverRunOutput from './model/ClmDiscoverRunOutput';
+import ClmDiscoverSchedule from './model/ClmDiscoverSchedule';
+import ClmDiscoverScheduleOutput from './model/ClmDiscoverScheduleOutput';
+import ClmExternalCAParams from './model/ClmExternalCAParams';
+import ClmGetCertificate from './model/ClmGetCertificate';
+import ClmGetCertificateOutput from './model/ClmGetCertificateOutput';
+import ClmGetIssuer from './model/ClmGetIssuer';
+import ClmImportCertificate from './model/ClmImportCertificate';
+import ClmImportCertificateOutput from './model/ClmImportCertificateOutput';
+import ClmIssuerParams from './model/ClmIssuerParams';
+import ClmKeyGenFlags from './model/ClmKeyGenFlags';
+import ClmLinkIssuer from './model/ClmLinkIssuer';
+import ClmLinkIssuerOutput from './model/ClmLinkIssuerOutput';
+import ClmListCertificate from './model/ClmListCertificate';
+import ClmListIssuer from './model/ClmListIssuer';
+import ClmListParams from './model/ClmListParams';
+import ClmProvisionTarget from './model/ClmProvisionTarget';
+import ClmRenewCertificate from './model/ClmRenewCertificate';
+import ClmRenewCertificateOutput from './model/ClmRenewCertificateOutput';
+import ClmRevokeCertificate from './model/ClmRevokeCertificate';
+import ClmUpdateCertificate from './model/ClmUpdateCertificate';
+import ClmUpdateCertificateOutput from './model/ClmUpdateCertificateOutput';
+import ClmUpdateExternalCAIssuer from './model/ClmUpdateExternalCAIssuer';
+import ClmUpdateIntermediateCAIssuer from './model/ClmUpdateIntermediateCAIssuer';
+import ClmUpdateIssuerCommon from './model/ClmUpdateIssuerCommon';
+import ClmUpdateIssuerOutput from './model/ClmUpdateIssuerOutput';
+import ClmUpdateRootCAIssuer from './model/ClmUpdateRootCAIssuer';
 import CloudflareTargetDetails from './model/CloudflareTargetDetails';
 import ConfigChange from './model/ConfigChange';
 import ConfigHash from './model/ConfigHash';
@@ -745,6 +821,7 @@ import ImportPasswords from './model/ImportPasswords';
 import ImportPasswordsOutput from './model/ImportPasswordsOutput';
 import ImporterInfo from './model/ImporterInfo';
 import InjectorCertificateEvent from './model/InjectorCertificateEvent';
+import IssuerEndpoints from './model/IssuerEndpoints';
 import IssuerOverviewInfo from './model/IssuerOverviewInfo';
 import Item from './model/Item';
 import ItemCustomFieldsDetails from './model/ItemCustomFieldsDetails';
@@ -1055,6 +1132,7 @@ import StaticSecretDeleteSync from './model/StaticSecretDeleteSync';
 import StaticSecretDeleteSyncOutput from './model/StaticSecretDeleteSyncOutput';
 import StaticSecretDetailsInfo from './model/StaticSecretDetailsInfo';
 import StaticSecretSync from './model/StaticSecretSync';
+import SubToolPermission from './model/SubToolPermission';
 import SumologicLogForwardingConfig from './model/SumologicLogForwardingConfig';
 import SyncCounters from './model/SyncCounters';
 import SyslogLogForwardingConfig from './model/SyslogLogForwardingConfig';
@@ -1164,6 +1242,8 @@ import TmpUserData from './model/TmpUserData';
 import Tokenize from './model/Tokenize';
 import TokenizeOutput from './model/TokenizeOutput';
 import TokenizerInfo from './model/TokenizerInfo';
+import ToolPermission from './model/ToolPermission';
+import ToolPermissions from './model/ToolPermissions';
 import UIDTokenDetails from './model/UIDTokenDetails';
 import UidCreateChildToken from './model/UidCreateChildToken';
 import UidCreateChildTokenOutput from './model/UidCreateChildTokenOutput';
@@ -1358,7 +1438,7 @@ import V2Api from './api/V2Api';
 * </pre>
 * </p>
 * @module index
-* @version 5.0.47
+* @version 5.0.48
 */
 export {
     /**
@@ -1542,6 +1622,156 @@ export {
     AiConnectorAdd,
 
     /**
+     * The AiConnectorAddAws model constructor.
+     * @property {module:model/AiConnectorAddAws}
+     */
+    AiConnectorAddAws,
+
+    /**
+     * The AiConnectorAddAzure model constructor.
+     * @property {module:model/AiConnectorAddAzure}
+     */
+    AiConnectorAddAzure,
+
+    /**
+     * The AiConnectorAddCassandra model constructor.
+     * @property {module:model/AiConnectorAddCassandra}
+     */
+    AiConnectorAddCassandra,
+
+    /**
+     * The AiConnectorAddCustom model constructor.
+     * @property {module:model/AiConnectorAddCustom}
+     */
+    AiConnectorAddCustom,
+
+    /**
+     * The AiConnectorAddCustomBearerToken model constructor.
+     * @property {module:model/AiConnectorAddCustomBearerToken}
+     */
+    AiConnectorAddCustomBearerToken,
+
+    /**
+     * The AiConnectorAddCustomOAuthAuthCode model constructor.
+     * @property {module:model/AiConnectorAddCustomOAuthAuthCode}
+     */
+    AiConnectorAddCustomOAuthAuthCode,
+
+    /**
+     * The AiConnectorAddCustomOAuthClientCreds model constructor.
+     * @property {module:model/AiConnectorAddCustomOAuthClientCreds}
+     */
+    AiConnectorAddCustomOAuthClientCreds,
+
+    /**
+     * The AiConnectorAddEks model constructor.
+     * @property {module:model/AiConnectorAddEks}
+     */
+    AiConnectorAddEks,
+
+    /**
+     * The AiConnectorAddGcp model constructor.
+     * @property {module:model/AiConnectorAddGcp}
+     */
+    AiConnectorAddGcp,
+
+    /**
+     * The AiConnectorAddGithub model constructor.
+     * @property {module:model/AiConnectorAddGithub}
+     */
+    AiConnectorAddGithub,
+
+    /**
+     * The AiConnectorAddGke model constructor.
+     * @property {module:model/AiConnectorAddGke}
+     */
+    AiConnectorAddGke,
+
+    /**
+     * The AiConnectorAddHanaDb model constructor.
+     * @property {module:model/AiConnectorAddHanaDb}
+     */
+    AiConnectorAddHanaDb,
+
+    /**
+     * The AiConnectorAddK8s model constructor.
+     * @property {module:model/AiConnectorAddK8s}
+     */
+    AiConnectorAddK8s,
+
+    /**
+     * The AiConnectorAddLdap model constructor.
+     * @property {module:model/AiConnectorAddLdap}
+     */
+    AiConnectorAddLdap,
+
+    /**
+     * The AiConnectorAddLinked model constructor.
+     * @property {module:model/AiConnectorAddLinked}
+     */
+    AiConnectorAddLinked,
+
+    /**
+     * The AiConnectorAddMongoDb model constructor.
+     * @property {module:model/AiConnectorAddMongoDb}
+     */
+    AiConnectorAddMongoDb,
+
+    /**
+     * The AiConnectorAddMsSql model constructor.
+     * @property {module:model/AiConnectorAddMsSql}
+     */
+    AiConnectorAddMsSql,
+
+    /**
+     * The AiConnectorAddMySql model constructor.
+     * @property {module:model/AiConnectorAddMySql}
+     */
+    AiConnectorAddMySql,
+
+    /**
+     * The AiConnectorAddOracle model constructor.
+     * @property {module:model/AiConnectorAddOracle}
+     */
+    AiConnectorAddOracle,
+
+    /**
+     * The AiConnectorAddPostgreSql model constructor.
+     * @property {module:model/AiConnectorAddPostgreSql}
+     */
+    AiConnectorAddPostgreSql,
+
+    /**
+     * The AiConnectorAddRedis model constructor.
+     * @property {module:model/AiConnectorAddRedis}
+     */
+    AiConnectorAddRedis,
+
+    /**
+     * The AiConnectorAddRedshift model constructor.
+     * @property {module:model/AiConnectorAddRedshift}
+     */
+    AiConnectorAddRedshift,
+
+    /**
+     * The AiConnectorAddSnowflake model constructor.
+     * @property {module:model/AiConnectorAddSnowflake}
+     */
+    AiConnectorAddSnowflake,
+
+    /**
+     * The AiConnectorAddSsh model constructor.
+     * @property {module:model/AiConnectorAddSsh}
+     */
+    AiConnectorAddSsh,
+
+    /**
+     * The AiConnectorAddWindows model constructor.
+     * @property {module:model/AiConnectorAddWindows}
+     */
+    AiConnectorAddWindows,
+
+    /**
      * The AiConnectorList model constructor.
      * @property {module:model/AiConnectorList}
      */
@@ -1552,6 +1782,12 @@ export {
      * @property {module:model/AiConnectorRemove}
      */
     AiConnectorRemove,
+
+    /**
+     * The AiConnectorUpdateTools model constructor.
+     * @property {module:model/AiConnectorUpdateTools}
+     */
+    AiConnectorUpdateTools,
 
     /**
      * The AiInsightsConfigPart model constructor.
@@ -2212,6 +2448,306 @@ export {
      * @property {module:model/ClientsUsageReport}
      */
     ClientsUsageReport,
+
+    /**
+     * The ClmAcmeAccount model constructor.
+     * @property {module:model/ClmAcmeAccount}
+     */
+    ClmAcmeAccount,
+
+    /**
+     * The ClmAcmeAccountDeactivate model constructor.
+     * @property {module:model/ClmAcmeAccountDeactivate}
+     */
+    ClmAcmeAccountDeactivate,
+
+    /**
+     * The ClmAcmeAccountList model constructor.
+     * @property {module:model/ClmAcmeAccountList}
+     */
+    ClmAcmeAccountList,
+
+    /**
+     * The ClmAcmeAccountListOutput model constructor.
+     * @property {module:model/ClmAcmeAccountListOutput}
+     */
+    ClmAcmeAccountListOutput,
+
+    /**
+     * The ClmAcmeEabGenerate model constructor.
+     * @property {module:model/ClmAcmeEabGenerate}
+     */
+    ClmAcmeEabGenerate,
+
+    /**
+     * The ClmAcmeEabGenerateOutput model constructor.
+     * @property {module:model/ClmAcmeEabGenerateOutput}
+     */
+    ClmAcmeEabGenerateOutput,
+
+    /**
+     * The ClmCreateCertificate model constructor.
+     * @property {module:model/ClmCreateCertificate}
+     */
+    ClmCreateCertificate,
+
+    /**
+     * The ClmCreateCertificateOutput model constructor.
+     * @property {module:model/ClmCreateCertificateOutput}
+     */
+    ClmCreateCertificateOutput,
+
+    /**
+     * The ClmCreateChainOfTrust model constructor.
+     * @property {module:model/ClmCreateChainOfTrust}
+     */
+    ClmCreateChainOfTrust,
+
+    /**
+     * The ClmCreateChainOfTrustOutput model constructor.
+     * @property {module:model/ClmCreateChainOfTrustOutput}
+     */
+    ClmCreateChainOfTrustOutput,
+
+    /**
+     * The ClmCreateCsr model constructor.
+     * @property {module:model/ClmCreateCsr}
+     */
+    ClmCreateCsr,
+
+    /**
+     * The ClmCreateCsrOutput model constructor.
+     * @property {module:model/ClmCreateCsrOutput}
+     */
+    ClmCreateCsrOutput,
+
+    /**
+     * The ClmCreateExternalCAIssuer model constructor.
+     * @property {module:model/ClmCreateExternalCAIssuer}
+     */
+    ClmCreateExternalCAIssuer,
+
+    /**
+     * The ClmCreateIntermediateCAIssuer model constructor.
+     * @property {module:model/ClmCreateIntermediateCAIssuer}
+     */
+    ClmCreateIntermediateCAIssuer,
+
+    /**
+     * The ClmCreateIntermediateOutput model constructor.
+     * @property {module:model/ClmCreateIntermediateOutput}
+     */
+    ClmCreateIntermediateOutput,
+
+    /**
+     * The ClmCreateIssuerOutput model constructor.
+     * @property {module:model/ClmCreateIssuerOutput}
+     */
+    ClmCreateIssuerOutput,
+
+    /**
+     * The ClmCreateRootCAIssuer model constructor.
+     * @property {module:model/ClmCreateRootCAIssuer}
+     */
+    ClmCreateRootCAIssuer,
+
+    /**
+     * The ClmCreateSignerKey model constructor.
+     * @property {module:model/ClmCreateSignerKey}
+     */
+    ClmCreateSignerKey,
+
+    /**
+     * The ClmCreateSignerKeyOutput model constructor.
+     * @property {module:model/ClmCreateSignerKeyOutput}
+     */
+    ClmCreateSignerKeyOutput,
+
+    /**
+     * The ClmDeleteCertificate model constructor.
+     * @property {module:model/ClmDeleteCertificate}
+     */
+    ClmDeleteCertificate,
+
+    /**
+     * The ClmDeleteIssuer model constructor.
+     * @property {module:model/ClmDeleteIssuer}
+     */
+    ClmDeleteIssuer,
+
+    /**
+     * The ClmDeleteParams model constructor.
+     * @property {module:model/ClmDeleteParams}
+     */
+    ClmDeleteParams,
+
+    /**
+     * The ClmDiscoverRun model constructor.
+     * @property {module:model/ClmDiscoverRun}
+     */
+    ClmDiscoverRun,
+
+    /**
+     * The ClmDiscoverRunOutput model constructor.
+     * @property {module:model/ClmDiscoverRunOutput}
+     */
+    ClmDiscoverRunOutput,
+
+    /**
+     * The ClmDiscoverSchedule model constructor.
+     * @property {module:model/ClmDiscoverSchedule}
+     */
+    ClmDiscoverSchedule,
+
+    /**
+     * The ClmDiscoverScheduleOutput model constructor.
+     * @property {module:model/ClmDiscoverScheduleOutput}
+     */
+    ClmDiscoverScheduleOutput,
+
+    /**
+     * The ClmExternalCAParams model constructor.
+     * @property {module:model/ClmExternalCAParams}
+     */
+    ClmExternalCAParams,
+
+    /**
+     * The ClmGetCertificate model constructor.
+     * @property {module:model/ClmGetCertificate}
+     */
+    ClmGetCertificate,
+
+    /**
+     * The ClmGetCertificateOutput model constructor.
+     * @property {module:model/ClmGetCertificateOutput}
+     */
+    ClmGetCertificateOutput,
+
+    /**
+     * The ClmGetIssuer model constructor.
+     * @property {module:model/ClmGetIssuer}
+     */
+    ClmGetIssuer,
+
+    /**
+     * The ClmImportCertificate model constructor.
+     * @property {module:model/ClmImportCertificate}
+     */
+    ClmImportCertificate,
+
+    /**
+     * The ClmImportCertificateOutput model constructor.
+     * @property {module:model/ClmImportCertificateOutput}
+     */
+    ClmImportCertificateOutput,
+
+    /**
+     * The ClmIssuerParams model constructor.
+     * @property {module:model/ClmIssuerParams}
+     */
+    ClmIssuerParams,
+
+    /**
+     * The ClmKeyGenFlags model constructor.
+     * @property {module:model/ClmKeyGenFlags}
+     */
+    ClmKeyGenFlags,
+
+    /**
+     * The ClmLinkIssuer model constructor.
+     * @property {module:model/ClmLinkIssuer}
+     */
+    ClmLinkIssuer,
+
+    /**
+     * The ClmLinkIssuerOutput model constructor.
+     * @property {module:model/ClmLinkIssuerOutput}
+     */
+    ClmLinkIssuerOutput,
+
+    /**
+     * The ClmListCertificate model constructor.
+     * @property {module:model/ClmListCertificate}
+     */
+    ClmListCertificate,
+
+    /**
+     * The ClmListIssuer model constructor.
+     * @property {module:model/ClmListIssuer}
+     */
+    ClmListIssuer,
+
+    /**
+     * The ClmListParams model constructor.
+     * @property {module:model/ClmListParams}
+     */
+    ClmListParams,
+
+    /**
+     * The ClmProvisionTarget model constructor.
+     * @property {module:model/ClmProvisionTarget}
+     */
+    ClmProvisionTarget,
+
+    /**
+     * The ClmRenewCertificate model constructor.
+     * @property {module:model/ClmRenewCertificate}
+     */
+    ClmRenewCertificate,
+
+    /**
+     * The ClmRenewCertificateOutput model constructor.
+     * @property {module:model/ClmRenewCertificateOutput}
+     */
+    ClmRenewCertificateOutput,
+
+    /**
+     * The ClmRevokeCertificate model constructor.
+     * @property {module:model/ClmRevokeCertificate}
+     */
+    ClmRevokeCertificate,
+
+    /**
+     * The ClmUpdateCertificate model constructor.
+     * @property {module:model/ClmUpdateCertificate}
+     */
+    ClmUpdateCertificate,
+
+    /**
+     * The ClmUpdateCertificateOutput model constructor.
+     * @property {module:model/ClmUpdateCertificateOutput}
+     */
+    ClmUpdateCertificateOutput,
+
+    /**
+     * The ClmUpdateExternalCAIssuer model constructor.
+     * @property {module:model/ClmUpdateExternalCAIssuer}
+     */
+    ClmUpdateExternalCAIssuer,
+
+    /**
+     * The ClmUpdateIntermediateCAIssuer model constructor.
+     * @property {module:model/ClmUpdateIntermediateCAIssuer}
+     */
+    ClmUpdateIntermediateCAIssuer,
+
+    /**
+     * The ClmUpdateIssuerCommon model constructor.
+     * @property {module:model/ClmUpdateIssuerCommon}
+     */
+    ClmUpdateIssuerCommon,
+
+    /**
+     * The ClmUpdateIssuerOutput model constructor.
+     * @property {module:model/ClmUpdateIssuerOutput}
+     */
+    ClmUpdateIssuerOutput,
+
+    /**
+     * The ClmUpdateRootCAIssuer model constructor.
+     * @property {module:model/ClmUpdateRootCAIssuer}
+     */
+    ClmUpdateRootCAIssuer,
 
     /**
      * The CloudflareTargetDetails model constructor.
@@ -5760,6 +6296,12 @@ export {
     InjectorCertificateEvent,
 
     /**
+     * The IssuerEndpoints model constructor.
+     * @property {module:model/IssuerEndpoints}
+     */
+    IssuerEndpoints,
+
+    /**
      * The IssuerOverviewInfo model constructor.
      * @property {module:model/IssuerOverviewInfo}
      */
@@ -7620,6 +8162,12 @@ export {
     StaticSecretSync,
 
     /**
+     * The SubToolPermission model constructor.
+     * @property {module:model/SubToolPermission}
+     */
+    SubToolPermission,
+
+    /**
      * The SumologicLogForwardingConfig model constructor.
      * @property {module:model/SumologicLogForwardingConfig}
      */
@@ -8272,6 +8820,18 @@ export {
      * @property {module:model/TokenizerInfo}
      */
     TokenizerInfo,
+
+    /**
+     * The ToolPermission model constructor.
+     * @property {module:model/ToolPermission}
+     */
+    ToolPermission,
+
+    /**
+     * The ToolPermissions model constructor.
+     * @property {module:model/ToolPermissions}
+     */
+    ToolPermissions,
 
     /**
      * The UIDTokenDetails model constructor.

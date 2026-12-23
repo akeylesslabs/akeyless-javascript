@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateOpenAI model module.
  * @module model/TargetUpdateOpenAI
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TargetUpdateOpenAI {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretCreatePing model module.
  * @module model/DynamicSecretCreatePing
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DynamicSecretCreatePing {
     /**

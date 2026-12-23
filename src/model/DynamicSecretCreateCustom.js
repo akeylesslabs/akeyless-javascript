@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretCreateCustom model module.
  * @module model/DynamicSecretCreateCustom
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DynamicSecretCreateCustom {
     /**

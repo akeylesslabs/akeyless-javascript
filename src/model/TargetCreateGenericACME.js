@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetCreateGenericACME model module.
  * @module model/TargetCreateGenericACME
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TargetCreateGenericACME {
     /**

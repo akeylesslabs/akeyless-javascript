@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayCreateProducerPostgreSQL model module.
  * @module model/GatewayCreateProducerPostgreSQL
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GatewayCreateProducerPostgreSQL {
     /**

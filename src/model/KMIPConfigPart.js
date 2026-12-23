@@ -18,7 +18,7 @@ import KMIPServer from './KMIPServer';
 /**
  * The KMIPConfigPart model module.
  * @module model/KMIPConfigPart
- * @version 5.0.47
+ * @version 5.0.48
  */
 class KMIPConfigPart {
     /**

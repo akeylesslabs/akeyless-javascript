@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretUpdateAerospike model module.
  * @module model/RotatedSecretUpdateAerospike
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RotatedSecretUpdateAerospike {
     /**

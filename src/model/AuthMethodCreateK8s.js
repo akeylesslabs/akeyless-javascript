@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodCreateK8s model module.
  * @module model/AuthMethodCreateK8s
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AuthMethodCreateK8s {
     /**
@@ -114,6 +114,9 @@ class AuthMethodCreateK8s {
             if (data.hasOwnProperty('public-key')) {
                 obj['public-key'] = ApiClient.convertToType(data['public-key'], 'String');
             }
+            if (data.hasOwnProperty('tags')) {
+                obj['tags'] = ApiClient.convertToType(data['tags'], ['String']);
+            }
             if (data.hasOwnProperty('token')) {
                 obj['token'] = ApiClient.convertToType(data['token'], 'String');
             }
@@ -199,6 +202,10 @@ class AuthMethodCreateK8s {
         // ensure the json data is a string
         if (data['public-key'] && !(typeof data['public-key'] === 'string' || data['public-key'] instanceof String)) {
             throw new Error("Expected the field `public-key` to be a primitive type in the JSON string but got " + data['public-key']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['tags'])) {
+            throw new Error("Expected the field `tags` to be an array in the JSON data but got " + data['tags']);
         }
         // ensure the json data is a string
         if (data['token'] && !(typeof data['token'] === 'string' || data['token'] instanceof String)) {
@@ -340,6 +347,12 @@ AuthMethodCreateK8s.prototype['product-type'] = undefined;
  * @member {String} public-key
  */
 AuthMethodCreateK8s.prototype['public-key'] = undefined;
+
+/**
+ * Add tags attached to this object
+ * @member {Array.<String>} tags
+ */
+AuthMethodCreateK8s.prototype['tags'] = undefined;
 
 /**
  * Authentication token (see `/auth` and `/configure`)

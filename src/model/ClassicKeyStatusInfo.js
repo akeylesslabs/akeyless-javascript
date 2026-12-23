@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ClassicKeyStatusInfo model module.
  * @module model/ClassicKeyStatusInfo
- * @version 5.0.47
+ * @version 5.0.48
  */
 class ClassicKeyStatusInfo {
     /**

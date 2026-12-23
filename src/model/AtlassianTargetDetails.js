@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AtlassianTargetDetails model module.
  * @module model/AtlassianTargetDetails
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AtlassianTargetDetails {
     /**

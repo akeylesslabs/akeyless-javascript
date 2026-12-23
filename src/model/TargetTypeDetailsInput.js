@@ -64,7 +64,7 @@ import ZeroSSLTargetDetails from './ZeroSSLTargetDetails';
 /**
  * The TargetTypeDetailsInput model module.
  * @module model/TargetTypeDetailsInput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TargetTypeDetailsInput {
     /**

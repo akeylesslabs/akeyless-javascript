@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateWeb model module.
  * @module model/TargetUpdateWeb
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TargetUpdateWeb {
     /**

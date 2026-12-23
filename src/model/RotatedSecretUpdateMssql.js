@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretUpdateMssql model module.
  * @module model/RotatedSecretUpdateMssql
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RotatedSecretUpdateMssql {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DecryptPKCS1Output model module.
  * @module model/DecryptPKCS1Output
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DecryptPKCS1Output {
     /**

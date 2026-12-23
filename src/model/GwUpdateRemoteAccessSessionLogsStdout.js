@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GwUpdateRemoteAccessSessionLogsStdout model module.
  * @module model/GwUpdateRemoteAccessSessionLogsStdout
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GwUpdateRemoteAccessSessionLogsStdout {
     /**

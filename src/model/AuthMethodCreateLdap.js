@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodCreateLdap model module.
  * @module model/AuthMethodCreateLdap
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AuthMethodCreateLdap {
     /**
@@ -103,6 +103,9 @@ class AuthMethodCreateLdap {
             if (data.hasOwnProperty('public-key-data')) {
                 obj['public-key-data'] = ApiClient.convertToType(data['public-key-data'], 'String');
             }
+            if (data.hasOwnProperty('tags')) {
+                obj['tags'] = ApiClient.convertToType(data['tags'], ['String']);
+            }
             if (data.hasOwnProperty('token')) {
                 obj['token'] = ApiClient.convertToType(data['token'], 'String');
             }
@@ -175,6 +178,10 @@ class AuthMethodCreateLdap {
         // ensure the json data is a string
         if (data['public-key-data'] && !(typeof data['public-key-data'] === 'string' || data['public-key-data'] instanceof String)) {
             throw new Error("Expected the field `public-key-data` to be a primitive type in the JSON string but got " + data['public-key-data']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['tags'])) {
+            throw new Error("Expected the field `tags` to be an array in the JSON data but got " + data['tags']);
         }
         // ensure the json data is a string
         if (data['token'] && !(typeof data['token'] === 'string' || data['token'] instanceof String)) {
@@ -296,6 +303,12 @@ AuthMethodCreateLdap.prototype['product-type'] = undefined;
  * @member {String} public-key-data
  */
 AuthMethodCreateLdap.prototype['public-key-data'] = undefined;
+
+/**
+ * Add tags attached to this object
+ * @member {Array.<String>} tags
+ */
+AuthMethodCreateLdap.prototype['tags'] = undefined;
 
 /**
  * Authentication token (see `/auth` and `/configure`)

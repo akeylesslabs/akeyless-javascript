@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayCreateProducerPing model module.
  * @module model/GatewayCreateProducerPing
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GatewayCreateProducerPing {
     /**

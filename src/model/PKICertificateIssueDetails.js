@@ -17,7 +17,7 @@ import CertificateExpirationEvent from './CertificateExpirationEvent';
 /**
  * The PKICertificateIssueDetails model module.
  * @module model/PKICertificateIssueDetails
- * @version 5.0.47
+ * @version 5.0.48
  */
 class PKICertificateIssueDetails {
     /**
@@ -50,6 +50,9 @@ class PKICertificateIssueDetails {
 
             if (data.hasOwnProperty('acme_enabled')) {
                 obj['acme_enabled'] = ApiClient.convertToType(data['acme_enabled'], 'Boolean');
+            }
+            if (data.hasOwnProperty('additional_ext_key_usages')) {
+                obj['additional_ext_key_usages'] = ApiClient.convertToType(data['additional_ext_key_usages'], ['String']);
             }
             if (data.hasOwnProperty('allow_any_name')) {
                 obj['allow_any_name'] = ApiClient.convertToType(data['allow_any_name'], 'Boolean');
@@ -108,6 +111,9 @@ class PKICertificateIssueDetails {
             if (data.hasOwnProperty('create_public_ocsp')) {
                 obj['create_public_ocsp'] = ApiClient.convertToType(data['create_public_ocsp'], 'Boolean');
             }
+            if (data.hasOwnProperty('critical_ext_key_usage')) {
+                obj['critical_ext_key_usage'] = ApiClient.convertToType(data['critical_ext_key_usage'], 'Boolean');
+            }
             if (data.hasOwnProperty('destination_path')) {
                 obj['destination_path'] = ApiClient.convertToType(data['destination_path'], 'String');
             }
@@ -159,6 +165,9 @@ class PKICertificateIssueDetails {
             if (data.hasOwnProperty('organization_unit_list')) {
                 obj['organization_unit_list'] = ApiClient.convertToType(data['organization_unit_list'], ['String']);
             }
+            if (data.hasOwnProperty('parent_issuer_item_id')) {
+                obj['parent_issuer_item_id'] = ApiClient.convertToType(data['parent_issuer_item_id'], 'Number');
+            }
             if (data.hasOwnProperty('pki_issuer_type')) {
                 obj['pki_issuer_type'] = ApiClient.convertToType(data['pki_issuer_type'], 'String');
             }
@@ -202,6 +211,10 @@ class PKICertificateIssueDetails {
      * @return {boolean} to indicate whether the JSON data is valid with respect to <code>PKICertificateIssueDetails</code>.
      */
     static validateJSON(data) {
+        // ensure the json data is an array
+        if (!Array.isArray(data['additional_ext_key_usages'])) {
+            throw new Error("Expected the field `additional_ext_key_usages` to be an array in the JSON data but got " + data['additional_ext_key_usages']);
+        }
         // ensure the json data is an array
         if (!Array.isArray(data['allowed_domains_list'])) {
             throw new Error("Expected the field `allowed_domains_list` to be an array in the JSON data but got " + data['allowed_domains_list']);
@@ -297,6 +310,12 @@ class PKICertificateIssueDetails {
  * @member {Boolean} acme_enabled
  */
 PKICertificateIssueDetails.prototype['acme_enabled'] = undefined;
+
+/**
+ * AdditionalExtKeyUsages are the permitted extended key usages that have no flag of their own (emailprotection, timestamping, ocspsigning, any). nil: not given (a legacy full-replace update keeps the stored list); a non-nil empty list clears it.
+ * @member {Array.<String>} additional_ext_key_usages
+ */
+PKICertificateIssueDetails.prototype['additional_ext_key_usages'] = undefined;
 
 /**
  * @member {Boolean} allow_any_name
@@ -396,6 +415,12 @@ PKICertificateIssueDetails.prototype['create_public_crl'] = undefined;
 PKICertificateIssueDetails.prototype['create_public_ocsp'] = undefined;
 
 /**
+ * CriticalExtKeyUsage marks the extended key usage of issued certificates critical when the request did not say so. nil: not set.
+ * @member {Boolean} critical_ext_key_usage
+ */
+PKICertificateIssueDetails.prototype['critical_ext_key_usage'] = undefined;
+
+/**
  * DestinationPath is the destination to save generated certificates
  * @member {String} destination_path
  */
@@ -484,6 +509,12 @@ PKICertificateIssueDetails.prototype['organization_list'] = undefined;
  * @member {Array.<String>} organization_unit_list
  */
 PKICertificateIssueDetails.prototype['organization_unit_list'] = undefined;
+
+/**
+ * ParentIssuerItemID is the item id of the PKI issuer that signed this issuer's CA certificate; the link-pki-cert-issuer operation sets it.
+ * @member {Number} parent_issuer_item_id
+ */
+PKICertificateIssueDetails.prototype['parent_issuer_item_id'] = undefined;
 
 /**
  * @member {String} pki_issuer_type

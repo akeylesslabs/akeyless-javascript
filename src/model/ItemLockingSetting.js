@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ItemLockingSetting model module.
  * @module model/ItemLockingSetting
- * @version 5.0.47
+ * @version 5.0.48
  */
 class ItemLockingSetting {
     /**

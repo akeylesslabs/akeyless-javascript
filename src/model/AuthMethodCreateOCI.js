@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodCreateOCI model module.
  * @module model/AuthMethodCreateOCI
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AuthMethodCreateOCI {
     /**
@@ -102,6 +102,9 @@ class AuthMethodCreateOCI {
             if (data.hasOwnProperty('product-type')) {
                 obj['product-type'] = ApiClient.convertToType(data['product-type'], ['String']);
             }
+            if (data.hasOwnProperty('tags')) {
+                obj['tags'] = ApiClient.convertToType(data['tags'], ['String']);
+            }
             if (data.hasOwnProperty('tenant-ocid')) {
                 obj['tenant-ocid'] = ApiClient.convertToType(data['tenant-ocid'], 'String');
             }
@@ -170,6 +173,10 @@ class AuthMethodCreateOCI {
         // ensure the json data is an array
         if (!Array.isArray(data['product-type'])) {
             throw new Error("Expected the field `product-type` to be an array in the JSON data but got " + data['product-type']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['tags'])) {
+            throw new Error("Expected the field `tags` to be an array in the JSON data but got " + data['tags']);
         }
         // ensure the json data is a string
         if (data['tenant-ocid'] && !(typeof data['tenant-ocid'] === 'string' || data['tenant-ocid'] instanceof String)) {
@@ -284,6 +291,12 @@ AuthMethodCreateOCI.prototype['owner'] = undefined;
  * @member {Array.<String>} product-type
  */
 AuthMethodCreateOCI.prototype['product-type'] = undefined;
+
+/**
+ * Add tags attached to this object
+ * @member {Array.<String>} tags
+ */
+AuthMethodCreateOCI.prototype['tags'] = undefined;
 
 /**
  * The Oracle Cloud tenant ID

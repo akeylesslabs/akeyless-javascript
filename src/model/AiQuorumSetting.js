@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AiQuorumSetting model module.
  * @module model/AiQuorumSetting
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AiQuorumSetting {
     /**

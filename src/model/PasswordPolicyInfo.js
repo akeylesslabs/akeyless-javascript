@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The PasswordPolicyInfo model module.
  * @module model/PasswordPolicyInfo
- * @version 5.0.47
+ * @version 5.0.48
  */
 class PasswordPolicyInfo {
     /**

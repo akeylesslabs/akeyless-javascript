@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateEKSTarget model module.
  * @module model/CreateEKSTarget
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CreateEKSTarget {
     /**

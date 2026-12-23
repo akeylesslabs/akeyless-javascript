@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayStartProducerOutput model module.
  * @module model/GatewayStartProducerOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GatewayStartProducerOutput {
     /**

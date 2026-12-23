@@ -16,11 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateCertificate model module.
  * @module model/CreateCertificate
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CreateCertificate {
     /**
      * Constructs a new <code>CreateCertificate</code>.
+     * createCertificate is a command that creates a certificate. [Deprecated: Use clm import certificate command]
      * @alias module:model/CreateCertificate
      * @param name {String} Certificate name
      */

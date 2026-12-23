@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DeleteGwCluster model module.
  * @module model/DeleteGwCluster
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DeleteGwCluster {
     /**

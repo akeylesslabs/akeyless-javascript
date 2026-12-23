@@ -23,8 +23,34 @@ import AccountCustomFieldGetOutput from '../model/AccountCustomFieldGetOutput';
 import AccountCustomFieldList from '../model/AccountCustomFieldList';
 import AccountCustomFieldUpdate from '../model/AccountCustomFieldUpdate';
 import AiConnectorAdd from '../model/AiConnectorAdd';
+import AiConnectorAddAws from '../model/AiConnectorAddAws';
+import AiConnectorAddAzure from '../model/AiConnectorAddAzure';
+import AiConnectorAddCassandra from '../model/AiConnectorAddCassandra';
+import AiConnectorAddCustom from '../model/AiConnectorAddCustom';
+import AiConnectorAddCustomBearerToken from '../model/AiConnectorAddCustomBearerToken';
+import AiConnectorAddCustomOAuthAuthCode from '../model/AiConnectorAddCustomOAuthAuthCode';
+import AiConnectorAddCustomOAuthClientCreds from '../model/AiConnectorAddCustomOAuthClientCreds';
+import AiConnectorAddEks from '../model/AiConnectorAddEks';
+import AiConnectorAddGcp from '../model/AiConnectorAddGcp';
+import AiConnectorAddGithub from '../model/AiConnectorAddGithub';
+import AiConnectorAddGke from '../model/AiConnectorAddGke';
+import AiConnectorAddHanaDb from '../model/AiConnectorAddHanaDb';
+import AiConnectorAddK8s from '../model/AiConnectorAddK8s';
+import AiConnectorAddLdap from '../model/AiConnectorAddLdap';
+import AiConnectorAddLinked from '../model/AiConnectorAddLinked';
+import AiConnectorAddMongoDb from '../model/AiConnectorAddMongoDb';
+import AiConnectorAddMsSql from '../model/AiConnectorAddMsSql';
+import AiConnectorAddMySql from '../model/AiConnectorAddMySql';
+import AiConnectorAddOracle from '../model/AiConnectorAddOracle';
+import AiConnectorAddPostgreSql from '../model/AiConnectorAddPostgreSql';
+import AiConnectorAddRedis from '../model/AiConnectorAddRedis';
+import AiConnectorAddRedshift from '../model/AiConnectorAddRedshift';
+import AiConnectorAddSnowflake from '../model/AiConnectorAddSnowflake';
+import AiConnectorAddSsh from '../model/AiConnectorAddSsh';
+import AiConnectorAddWindows from '../model/AiConnectorAddWindows';
 import AiConnectorList from '../model/AiConnectorList';
 import AiConnectorRemove from '../model/AiConnectorRemove';
+import AiConnectorUpdateTools from '../model/AiConnectorUpdateTools';
 import AkeylessGatewayConfig from '../model/AkeylessGatewayConfig';
 import AliasDetails from '../model/AliasDetails';
 import AllAnalyticsData from '../model/AllAnalyticsData';
@@ -81,6 +107,51 @@ import CertificateDiscoveryOutput from '../model/CertificateDiscoveryOutput';
 import ChangeAdminAccountPassword from '../model/ChangeAdminAccountPassword';
 import ClientEvent from '../model/ClientEvent';
 import ClientEventOutput from '../model/ClientEventOutput';
+import ClmAcmeAccountDeactivate from '../model/ClmAcmeAccountDeactivate';
+import ClmAcmeAccountList from '../model/ClmAcmeAccountList';
+import ClmAcmeAccountListOutput from '../model/ClmAcmeAccountListOutput';
+import ClmAcmeEabGenerate from '../model/ClmAcmeEabGenerate';
+import ClmAcmeEabGenerateOutput from '../model/ClmAcmeEabGenerateOutput';
+import ClmCreateCertificate from '../model/ClmCreateCertificate';
+import ClmCreateCertificateOutput from '../model/ClmCreateCertificateOutput';
+import ClmCreateChainOfTrust from '../model/ClmCreateChainOfTrust';
+import ClmCreateChainOfTrustOutput from '../model/ClmCreateChainOfTrustOutput';
+import ClmCreateCsr from '../model/ClmCreateCsr';
+import ClmCreateCsrOutput from '../model/ClmCreateCsrOutput';
+import ClmCreateExternalCAIssuer from '../model/ClmCreateExternalCAIssuer';
+import ClmCreateIntermediateCAIssuer from '../model/ClmCreateIntermediateCAIssuer';
+import ClmCreateIntermediateOutput from '../model/ClmCreateIntermediateOutput';
+import ClmCreateIssuerOutput from '../model/ClmCreateIssuerOutput';
+import ClmCreateRootCAIssuer from '../model/ClmCreateRootCAIssuer';
+import ClmCreateSignerKey from '../model/ClmCreateSignerKey';
+import ClmCreateSignerKeyOutput from '../model/ClmCreateSignerKeyOutput';
+import ClmDeleteCertificate from '../model/ClmDeleteCertificate';
+import ClmDeleteIssuer from '../model/ClmDeleteIssuer';
+import ClmDeleteParams from '../model/ClmDeleteParams';
+import ClmDiscoverRun from '../model/ClmDiscoverRun';
+import ClmDiscoverRunOutput from '../model/ClmDiscoverRunOutput';
+import ClmDiscoverSchedule from '../model/ClmDiscoverSchedule';
+import ClmDiscoverScheduleOutput from '../model/ClmDiscoverScheduleOutput';
+import ClmGetCertificate from '../model/ClmGetCertificate';
+import ClmGetCertificateOutput from '../model/ClmGetCertificateOutput';
+import ClmGetIssuer from '../model/ClmGetIssuer';
+import ClmImportCertificate from '../model/ClmImportCertificate';
+import ClmImportCertificateOutput from '../model/ClmImportCertificateOutput';
+import ClmLinkIssuer from '../model/ClmLinkIssuer';
+import ClmLinkIssuerOutput from '../model/ClmLinkIssuerOutput';
+import ClmListCertificate from '../model/ClmListCertificate';
+import ClmListIssuer from '../model/ClmListIssuer';
+import ClmProvisionTarget from '../model/ClmProvisionTarget';
+import ClmRenewCertificate from '../model/ClmRenewCertificate';
+import ClmRenewCertificateOutput from '../model/ClmRenewCertificateOutput';
+import ClmRevokeCertificate from '../model/ClmRevokeCertificate';
+import ClmUpdateCertificate from '../model/ClmUpdateCertificate';
+import ClmUpdateCertificateOutput from '../model/ClmUpdateCertificateOutput';
+import ClmUpdateExternalCAIssuer from '../model/ClmUpdateExternalCAIssuer';
+import ClmUpdateIntermediateCAIssuer from '../model/ClmUpdateIntermediateCAIssuer';
+import ClmUpdateIssuerCommon from '../model/ClmUpdateIssuerCommon';
+import ClmUpdateIssuerOutput from '../model/ClmUpdateIssuerOutput';
+import ClmUpdateRootCAIssuer from '../model/ClmUpdateRootCAIssuer';
 import Configure from '../model/Configure';
 import ConfigureOutput from '../model/ConfigureOutput';
 import Connect from '../model/Connect';
@@ -1015,7 +1086,7 @@ import VerifyRsaSsaPss from '../model/VerifyRsaSsaPss';
 /**
 * V2 service.
 * @module api/V2Api
-* @version 5.0.47
+* @version 5.0.48
 */
 export default class V2Api {
 
@@ -1260,6 +1331,7 @@ export default class V2Api {
 
 
     /**
+     * [Deprecated: Use ai-connector-add-<type> command]
      * @param {module:model/AiConnectorAdd} aiConnectorAdd 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
      */
@@ -1291,11 +1363,1087 @@ export default class V2Api {
     }
 
     /**
+     * [Deprecated: Use ai-connector-add-<type> command]
      * @param {module:model/AiConnectorAdd} aiConnectorAdd 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
      */
     aiConnectorAdd(aiConnectorAdd) {
       return this.aiConnectorAddWithHttpInfo(aiConnectorAdd)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddAws} aiConnectorAddAws 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddAwsWithHttpInfo(aiConnectorAddAws) {
+      let postBody = aiConnectorAddAws;
+      // verify the required parameter 'aiConnectorAddAws' is set
+      if (aiConnectorAddAws === undefined || aiConnectorAddAws === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddAws' when calling aiConnectorAddAws");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-aws', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddAws} aiConnectorAddAws 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddAws(aiConnectorAddAws) {
+      return this.aiConnectorAddAwsWithHttpInfo(aiConnectorAddAws)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddAzure} aiConnectorAddAzure 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddAzureWithHttpInfo(aiConnectorAddAzure) {
+      let postBody = aiConnectorAddAzure;
+      // verify the required parameter 'aiConnectorAddAzure' is set
+      if (aiConnectorAddAzure === undefined || aiConnectorAddAzure === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddAzure' when calling aiConnectorAddAzure");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-azure', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddAzure} aiConnectorAddAzure 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddAzure(aiConnectorAddAzure) {
+      return this.aiConnectorAddAzureWithHttpInfo(aiConnectorAddAzure)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddCassandra} aiConnectorAddCassandra 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddCassandraWithHttpInfo(aiConnectorAddCassandra) {
+      let postBody = aiConnectorAddCassandra;
+      // verify the required parameter 'aiConnectorAddCassandra' is set
+      if (aiConnectorAddCassandra === undefined || aiConnectorAddCassandra === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddCassandra' when calling aiConnectorAddCassandra");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-cassandra', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddCassandra} aiConnectorAddCassandra 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddCassandra(aiConnectorAddCassandra) {
+      return this.aiConnectorAddCassandraWithHttpInfo(aiConnectorAddCassandra)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddCustom} aiConnectorAddCustom 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddCustomWithHttpInfo(aiConnectorAddCustom) {
+      let postBody = aiConnectorAddCustom;
+      // verify the required parameter 'aiConnectorAddCustom' is set
+      if (aiConnectorAddCustom === undefined || aiConnectorAddCustom === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddCustom' when calling aiConnectorAddCustom");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-custom', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddCustom} aiConnectorAddCustom 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddCustom(aiConnectorAddCustom) {
+      return this.aiConnectorAddCustomWithHttpInfo(aiConnectorAddCustom)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddCustomBearerToken} aiConnectorAddCustomBearerToken 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/CreateSecretOutput} and HTTP response
+     */
+    aiConnectorAddCustomBearerTokenWithHttpInfo(aiConnectorAddCustomBearerToken) {
+      let postBody = aiConnectorAddCustomBearerToken;
+      // verify the required parameter 'aiConnectorAddCustomBearerToken' is set
+      if (aiConnectorAddCustomBearerToken === undefined || aiConnectorAddCustomBearerToken === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddCustomBearerToken' when calling aiConnectorAddCustomBearerToken");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = CreateSecretOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-custom-bearer-token', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddCustomBearerToken} aiConnectorAddCustomBearerToken 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/CreateSecretOutput}
+     */
+    aiConnectorAddCustomBearerToken(aiConnectorAddCustomBearerToken) {
+      return this.aiConnectorAddCustomBearerTokenWithHttpInfo(aiConnectorAddCustomBearerToken)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddCustomOAuthAuthCode} aiConnectorAddCustomOAuthAuthCode 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/CreateSecretOutput} and HTTP response
+     */
+    aiConnectorAddCustomOAuthAuthCodeWithHttpInfo(aiConnectorAddCustomOAuthAuthCode) {
+      let postBody = aiConnectorAddCustomOAuthAuthCode;
+      // verify the required parameter 'aiConnectorAddCustomOAuthAuthCode' is set
+      if (aiConnectorAddCustomOAuthAuthCode === undefined || aiConnectorAddCustomOAuthAuthCode === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddCustomOAuthAuthCode' when calling aiConnectorAddCustomOAuthAuthCode");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = CreateSecretOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-custom-oauth-authorization-code', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddCustomOAuthAuthCode} aiConnectorAddCustomOAuthAuthCode 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/CreateSecretOutput}
+     */
+    aiConnectorAddCustomOAuthAuthCode(aiConnectorAddCustomOAuthAuthCode) {
+      return this.aiConnectorAddCustomOAuthAuthCodeWithHttpInfo(aiConnectorAddCustomOAuthAuthCode)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddCustomOAuthClientCreds} aiConnectorAddCustomOAuthClientCreds 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/CreateSecretOutput} and HTTP response
+     */
+    aiConnectorAddCustomOAuthClientCredsWithHttpInfo(aiConnectorAddCustomOAuthClientCreds) {
+      let postBody = aiConnectorAddCustomOAuthClientCreds;
+      // verify the required parameter 'aiConnectorAddCustomOAuthClientCreds' is set
+      if (aiConnectorAddCustomOAuthClientCreds === undefined || aiConnectorAddCustomOAuthClientCreds === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddCustomOAuthClientCreds' when calling aiConnectorAddCustomOAuthClientCreds");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = CreateSecretOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-custom-oauth-client-credentials', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddCustomOAuthClientCreds} aiConnectorAddCustomOAuthClientCreds 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/CreateSecretOutput}
+     */
+    aiConnectorAddCustomOAuthClientCreds(aiConnectorAddCustomOAuthClientCreds) {
+      return this.aiConnectorAddCustomOAuthClientCredsWithHttpInfo(aiConnectorAddCustomOAuthClientCreds)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddEks} aiConnectorAddEks 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddEksWithHttpInfo(aiConnectorAddEks) {
+      let postBody = aiConnectorAddEks;
+      // verify the required parameter 'aiConnectorAddEks' is set
+      if (aiConnectorAddEks === undefined || aiConnectorAddEks === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddEks' when calling aiConnectorAddEks");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-eks', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddEks} aiConnectorAddEks 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddEks(aiConnectorAddEks) {
+      return this.aiConnectorAddEksWithHttpInfo(aiConnectorAddEks)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddGcp} aiConnectorAddGcp 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddGcpWithHttpInfo(aiConnectorAddGcp) {
+      let postBody = aiConnectorAddGcp;
+      // verify the required parameter 'aiConnectorAddGcp' is set
+      if (aiConnectorAddGcp === undefined || aiConnectorAddGcp === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddGcp' when calling aiConnectorAddGcp");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-gcp', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddGcp} aiConnectorAddGcp 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddGcp(aiConnectorAddGcp) {
+      return this.aiConnectorAddGcpWithHttpInfo(aiConnectorAddGcp)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddGithub} aiConnectorAddGithub 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddGithubWithHttpInfo(aiConnectorAddGithub) {
+      let postBody = aiConnectorAddGithub;
+      // verify the required parameter 'aiConnectorAddGithub' is set
+      if (aiConnectorAddGithub === undefined || aiConnectorAddGithub === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddGithub' when calling aiConnectorAddGithub");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-github', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddGithub} aiConnectorAddGithub 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddGithub(aiConnectorAddGithub) {
+      return this.aiConnectorAddGithubWithHttpInfo(aiConnectorAddGithub)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddGke} aiConnectorAddGke 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddGkeWithHttpInfo(aiConnectorAddGke) {
+      let postBody = aiConnectorAddGke;
+      // verify the required parameter 'aiConnectorAddGke' is set
+      if (aiConnectorAddGke === undefined || aiConnectorAddGke === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddGke' when calling aiConnectorAddGke");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-gke', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddGke} aiConnectorAddGke 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddGke(aiConnectorAddGke) {
+      return this.aiConnectorAddGkeWithHttpInfo(aiConnectorAddGke)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddHanaDb} aiConnectorAddHanaDb 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddHanaDbWithHttpInfo(aiConnectorAddHanaDb) {
+      let postBody = aiConnectorAddHanaDb;
+      // verify the required parameter 'aiConnectorAddHanaDb' is set
+      if (aiConnectorAddHanaDb === undefined || aiConnectorAddHanaDb === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddHanaDb' when calling aiConnectorAddHanaDb");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-hanadb', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddHanaDb} aiConnectorAddHanaDb 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddHanaDb(aiConnectorAddHanaDb) {
+      return this.aiConnectorAddHanaDbWithHttpInfo(aiConnectorAddHanaDb)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddK8s} aiConnectorAddK8s 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddK8sWithHttpInfo(aiConnectorAddK8s) {
+      let postBody = aiConnectorAddK8s;
+      // verify the required parameter 'aiConnectorAddK8s' is set
+      if (aiConnectorAddK8s === undefined || aiConnectorAddK8s === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddK8s' when calling aiConnectorAddK8s");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-k8s', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddK8s} aiConnectorAddK8s 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddK8s(aiConnectorAddK8s) {
+      return this.aiConnectorAddK8sWithHttpInfo(aiConnectorAddK8s)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddLdap} aiConnectorAddLdap 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddLdapWithHttpInfo(aiConnectorAddLdap) {
+      let postBody = aiConnectorAddLdap;
+      // verify the required parameter 'aiConnectorAddLdap' is set
+      if (aiConnectorAddLdap === undefined || aiConnectorAddLdap === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddLdap' when calling aiConnectorAddLdap");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-ldap', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddLdap} aiConnectorAddLdap 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddLdap(aiConnectorAddLdap) {
+      return this.aiConnectorAddLdapWithHttpInfo(aiConnectorAddLdap)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddLinked} aiConnectorAddLinked 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddLinkedWithHttpInfo(aiConnectorAddLinked) {
+      let postBody = aiConnectorAddLinked;
+      // verify the required parameter 'aiConnectorAddLinked' is set
+      if (aiConnectorAddLinked === undefined || aiConnectorAddLinked === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddLinked' when calling aiConnectorAddLinked");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-linked', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddLinked} aiConnectorAddLinked 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddLinked(aiConnectorAddLinked) {
+      return this.aiConnectorAddLinkedWithHttpInfo(aiConnectorAddLinked)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddMongoDb} aiConnectorAddMongoDb 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddMongoDbWithHttpInfo(aiConnectorAddMongoDb) {
+      let postBody = aiConnectorAddMongoDb;
+      // verify the required parameter 'aiConnectorAddMongoDb' is set
+      if (aiConnectorAddMongoDb === undefined || aiConnectorAddMongoDb === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddMongoDb' when calling aiConnectorAddMongoDb");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-mongodb', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddMongoDb} aiConnectorAddMongoDb 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddMongoDb(aiConnectorAddMongoDb) {
+      return this.aiConnectorAddMongoDbWithHttpInfo(aiConnectorAddMongoDb)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddMsSql} aiConnectorAddMsSql 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddMsSqlWithHttpInfo(aiConnectorAddMsSql) {
+      let postBody = aiConnectorAddMsSql;
+      // verify the required parameter 'aiConnectorAddMsSql' is set
+      if (aiConnectorAddMsSql === undefined || aiConnectorAddMsSql === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddMsSql' when calling aiConnectorAddMsSql");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-mssql', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddMsSql} aiConnectorAddMsSql 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddMsSql(aiConnectorAddMsSql) {
+      return this.aiConnectorAddMsSqlWithHttpInfo(aiConnectorAddMsSql)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddMySql} aiConnectorAddMySql 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddMySqlWithHttpInfo(aiConnectorAddMySql) {
+      let postBody = aiConnectorAddMySql;
+      // verify the required parameter 'aiConnectorAddMySql' is set
+      if (aiConnectorAddMySql === undefined || aiConnectorAddMySql === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddMySql' when calling aiConnectorAddMySql");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-mysql', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddMySql} aiConnectorAddMySql 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddMySql(aiConnectorAddMySql) {
+      return this.aiConnectorAddMySqlWithHttpInfo(aiConnectorAddMySql)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddOracle} aiConnectorAddOracle 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddOracleWithHttpInfo(aiConnectorAddOracle) {
+      let postBody = aiConnectorAddOracle;
+      // verify the required parameter 'aiConnectorAddOracle' is set
+      if (aiConnectorAddOracle === undefined || aiConnectorAddOracle === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddOracle' when calling aiConnectorAddOracle");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-oracle', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddOracle} aiConnectorAddOracle 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddOracle(aiConnectorAddOracle) {
+      return this.aiConnectorAddOracleWithHttpInfo(aiConnectorAddOracle)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddPostgreSql} aiConnectorAddPostgreSql 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddPostgreSqlWithHttpInfo(aiConnectorAddPostgreSql) {
+      let postBody = aiConnectorAddPostgreSql;
+      // verify the required parameter 'aiConnectorAddPostgreSql' is set
+      if (aiConnectorAddPostgreSql === undefined || aiConnectorAddPostgreSql === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddPostgreSql' when calling aiConnectorAddPostgreSql");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-postgresql', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddPostgreSql} aiConnectorAddPostgreSql 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddPostgreSql(aiConnectorAddPostgreSql) {
+      return this.aiConnectorAddPostgreSqlWithHttpInfo(aiConnectorAddPostgreSql)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddRedis} aiConnectorAddRedis 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddRedisWithHttpInfo(aiConnectorAddRedis) {
+      let postBody = aiConnectorAddRedis;
+      // verify the required parameter 'aiConnectorAddRedis' is set
+      if (aiConnectorAddRedis === undefined || aiConnectorAddRedis === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddRedis' when calling aiConnectorAddRedis");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-redis', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddRedis} aiConnectorAddRedis 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddRedis(aiConnectorAddRedis) {
+      return this.aiConnectorAddRedisWithHttpInfo(aiConnectorAddRedis)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddRedshift} aiConnectorAddRedshift 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddRedshiftWithHttpInfo(aiConnectorAddRedshift) {
+      let postBody = aiConnectorAddRedshift;
+      // verify the required parameter 'aiConnectorAddRedshift' is set
+      if (aiConnectorAddRedshift === undefined || aiConnectorAddRedshift === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddRedshift' when calling aiConnectorAddRedshift");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-redshift', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddRedshift} aiConnectorAddRedshift 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddRedshift(aiConnectorAddRedshift) {
+      return this.aiConnectorAddRedshiftWithHttpInfo(aiConnectorAddRedshift)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddSnowflake} aiConnectorAddSnowflake 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddSnowflakeWithHttpInfo(aiConnectorAddSnowflake) {
+      let postBody = aiConnectorAddSnowflake;
+      // verify the required parameter 'aiConnectorAddSnowflake' is set
+      if (aiConnectorAddSnowflake === undefined || aiConnectorAddSnowflake === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddSnowflake' when calling aiConnectorAddSnowflake");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-snowflake', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddSnowflake} aiConnectorAddSnowflake 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddSnowflake(aiConnectorAddSnowflake) {
+      return this.aiConnectorAddSnowflakeWithHttpInfo(aiConnectorAddSnowflake)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddSsh} aiConnectorAddSsh 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddSshWithHttpInfo(aiConnectorAddSsh) {
+      let postBody = aiConnectorAddSsh;
+      // verify the required parameter 'aiConnectorAddSsh' is set
+      if (aiConnectorAddSsh === undefined || aiConnectorAddSsh === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddSsh' when calling aiConnectorAddSsh");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-ssh', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddSsh} aiConnectorAddSsh 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddSsh(aiConnectorAddSsh) {
+      return this.aiConnectorAddSshWithHttpInfo(aiConnectorAddSsh)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorAddWindows} aiConnectorAddWindows 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorAddWindowsWithHttpInfo(aiConnectorAddWindows) {
+      let postBody = aiConnectorAddWindows;
+      // verify the required parameter 'aiConnectorAddWindows' is set
+      if (aiConnectorAddWindows === undefined || aiConnectorAddWindows === null) {
+        throw new Error("Missing the required parameter 'aiConnectorAddWindows' when calling aiConnectorAddWindows");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-add-windows', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorAddWindows} aiConnectorAddWindows 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorAddWindows(aiConnectorAddWindows) {
+      return this.aiConnectorAddWindowsWithHttpInfo(aiConnectorAddWindows)
         .then(function(response_and_data) {
           return response_and_data.data;
         });
@@ -1382,6 +2530,49 @@ export default class V2Api {
      */
     aiConnectorRemove(aiConnectorRemove) {
       return this.aiConnectorRemoveWithHttpInfo(aiConnectorRemove)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/AiConnectorUpdateTools} aiConnectorUpdateTools 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/AIConnectorOutput} and HTTP response
+     */
+    aiConnectorUpdateToolsWithHttpInfo(aiConnectorUpdateTools) {
+      let postBody = aiConnectorUpdateTools;
+      // verify the required parameter 'aiConnectorUpdateTools' is set
+      if (aiConnectorUpdateTools === undefined || aiConnectorUpdateTools === null) {
+        throw new Error("Missing the required parameter 'aiConnectorUpdateTools' when calling aiConnectorUpdateTools");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = AIConnectorOutput;
+      return this.apiClient.callApi(
+        '/ai-connector-update-tools', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/AiConnectorUpdateTools} aiConnectorUpdateTools 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/AIConnectorOutput}
+     */
+    aiConnectorUpdateTools(aiConnectorUpdateTools) {
+      return this.aiConnectorUpdateToolsWithHttpInfo(aiConnectorUpdateTools)
         .then(function(response_and_data) {
           return response_and_data.data;
         });
@@ -3152,6 +4343,1167 @@ export default class V2Api {
 
 
     /**
+     * @param {module:model/ClmAcmeAccountDeactivate} clmAcmeAccountDeactivate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link Object} and HTTP response
+     */
+    clmAcmeAccountDeactivateWithHttpInfo(clmAcmeAccountDeactivate) {
+      let postBody = clmAcmeAccountDeactivate;
+      // verify the required parameter 'clmAcmeAccountDeactivate' is set
+      if (clmAcmeAccountDeactivate === undefined || clmAcmeAccountDeactivate === null) {
+        throw new Error("Missing the required parameter 'clmAcmeAccountDeactivate' when calling clmAcmeAccountDeactivate");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = Object;
+      return this.apiClient.callApi(
+        '/clm-acme-account-deactivate', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmAcmeAccountDeactivate} clmAcmeAccountDeactivate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link Object}
+     */
+    clmAcmeAccountDeactivate(clmAcmeAccountDeactivate) {
+      return this.clmAcmeAccountDeactivateWithHttpInfo(clmAcmeAccountDeactivate)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmAcmeAccountList} clmAcmeAccountList 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmAcmeAccountListOutput} and HTTP response
+     */
+    clmAcmeAccountListWithHttpInfo(clmAcmeAccountList) {
+      let postBody = clmAcmeAccountList;
+      // verify the required parameter 'clmAcmeAccountList' is set
+      if (clmAcmeAccountList === undefined || clmAcmeAccountList === null) {
+        throw new Error("Missing the required parameter 'clmAcmeAccountList' when calling clmAcmeAccountList");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmAcmeAccountListOutput;
+      return this.apiClient.callApi(
+        '/clm-acme-account-list', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmAcmeAccountList} clmAcmeAccountList 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmAcmeAccountListOutput}
+     */
+    clmAcmeAccountList(clmAcmeAccountList) {
+      return this.clmAcmeAccountListWithHttpInfo(clmAcmeAccountList)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmAcmeEabGenerate} clmAcmeEabGenerate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmAcmeEabGenerateOutput} and HTTP response
+     */
+    clmAcmeEabGenerateWithHttpInfo(clmAcmeEabGenerate) {
+      let postBody = clmAcmeEabGenerate;
+      // verify the required parameter 'clmAcmeEabGenerate' is set
+      if (clmAcmeEabGenerate === undefined || clmAcmeEabGenerate === null) {
+        throw new Error("Missing the required parameter 'clmAcmeEabGenerate' when calling clmAcmeEabGenerate");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmAcmeEabGenerateOutput;
+      return this.apiClient.callApi(
+        '/clm-acme-eab-generate', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmAcmeEabGenerate} clmAcmeEabGenerate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmAcmeEabGenerateOutput}
+     */
+    clmAcmeEabGenerate(clmAcmeEabGenerate) {
+      return this.clmAcmeEabGenerateWithHttpInfo(clmAcmeEabGenerate)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmCreateCertificate} clmCreateCertificate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmCreateCertificateOutput} and HTTP response
+     */
+    clmCreateCertificateWithHttpInfo(clmCreateCertificate) {
+      let postBody = clmCreateCertificate;
+      // verify the required parameter 'clmCreateCertificate' is set
+      if (clmCreateCertificate === undefined || clmCreateCertificate === null) {
+        throw new Error("Missing the required parameter 'clmCreateCertificate' when calling clmCreateCertificate");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmCreateCertificateOutput;
+      return this.apiClient.callApi(
+        '/clm-create-certificate', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmCreateCertificate} clmCreateCertificate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmCreateCertificateOutput}
+     */
+    clmCreateCertificate(clmCreateCertificate) {
+      return this.clmCreateCertificateWithHttpInfo(clmCreateCertificate)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmCreateChainOfTrust} clmCreateChainOfTrust 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmCreateChainOfTrustOutput} and HTTP response
+     */
+    clmCreateChainOfTrustWithHttpInfo(clmCreateChainOfTrust) {
+      let postBody = clmCreateChainOfTrust;
+      // verify the required parameter 'clmCreateChainOfTrust' is set
+      if (clmCreateChainOfTrust === undefined || clmCreateChainOfTrust === null) {
+        throw new Error("Missing the required parameter 'clmCreateChainOfTrust' when calling clmCreateChainOfTrust");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmCreateChainOfTrustOutput;
+      return this.apiClient.callApi(
+        '/clm-create-chain-of-trust', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmCreateChainOfTrust} clmCreateChainOfTrust 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmCreateChainOfTrustOutput}
+     */
+    clmCreateChainOfTrust(clmCreateChainOfTrust) {
+      return this.clmCreateChainOfTrustWithHttpInfo(clmCreateChainOfTrust)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmCreateCsr} clmCreateCsr 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmCreateCsrOutput} and HTTP response
+     */
+    clmCreateCsrWithHttpInfo(clmCreateCsr) {
+      let postBody = clmCreateCsr;
+      // verify the required parameter 'clmCreateCsr' is set
+      if (clmCreateCsr === undefined || clmCreateCsr === null) {
+        throw new Error("Missing the required parameter 'clmCreateCsr' when calling clmCreateCsr");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmCreateCsrOutput;
+      return this.apiClient.callApi(
+        '/clm-create-csr', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmCreateCsr} clmCreateCsr 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmCreateCsrOutput}
+     */
+    clmCreateCsr(clmCreateCsr) {
+      return this.clmCreateCsrWithHttpInfo(clmCreateCsr)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmCreateExternalCAIssuer} clmCreateExternalCAIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmCreateIssuerOutput} and HTTP response
+     */
+    clmCreateExternalCAIssuerWithHttpInfo(clmCreateExternalCAIssuer) {
+      let postBody = clmCreateExternalCAIssuer;
+      // verify the required parameter 'clmCreateExternalCAIssuer' is set
+      if (clmCreateExternalCAIssuer === undefined || clmCreateExternalCAIssuer === null) {
+        throw new Error("Missing the required parameter 'clmCreateExternalCAIssuer' when calling clmCreateExternalCAIssuer");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmCreateIssuerOutput;
+      return this.apiClient.callApi(
+        '/clm-create-external-ca-issuer', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmCreateExternalCAIssuer} clmCreateExternalCAIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmCreateIssuerOutput}
+     */
+    clmCreateExternalCAIssuer(clmCreateExternalCAIssuer) {
+      return this.clmCreateExternalCAIssuerWithHttpInfo(clmCreateExternalCAIssuer)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmCreateIntermediateCAIssuer} clmCreateIntermediateCAIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmCreateIntermediateOutput} and HTTP response
+     */
+    clmCreateIntermediateCAIssuerWithHttpInfo(clmCreateIntermediateCAIssuer) {
+      let postBody = clmCreateIntermediateCAIssuer;
+      // verify the required parameter 'clmCreateIntermediateCAIssuer' is set
+      if (clmCreateIntermediateCAIssuer === undefined || clmCreateIntermediateCAIssuer === null) {
+        throw new Error("Missing the required parameter 'clmCreateIntermediateCAIssuer' when calling clmCreateIntermediateCAIssuer");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmCreateIntermediateOutput;
+      return this.apiClient.callApi(
+        '/clm-create-intermediate-ca-issuer', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmCreateIntermediateCAIssuer} clmCreateIntermediateCAIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmCreateIntermediateOutput}
+     */
+    clmCreateIntermediateCAIssuer(clmCreateIntermediateCAIssuer) {
+      return this.clmCreateIntermediateCAIssuerWithHttpInfo(clmCreateIntermediateCAIssuer)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmCreateRootCAIssuer} clmCreateRootCAIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmCreateIssuerOutput} and HTTP response
+     */
+    clmCreateRootCAIssuerWithHttpInfo(clmCreateRootCAIssuer) {
+      let postBody = clmCreateRootCAIssuer;
+      // verify the required parameter 'clmCreateRootCAIssuer' is set
+      if (clmCreateRootCAIssuer === undefined || clmCreateRootCAIssuer === null) {
+        throw new Error("Missing the required parameter 'clmCreateRootCAIssuer' when calling clmCreateRootCAIssuer");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmCreateIssuerOutput;
+      return this.apiClient.callApi(
+        '/clm-create-root-ca-issuer', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmCreateRootCAIssuer} clmCreateRootCAIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmCreateIssuerOutput}
+     */
+    clmCreateRootCAIssuer(clmCreateRootCAIssuer) {
+      return this.clmCreateRootCAIssuerWithHttpInfo(clmCreateRootCAIssuer)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmCreateSignerKey} clmCreateSignerKey 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmCreateSignerKeyOutput} and HTTP response
+     */
+    clmCreateSignerKeyWithHttpInfo(clmCreateSignerKey) {
+      let postBody = clmCreateSignerKey;
+      // verify the required parameter 'clmCreateSignerKey' is set
+      if (clmCreateSignerKey === undefined || clmCreateSignerKey === null) {
+        throw new Error("Missing the required parameter 'clmCreateSignerKey' when calling clmCreateSignerKey");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmCreateSignerKeyOutput;
+      return this.apiClient.callApi(
+        '/clm-create-signer-key', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmCreateSignerKey} clmCreateSignerKey 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmCreateSignerKeyOutput}
+     */
+    clmCreateSignerKey(clmCreateSignerKey) {
+      return this.clmCreateSignerKeyWithHttpInfo(clmCreateSignerKey)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmDeleteCertificate} clmDeleteCertificate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/DeleteItemOutput} and HTTP response
+     */
+    clmDeleteCertificateWithHttpInfo(clmDeleteCertificate) {
+      let postBody = clmDeleteCertificate;
+      // verify the required parameter 'clmDeleteCertificate' is set
+      if (clmDeleteCertificate === undefined || clmDeleteCertificate === null) {
+        throw new Error("Missing the required parameter 'clmDeleteCertificate' when calling clmDeleteCertificate");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = DeleteItemOutput;
+      return this.apiClient.callApi(
+        '/clm-delete-certificate', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmDeleteCertificate} clmDeleteCertificate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/DeleteItemOutput}
+     */
+    clmDeleteCertificate(clmDeleteCertificate) {
+      return this.clmDeleteCertificateWithHttpInfo(clmDeleteCertificate)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmDeleteIssuer} clmDeleteIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/DeleteItemOutput} and HTTP response
+     */
+    clmDeleteIssuerWithHttpInfo(clmDeleteIssuer) {
+      let postBody = clmDeleteIssuer;
+      // verify the required parameter 'clmDeleteIssuer' is set
+      if (clmDeleteIssuer === undefined || clmDeleteIssuer === null) {
+        throw new Error("Missing the required parameter 'clmDeleteIssuer' when calling clmDeleteIssuer");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = DeleteItemOutput;
+      return this.apiClient.callApi(
+        '/clm-delete-issuer', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmDeleteIssuer} clmDeleteIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/DeleteItemOutput}
+     */
+    clmDeleteIssuer(clmDeleteIssuer) {
+      return this.clmDeleteIssuerWithHttpInfo(clmDeleteIssuer)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmDiscoverRun} clmDiscoverRun 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmDiscoverRunOutput} and HTTP response
+     */
+    clmDiscoverRunWithHttpInfo(clmDiscoverRun) {
+      let postBody = clmDiscoverRun;
+      // verify the required parameter 'clmDiscoverRun' is set
+      if (clmDiscoverRun === undefined || clmDiscoverRun === null) {
+        throw new Error("Missing the required parameter 'clmDiscoverRun' when calling clmDiscoverRun");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmDiscoverRunOutput;
+      return this.apiClient.callApi(
+        '/clm-discover-run', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmDiscoverRun} clmDiscoverRun 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmDiscoverRunOutput}
+     */
+    clmDiscoverRun(clmDiscoverRun) {
+      return this.clmDiscoverRunWithHttpInfo(clmDiscoverRun)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmDiscoverSchedule} clmDiscoverSchedule 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmDiscoverScheduleOutput} and HTTP response
+     */
+    clmDiscoverScheduleWithHttpInfo(clmDiscoverSchedule) {
+      let postBody = clmDiscoverSchedule;
+      // verify the required parameter 'clmDiscoverSchedule' is set
+      if (clmDiscoverSchedule === undefined || clmDiscoverSchedule === null) {
+        throw new Error("Missing the required parameter 'clmDiscoverSchedule' when calling clmDiscoverSchedule");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmDiscoverScheduleOutput;
+      return this.apiClient.callApi(
+        '/clm-discover-schedule', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmDiscoverSchedule} clmDiscoverSchedule 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmDiscoverScheduleOutput}
+     */
+    clmDiscoverSchedule(clmDiscoverSchedule) {
+      return this.clmDiscoverScheduleWithHttpInfo(clmDiscoverSchedule)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmGetCertificate} clmGetCertificate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmGetCertificateOutput} and HTTP response
+     */
+    clmGetCertificateWithHttpInfo(clmGetCertificate) {
+      let postBody = clmGetCertificate;
+      // verify the required parameter 'clmGetCertificate' is set
+      if (clmGetCertificate === undefined || clmGetCertificate === null) {
+        throw new Error("Missing the required parameter 'clmGetCertificate' when calling clmGetCertificate");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmGetCertificateOutput;
+      return this.apiClient.callApi(
+        '/clm-get-certificate', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmGetCertificate} clmGetCertificate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmGetCertificateOutput}
+     */
+    clmGetCertificate(clmGetCertificate) {
+      return this.clmGetCertificateWithHttpInfo(clmGetCertificate)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmGetIssuer} clmGetIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/Item} and HTTP response
+     */
+    clmGetIssuerWithHttpInfo(clmGetIssuer) {
+      let postBody = clmGetIssuer;
+      // verify the required parameter 'clmGetIssuer' is set
+      if (clmGetIssuer === undefined || clmGetIssuer === null) {
+        throw new Error("Missing the required parameter 'clmGetIssuer' when calling clmGetIssuer");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = Item;
+      return this.apiClient.callApi(
+        '/clm-get-issuer', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmGetIssuer} clmGetIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/Item}
+     */
+    clmGetIssuer(clmGetIssuer) {
+      return this.clmGetIssuerWithHttpInfo(clmGetIssuer)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmImportCertificate} clmImportCertificate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmImportCertificateOutput} and HTTP response
+     */
+    clmImportCertificateWithHttpInfo(clmImportCertificate) {
+      let postBody = clmImportCertificate;
+      // verify the required parameter 'clmImportCertificate' is set
+      if (clmImportCertificate === undefined || clmImportCertificate === null) {
+        throw new Error("Missing the required parameter 'clmImportCertificate' when calling clmImportCertificate");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmImportCertificateOutput;
+      return this.apiClient.callApi(
+        '/clm-import-certificate', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmImportCertificate} clmImportCertificate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmImportCertificateOutput}
+     */
+    clmImportCertificate(clmImportCertificate) {
+      return this.clmImportCertificateWithHttpInfo(clmImportCertificate)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmLinkIssuer} clmLinkIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmLinkIssuerOutput} and HTTP response
+     */
+    clmLinkIssuerWithHttpInfo(clmLinkIssuer) {
+      let postBody = clmLinkIssuer;
+      // verify the required parameter 'clmLinkIssuer' is set
+      if (clmLinkIssuer === undefined || clmLinkIssuer === null) {
+        throw new Error("Missing the required parameter 'clmLinkIssuer' when calling clmLinkIssuer");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmLinkIssuerOutput;
+      return this.apiClient.callApi(
+        '/clm-link-issuer', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmLinkIssuer} clmLinkIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmLinkIssuerOutput}
+     */
+    clmLinkIssuer(clmLinkIssuer) {
+      return this.clmLinkIssuerWithHttpInfo(clmLinkIssuer)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmListCertificate} clmListCertificate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ListItemsInPathOutput} and HTTP response
+     */
+    clmListCertificateWithHttpInfo(clmListCertificate) {
+      let postBody = clmListCertificate;
+      // verify the required parameter 'clmListCertificate' is set
+      if (clmListCertificate === undefined || clmListCertificate === null) {
+        throw new Error("Missing the required parameter 'clmListCertificate' when calling clmListCertificate");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ListItemsInPathOutput;
+      return this.apiClient.callApi(
+        '/clm-list-certificate', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmListCertificate} clmListCertificate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ListItemsInPathOutput}
+     */
+    clmListCertificate(clmListCertificate) {
+      return this.clmListCertificateWithHttpInfo(clmListCertificate)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmListIssuer} clmListIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ListItemsInPathOutput} and HTTP response
+     */
+    clmListIssuerWithHttpInfo(clmListIssuer) {
+      let postBody = clmListIssuer;
+      // verify the required parameter 'clmListIssuer' is set
+      if (clmListIssuer === undefined || clmListIssuer === null) {
+        throw new Error("Missing the required parameter 'clmListIssuer' when calling clmListIssuer");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ListItemsInPathOutput;
+      return this.apiClient.callApi(
+        '/clm-list-issuer', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmListIssuer} clmListIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ListItemsInPathOutput}
+     */
+    clmListIssuer(clmListIssuer) {
+      return this.clmListIssuerWithHttpInfo(clmListIssuer)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmProvisionTarget} clmProvisionTarget 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/CreateTargetItemAssocOutput} and HTTP response
+     */
+    clmProvisionTargetWithHttpInfo(clmProvisionTarget) {
+      let postBody = clmProvisionTarget;
+      // verify the required parameter 'clmProvisionTarget' is set
+      if (clmProvisionTarget === undefined || clmProvisionTarget === null) {
+        throw new Error("Missing the required parameter 'clmProvisionTarget' when calling clmProvisionTarget");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = CreateTargetItemAssocOutput;
+      return this.apiClient.callApi(
+        '/clm-provision-target', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmProvisionTarget} clmProvisionTarget 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/CreateTargetItemAssocOutput}
+     */
+    clmProvisionTarget(clmProvisionTarget) {
+      return this.clmProvisionTargetWithHttpInfo(clmProvisionTarget)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmRenewCertificate} clmRenewCertificate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmRenewCertificateOutput} and HTTP response
+     */
+    clmRenewCertificateWithHttpInfo(clmRenewCertificate) {
+      let postBody = clmRenewCertificate;
+      // verify the required parameter 'clmRenewCertificate' is set
+      if (clmRenewCertificate === undefined || clmRenewCertificate === null) {
+        throw new Error("Missing the required parameter 'clmRenewCertificate' when calling clmRenewCertificate");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmRenewCertificateOutput;
+      return this.apiClient.callApi(
+        '/clm-renew-certificate', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmRenewCertificate} clmRenewCertificate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmRenewCertificateOutput}
+     */
+    clmRenewCertificate(clmRenewCertificate) {
+      return this.clmRenewCertificateWithHttpInfo(clmRenewCertificate)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmRevokeCertificate} clmRevokeCertificate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link Object} and HTTP response
+     */
+    clmRevokeCertificateWithHttpInfo(clmRevokeCertificate) {
+      let postBody = clmRevokeCertificate;
+      // verify the required parameter 'clmRevokeCertificate' is set
+      if (clmRevokeCertificate === undefined || clmRevokeCertificate === null) {
+        throw new Error("Missing the required parameter 'clmRevokeCertificate' when calling clmRevokeCertificate");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = Object;
+      return this.apiClient.callApi(
+        '/clm-revoke-certificate', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmRevokeCertificate} clmRevokeCertificate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link Object}
+     */
+    clmRevokeCertificate(clmRevokeCertificate) {
+      return this.clmRevokeCertificateWithHttpInfo(clmRevokeCertificate)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmUpdateCertificate} clmUpdateCertificate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmUpdateCertificateOutput} and HTTP response
+     */
+    clmUpdateCertificateWithHttpInfo(clmUpdateCertificate) {
+      let postBody = clmUpdateCertificate;
+      // verify the required parameter 'clmUpdateCertificate' is set
+      if (clmUpdateCertificate === undefined || clmUpdateCertificate === null) {
+        throw new Error("Missing the required parameter 'clmUpdateCertificate' when calling clmUpdateCertificate");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmUpdateCertificateOutput;
+      return this.apiClient.callApi(
+        '/clm-update-certificate', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmUpdateCertificate} clmUpdateCertificate 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmUpdateCertificateOutput}
+     */
+    clmUpdateCertificate(clmUpdateCertificate) {
+      return this.clmUpdateCertificateWithHttpInfo(clmUpdateCertificate)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmUpdateExternalCAIssuer} clmUpdateExternalCAIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmUpdateIssuerOutput} and HTTP response
+     */
+    clmUpdateExternalCAIssuerWithHttpInfo(clmUpdateExternalCAIssuer) {
+      let postBody = clmUpdateExternalCAIssuer;
+      // verify the required parameter 'clmUpdateExternalCAIssuer' is set
+      if (clmUpdateExternalCAIssuer === undefined || clmUpdateExternalCAIssuer === null) {
+        throw new Error("Missing the required parameter 'clmUpdateExternalCAIssuer' when calling clmUpdateExternalCAIssuer");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmUpdateIssuerOutput;
+      return this.apiClient.callApi(
+        '/clm-update-external-ca-issuer', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmUpdateExternalCAIssuer} clmUpdateExternalCAIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmUpdateIssuerOutput}
+     */
+    clmUpdateExternalCAIssuer(clmUpdateExternalCAIssuer) {
+      return this.clmUpdateExternalCAIssuerWithHttpInfo(clmUpdateExternalCAIssuer)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmUpdateIntermediateCAIssuer} clmUpdateIntermediateCAIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmUpdateIssuerOutput} and HTTP response
+     */
+    clmUpdateIntermediateCAIssuerWithHttpInfo(clmUpdateIntermediateCAIssuer) {
+      let postBody = clmUpdateIntermediateCAIssuer;
+      // verify the required parameter 'clmUpdateIntermediateCAIssuer' is set
+      if (clmUpdateIntermediateCAIssuer === undefined || clmUpdateIntermediateCAIssuer === null) {
+        throw new Error("Missing the required parameter 'clmUpdateIntermediateCAIssuer' when calling clmUpdateIntermediateCAIssuer");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmUpdateIssuerOutput;
+      return this.apiClient.callApi(
+        '/clm-update-intermediate-ca-issuer', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmUpdateIntermediateCAIssuer} clmUpdateIntermediateCAIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmUpdateIssuerOutput}
+     */
+    clmUpdateIntermediateCAIssuer(clmUpdateIntermediateCAIssuer) {
+      return this.clmUpdateIntermediateCAIssuerWithHttpInfo(clmUpdateIntermediateCAIssuer)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * @param {module:model/ClmUpdateRootCAIssuer} clmUpdateRootCAIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ClmUpdateIssuerOutput} and HTTP response
+     */
+    clmUpdateRootCAIssuerWithHttpInfo(clmUpdateRootCAIssuer) {
+      let postBody = clmUpdateRootCAIssuer;
+      // verify the required parameter 'clmUpdateRootCAIssuer' is set
+      if (clmUpdateRootCAIssuer === undefined || clmUpdateRootCAIssuer === null) {
+        throw new Error("Missing the required parameter 'clmUpdateRootCAIssuer' when calling clmUpdateRootCAIssuer");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = [];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = ClmUpdateIssuerOutput;
+      return this.apiClient.callApi(
+        '/clm-update-root-ca-issuer', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * @param {module:model/ClmUpdateRootCAIssuer} clmUpdateRootCAIssuer 
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/ClmUpdateIssuerOutput}
+     */
+    clmUpdateRootCAIssuer(clmUpdateRootCAIssuer) {
+      return this.clmUpdateRootCAIssuerWithHttpInfo(clmUpdateRootCAIssuer)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
      * @param {module:model/Configure} configure 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/ConfigureOutput} and HTTP response
      */
@@ -4872,6 +7224,7 @@ export default class V2Api {
 
 
     /**
+     * [Deprecated: Use ai-connector-add-custom-bearer-token command]
      * @param {module:model/CreateMcpSecretBearerToken} createMcpSecretBearerToken 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/CreateSecretOutput} and HTTP response
      */
@@ -4903,6 +7256,7 @@ export default class V2Api {
     }
 
     /**
+     * [Deprecated: Use ai-connector-add-custom-bearer-token command]
      * @param {module:model/CreateMcpSecretBearerToken} createMcpSecretBearerToken 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/CreateSecretOutput}
      */
@@ -4915,6 +7269,7 @@ export default class V2Api {
 
 
     /**
+     * [Deprecated: Use ai-connector-add-custom-oauth-authorization-code command]
      * @param {module:model/CreateMcpSecretOAuthAuthCode} createMcpSecretOAuthAuthCode 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/CreateSecretOutput} and HTTP response
      */
@@ -4946,6 +7301,7 @@ export default class V2Api {
     }
 
     /**
+     * [Deprecated: Use ai-connector-add-custom-oauth-authorization-code command]
      * @param {module:model/CreateMcpSecretOAuthAuthCode} createMcpSecretOAuthAuthCode 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/CreateSecretOutput}
      */
@@ -4958,6 +7314,7 @@ export default class V2Api {
 
 
     /**
+     * [Deprecated: Use ai-connector-add-custom-oauth-client-credentials command]
      * @param {module:model/CreateMcpSecretOAuthClientCreds} createMcpSecretOAuthClientCreds 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/CreateSecretOutput} and HTTP response
      */
@@ -4989,6 +7346,7 @@ export default class V2Api {
     }
 
     /**
+     * [Deprecated: Use ai-connector-add-custom-oauth-client-credentials command]
      * @param {module:model/CreateMcpSecretOAuthClientCreds} createMcpSecretOAuthClientCreds 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/CreateSecretOutput}
      */

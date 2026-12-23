@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretProvisionPush model module.
  * @module model/RotatedSecretProvisionPush
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RotatedSecretProvisionPush {
     /**

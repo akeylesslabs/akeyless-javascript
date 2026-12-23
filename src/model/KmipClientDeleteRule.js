@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The KmipClientDeleteRule model module.
  * @module model/KmipClientDeleteRule
- * @version 5.0.47
+ * @version 5.0.48
  */
 class KmipClientDeleteRule {
     /**

@@ -34,7 +34,7 @@ import UniversalIdentityAccessRules from './UniversalIdentityAccessRules';
 /**
  * The AuthMethodAccessInfo model module.
  * @module model/AuthMethodAccessInfo
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AuthMethodAccessInfo {
     /**

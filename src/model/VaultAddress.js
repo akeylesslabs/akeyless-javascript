@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The VaultAddress model module.
  * @module model/VaultAddress
- * @version 5.0.47
+ * @version 5.0.48
  */
 class VaultAddress {
     /**

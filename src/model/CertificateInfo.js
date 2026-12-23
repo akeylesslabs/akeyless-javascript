@@ -18,7 +18,7 @@ import Name from './Name';
 /**
  * The CertificateInfo model module.
  * @module model/CertificateInfo
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CertificateInfo {
     /**
@@ -54,6 +54,9 @@ class CertificateInfo {
             }
             if (data.hasOwnProperty('KeyUsage')) {
                 obj['KeyUsage'] = ApiClient.convertToType(data['KeyUsage'], 'Number');
+            }
+            if (data.hasOwnProperty('certificate_pem')) {
+                obj['certificate_pem'] = ApiClient.convertToType(data['certificate_pem'], 'String');
             }
             if (data.hasOwnProperty('crl_distribution_points')) {
                 obj['crl_distribution_points'] = ApiClient.convertToType(data['crl_distribution_points'], ['String']);
@@ -134,6 +137,10 @@ class CertificateInfo {
         // ensure the json data is an array
         if (!Array.isArray(data['ExtKeyUsage'])) {
             throw new Error("Expected the field `ExtKeyUsage` to be an array in the JSON data but got " + data['ExtKeyUsage']);
+        }
+        // ensure the json data is a string
+        if (data['certificate_pem'] && !(typeof data['certificate_pem'] === 'string' || data['certificate_pem'] instanceof String)) {
+            throw new Error("Expected the field `certificate_pem` to be a primitive type in the JSON string but got " + data['certificate_pem']);
         }
         // ensure the json data is an array
         if (!Array.isArray(data['crl_distribution_points'])) {
@@ -228,6 +235,12 @@ CertificateInfo.prototype['ExtKeyUsage'] = undefined;
  * @member {Number} KeyUsage
  */
 CertificateInfo.prototype['KeyUsage'] = undefined;
+
+/**
+ * CertificatePem is the certificate itself as PEM. It is kept only for certificates imported from a pfx/p12 file, whose stored value is the password-protected file: the PEM is what lets such an item be re-encoded to pfx/jks or provisioned later, without the file's password. Empty otherwise.
+ * @member {String} certificate_pem
+ */
+CertificateInfo.prototype['certificate_pem'] = undefined;
 
 /**
  * @member {Array.<String>} crl_distribution_points

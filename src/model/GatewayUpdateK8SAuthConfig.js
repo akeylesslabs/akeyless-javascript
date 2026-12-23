@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateK8SAuthConfig model module.
  * @module model/GatewayUpdateK8SAuthConfig
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GatewayUpdateK8SAuthConfig {
     /**
@@ -92,6 +92,9 @@ class GatewayUpdateK8SAuthConfig {
             }
             if (data.hasOwnProperty('k8s-issuer')) {
                 obj['k8s-issuer'] = ApiClient.convertToType(data['k8s-issuer'], 'String');
+            }
+            if (data.hasOwnProperty('k8s-tls-server-name')) {
+                obj['k8s-tls-server-name'] = ApiClient.convertToType(data['k8s-tls-server-name'], 'String');
             }
             if (data.hasOwnProperty('name')) {
                 obj['name'] = ApiClient.convertToType(data['name'], 'String');
@@ -174,6 +177,10 @@ class GatewayUpdateK8SAuthConfig {
         // ensure the json data is a string
         if (data['k8s-issuer'] && !(typeof data['k8s-issuer'] === 'string' || data['k8s-issuer'] instanceof String)) {
             throw new Error("Expected the field `k8s-issuer` to be a primitive type in the JSON string but got " + data['k8s-issuer']);
+        }
+        // ensure the json data is a string
+        if (data['k8s-tls-server-name'] && !(typeof data['k8s-tls-server-name'] === 'string' || data['k8s-tls-server-name'] instanceof String)) {
+            throw new Error("Expected the field `k8s-tls-server-name` to be a primitive type in the JSON string but got " + data['k8s-tls-server-name']);
         }
         // ensure the json data is a string
         if (data['name'] && !(typeof data['name'] === 'string' || data['name'] instanceof String)) {
@@ -279,6 +286,12 @@ GatewayUpdateK8SAuthConfig.prototype['k8s-host'] = undefined;
  * @default 'kubernetes/serviceaccount'
  */
 GatewayUpdateK8SAuthConfig.prototype['k8s-issuer'] = 'kubernetes/serviceaccount';
+
+/**
+ * The hostname used to verify the Kubernetes API server certificate and sent as TLS SNI, instead of the host in k8s-host
+ * @member {String} k8s-tls-server-name
+ */
+GatewayUpdateK8SAuthConfig.prototype['k8s-tls-server-name'] = undefined;
 
 /**
  * K8S Auth config name

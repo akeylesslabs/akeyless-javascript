@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateAliCloud model module.
  * @module model/TargetUpdateAliCloud
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TargetUpdateAliCloud {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateOutput model module.
  * @module model/UpdateOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UpdateOutput {
     /**

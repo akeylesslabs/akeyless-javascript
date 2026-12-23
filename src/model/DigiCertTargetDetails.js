@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DigiCertTargetDetails model module.
  * @module model/DigiCertTargetDetails
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DigiCertTargetDetails {
     /**

@@ -16,11 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The GenerateIntermediateCA model module.
  * @module model/GenerateIntermediateCA
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GenerateIntermediateCA {
     /**
      * Constructs a new <code>GenerateIntermediateCA</code>.
+     * GenerateIntermediateCA provisions an intermediate CA under an eligible parent. [Deprecated: Use clm create intermediate-ca-issuer command]
      * @alias module:model/GenerateIntermediateCA
      * @param name {String} Base path for derived intermediate CA resources
      */

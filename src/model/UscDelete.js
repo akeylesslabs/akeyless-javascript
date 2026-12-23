@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UscDelete model module.
  * @module model/UscDelete
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UscDelete {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The KmipServerUpdate model module.
  * @module model/KmipServerUpdate
- * @version 5.0.47
+ * @version 5.0.48
  */
 class KmipServerUpdate {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretCreateAliCloud model module.
  * @module model/RotatedSecretCreateAliCloud
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RotatedSecretCreateAliCloud {
     /**

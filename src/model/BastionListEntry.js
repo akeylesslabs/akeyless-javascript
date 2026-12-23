@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The BastionListEntry model module.
  * @module model/BastionListEntry
- * @version 5.0.47
+ * @version 5.0.48
  */
 class BastionListEntry {
     /**

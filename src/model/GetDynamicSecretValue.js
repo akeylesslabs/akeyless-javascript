@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GetDynamicSecretValue model module.
  * @module model/GetDynamicSecretValue
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GetDynamicSecretValue {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateDefaults model module.
  * @module model/GatewayUpdateDefaults
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GatewayUpdateDefaults {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GwUpdateRemoteAccessSessionLogsSumologic model module.
  * @module model/GwUpdateRemoteAccessSessionLogsSumologic
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GwUpdateRemoteAccessSessionLogsSumologic {
     /**

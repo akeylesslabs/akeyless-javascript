@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetCreateCloudflare model module.
  * @module model/TargetCreateCloudflare
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TargetCreateCloudflare {
     /**

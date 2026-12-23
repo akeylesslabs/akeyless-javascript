@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretCreateF5BigIp model module.
  * @module model/RotatedSecretCreateF5BigIp
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RotatedSecretCreateF5BigIp {
     /**

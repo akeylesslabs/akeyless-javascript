@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetItemAssociation model module.
  * @module model/TargetItemAssociation
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TargetItemAssociation {
     /**

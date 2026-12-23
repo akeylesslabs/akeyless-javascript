@@ -17,7 +17,7 @@ import Role from './Role';
 /**
  * The ListRolesOutput model module.
  * @module model/ListRolesOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class ListRolesOutput {
     /**

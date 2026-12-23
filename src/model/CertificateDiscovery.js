@@ -16,12 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The CertificateDiscovery model module.
  * @module model/CertificateDiscovery
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CertificateDiscovery {
     /**
      * Constructs a new <code>CertificateDiscovery</code>.
-     * CertificateDiscovery is a command that discovery certificates
+     * CertificateDiscovery is a command that discovery certificates [Deprecated: Use clm discover run command]
      * @alias module:model/CertificateDiscovery
      * @param hosts {String} A comma separated list of IPs, CIDR ranges, or DNS names to discovery
      * @param targetLocation {String} The folder where the results will be saved

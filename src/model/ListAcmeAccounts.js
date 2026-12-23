@@ -16,12 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The ListAcmeAccounts model module.
  * @module model/ListAcmeAccounts
- * @version 5.0.47
+ * @version 5.0.48
  */
 class ListAcmeAccounts {
     /**
      * Constructs a new <code>ListAcmeAccounts</code>.
-     * listAcmeAccounts is a command lists acme external accounts for a cert issuer
+     * listAcmeAccounts is a command lists acme external accounts for a cert issuer [Deprecated: Use clm acme account list command]
      * @alias module:model/ListAcmeAccounts
      * @param certIssuerName {String} The name of the PKI certificate issuer
      */

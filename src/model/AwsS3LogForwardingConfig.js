@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AwsS3LogForwardingConfig model module.
  * @module model/AwsS3LogForwardingConfig
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AwsS3LogForwardingConfig {
     /**

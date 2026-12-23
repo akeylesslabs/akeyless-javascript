@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretProvisionCreate model module.
  * @module model/RotatedSecretProvisionCreate
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RotatedSecretProvisionCreate {
     /**

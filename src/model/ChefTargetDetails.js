@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ChefTargetDetails model module.
  * @module model/ChefTargetDetails
- * @version 5.0.47
+ * @version 5.0.48
  */
 class ChefTargetDetails {
     /**

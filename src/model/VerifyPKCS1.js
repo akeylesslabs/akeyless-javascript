@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The VerifyPKCS1 model module.
  * @module model/VerifyPKCS1
- * @version 5.0.47
+ * @version 5.0.48
  */
 class VerifyPKCS1 {
     /**

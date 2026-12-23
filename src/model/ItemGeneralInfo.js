@@ -20,6 +20,7 @@ import CertificateTemplateInfo from './CertificateTemplateInfo';
 import ClassicKeyDetailsInfo from './ClassicKeyDetailsInfo';
 import DynamicSecretProducerInfo from './DynamicSecretProducerInfo';
 import ImporterInfo from './ImporterInfo';
+import IssuerEndpoints from './IssuerEndpoints';
 import IssuerOverviewInfo from './IssuerOverviewInfo';
 import NextAutoRotationEvent from './NextAutoRotationEvent';
 import OidcClientInfo from './OidcClientInfo';
@@ -32,7 +33,7 @@ import TokenizerInfo from './TokenizerInfo';
 /**
  * The ItemGeneralInfo model module.
  * @module model/ItemGeneralInfo
- * @version 5.0.47
+ * @version 5.0.48
  */
 class ItemGeneralInfo {
     /**
@@ -99,6 +100,9 @@ class ItemGeneralInfo {
             if (data.hasOwnProperty('importer_info')) {
                 obj['importer_info'] = ImporterInfo.constructFromObject(data['importer_info']);
             }
+            if (data.hasOwnProperty('issuer_endpoints')) {
+                obj['issuer_endpoints'] = IssuerEndpoints.constructFromObject(data['issuer_endpoints']);
+            }
             if (data.hasOwnProperty('issuer_overview_info')) {
                 obj['issuer_overview_info'] = IssuerOverviewInfo.constructFromObject(data['issuer_overview_info']);
             }
@@ -134,6 +138,18 @@ class ItemGeneralInfo {
             }
             if (data.hasOwnProperty('tokenizer_info')) {
                 obj['tokenizer_info'] = TokenizerInfo.constructFromObject(data['tokenizer_info']);
+            }
+            if (data.hasOwnProperty('tool_permissions_enforced')) {
+                obj['tool_permissions_enforced'] = ApiClient.convertToType(data['tool_permissions_enforced'], 'Boolean');
+            }
+            if (data.hasOwnProperty('tool_permissions_hash')) {
+                obj['tool_permissions_hash'] = ApiClient.convertToType(data['tool_permissions_hash'], 'String');
+            }
+            if (data.hasOwnProperty('tools_allowed')) {
+                obj['tools_allowed'] = ApiClient.convertToType(data['tools_allowed'], 'Number');
+            }
+            if (data.hasOwnProperty('tools_total')) {
+                obj['tools_total'] = ApiClient.convertToType(data['tools_total'], 'Number');
             }
         }
         return obj;
@@ -195,6 +211,10 @@ class ItemGeneralInfo {
         if (data['importer_info']) { // data not null
           ImporterInfo.validateJSON(data['importer_info']);
         }
+        // validate the optional field `issuer_endpoints`
+        if (data['issuer_endpoints']) { // data not null
+          IssuerEndpoints.validateJSON(data['issuer_endpoints']);
+        }
         // validate the optional field `issuer_overview_info`
         if (data['issuer_overview_info']) { // data not null
           IssuerOverviewInfo.validateJSON(data['issuer_overview_info']);
@@ -232,6 +252,10 @@ class ItemGeneralInfo {
         // validate the optional field `tokenizer_info`
         if (data['tokenizer_info']) { // data not null
           TokenizerInfo.validateJSON(data['tokenizer_info']);
+        }
+        // ensure the json data is a string
+        if (data['tool_permissions_hash'] && !(typeof data['tool_permissions_hash'] === 'string' || data['tool_permissions_hash'] instanceof String)) {
+            throw new Error("Expected the field `tool_permissions_hash` to be a primitive type in the JSON string but got " + data['tool_permissions_hash']);
         }
 
         return true;
@@ -303,6 +327,11 @@ ItemGeneralInfo.prototype['expiration_events'] = undefined;
 ItemGeneralInfo.prototype['importer_info'] = undefined;
 
 /**
+ * @member {module:model/IssuerEndpoints} issuer_endpoints
+ */
+ItemGeneralInfo.prototype['issuer_endpoints'] = undefined;
+
+/**
  * @member {module:model/IssuerOverviewInfo} issuer_overview_info
  */
 ItemGeneralInfo.prototype['issuer_overview_info'] = undefined;
@@ -361,6 +390,29 @@ ItemGeneralInfo.prototype['static_secret_info'] = undefined;
  * @member {module:model/TokenizerInfo} tokenizer_info
  */
 ItemGeneralInfo.prototype['tokenizer_info'] = undefined;
+
+/**
+ * ToolPermissionsEnforced is reply only and never stored: true when a gateway that enforces tool permissions describes an AI connector. Absent means the process that answered does not enforce them.
+ * @member {Boolean} tool_permissions_enforced
+ */
+ItemGeneralInfo.prototype['tool_permissions_enforced'] = undefined;
+
+/**
+ * ToolPermissionsHash is reply only: the hash of the stored tool permissions, also when none are stored. Send it back as expected_tool_permissions_hash to refuse a save over a newer tree.
+ * @member {String} tool_permissions_hash
+ */
+ItemGeneralInfo.prototype['tool_permissions_hash'] = undefined;
+
+/**
+ * ToolsAllowed and ToolsTotal are reply only: the top-level tool counts of AgenticRules.ToolPermissions, set when a tree is stored.
+ * @member {Number} tools_allowed
+ */
+ItemGeneralInfo.prototype['tools_allowed'] = undefined;
+
+/**
+ * @member {Number} tools_total
+ */
+ItemGeneralInfo.prototype['tools_total'] = undefined;
 
 
 

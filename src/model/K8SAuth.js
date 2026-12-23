@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The K8SAuth model module.
  * @module model/K8SAuth
- * @version 5.0.47
+ * @version 5.0.48
  */
 class K8SAuth {
     /**
@@ -86,6 +86,9 @@ class K8SAuth {
             if (data.hasOwnProperty('k8s_pub_keys_pem')) {
                 obj['k8s_pub_keys_pem'] = ApiClient.convertToType(data['k8s_pub_keys_pem'], ['String']);
             }
+            if (data.hasOwnProperty('k8s_tls_server_name')) {
+                obj['k8s_tls_server_name'] = ApiClient.convertToType(data['k8s_tls_server_name'], 'String');
+            }
             if (data.hasOwnProperty('k8s_token_reviewer_jwt')) {
                 obj['k8s_token_reviewer_jwt'] = ApiClient.convertToType(data['k8s_token_reviewer_jwt'], 'String');
             }
@@ -154,6 +157,10 @@ class K8SAuth {
         // ensure the json data is an array
         if (!Array.isArray(data['k8s_pub_keys_pem'])) {
             throw new Error("Expected the field `k8s_pub_keys_pem` to be an array in the JSON data but got " + data['k8s_pub_keys_pem']);
+        }
+        // ensure the json data is a string
+        if (data['k8s_tls_server_name'] && !(typeof data['k8s_tls_server_name'] === 'string' || data['k8s_tls_server_name'] instanceof String)) {
+            throw new Error("Expected the field `k8s_tls_server_name` to be a primitive type in the JSON string but got " + data['k8s_tls_server_name']);
         }
         // ensure the json data is a string
         if (data['k8s_token_reviewer_jwt'] && !(typeof data['k8s_token_reviewer_jwt'] === 'string' || data['k8s_token_reviewer_jwt'] instanceof String)) {
@@ -255,6 +262,12 @@ K8SAuth.prototype['k8s_issuer'] = undefined;
  * @member {Array.<String>} k8s_pub_keys_pem
  */
 K8SAuth.prototype['k8s_pub_keys_pem'] = undefined;
+
+/**
+ * K8STLSServerName is the hostname used to verify the API server certificate and sent as TLS SNI, instead of the host in K8SHost
+ * @member {String} k8s_tls_server_name
+ */
+K8SAuth.prototype['k8s_tls_server_name'] = undefined;
 
 /**
  * K8STokenReviewerJWT is the bearer for clusterApiTypeK8s, used during TokenReview API call

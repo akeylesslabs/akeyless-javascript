@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateSSHCertIssuerOutput model module.
  * @module model/UpdateSSHCertIssuerOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UpdateSSHCertIssuerOutput {
     /**

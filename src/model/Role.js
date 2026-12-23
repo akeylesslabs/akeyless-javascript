@@ -18,7 +18,7 @@ import Rules from './Rules';
 /**
  * The Role model module.
  * @module model/Role
- * @version 5.0.47
+ * @version 5.0.48
  */
 class Role {
     /**
@@ -82,6 +82,9 @@ class Role {
             if (data.hasOwnProperty('rules')) {
                 obj['rules'] = Rules.constructFromObject(data['rules']);
             }
+            if (data.hasOwnProperty('tags')) {
+                obj['tags'] = ApiClient.convertToType(data['tags'], ['String']);
+            }
         }
         return obj;
     }
@@ -121,6 +124,10 @@ class Role {
         // validate the optional field `rules`
         if (data['rules']) { // data not null
           Rules.validateJSON(data['rules']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['tags'])) {
+            throw new Error("Expected the field `tags` to be an array in the JSON data but got " + data['tags']);
         }
 
         return true;
@@ -185,6 +192,11 @@ Role.prototype['role_name'] = undefined;
  * @member {module:model/Rules} rules
  */
 Role.prototype['rules'] = undefined;
+
+/**
+ * @member {Array.<String>} tags
+ */
+Role.prototype['tags'] = undefined;
 
 
 

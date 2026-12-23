@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The LdapTargetDetails model module.
  * @module model/LdapTargetDetails
- * @version 5.0.47
+ * @version 5.0.48
  */
 class LdapTargetDetails {
     /**

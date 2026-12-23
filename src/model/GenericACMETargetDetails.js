@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GenericACMETargetDetails model module.
  * @module model/GenericACMETargetDetails
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GenericACMETargetDetails {
     /**

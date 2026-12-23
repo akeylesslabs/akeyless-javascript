@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RegexpTokenizerInfo model module.
  * @module model/RegexpTokenizerInfo
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RegexpTokenizerInfo {
     /**

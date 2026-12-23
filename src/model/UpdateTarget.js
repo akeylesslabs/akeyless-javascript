@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateTarget model module.
  * @module model/UpdateTarget
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UpdateTarget {
     /**

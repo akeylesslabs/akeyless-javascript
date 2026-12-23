@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The VerifyDataWithClassicKey model module.
  * @module model/VerifyDataWithClassicKey
- * @version 5.0.47
+ * @version 5.0.48
  */
 class VerifyDataWithClassicKey {
     /**

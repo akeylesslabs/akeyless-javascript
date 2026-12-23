@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The SignEcDsaOutput model module.
  * @module model/SignEcDsaOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class SignEcDsaOutput {
     /**

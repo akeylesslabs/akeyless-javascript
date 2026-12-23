@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateRDPTargetDetails model module.
  * @module model/UpdateRDPTargetDetails
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UpdateRDPTargetDetails {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateSecret model module.
  * @module model/CreateSecret
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CreateSecret {
     /**

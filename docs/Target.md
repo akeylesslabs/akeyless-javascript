@@ -12,6 +12,7 @@ Name | Type | Description | Notes
 **comment** | **String** |  | [optional] 
 **creationDate** | **Date** |  | [optional] 
 **deleteProtection** | **Boolean** |  | [optional] 
+**inRecycleBin** | **Boolean** | InRecycleBin is read-only: true when the target is in the Recycle Bin. | [optional] 
 **isAccessRequestEnabled** | **Boolean** |  | [optional] 
 **lastAccessRequestStatus** | **String** |  | [optional] 
 **lastVersion** | **Number** |  | [optional] 

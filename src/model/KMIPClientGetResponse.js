@@ -17,7 +17,7 @@ import KMIPClient from './KMIPClient';
 /**
  * The KMIPClientGetResponse model module.
  * @module model/KMIPClientGetResponse
- * @version 5.0.47
+ * @version 5.0.48
  */
 class KMIPClientGetResponse {
     /**

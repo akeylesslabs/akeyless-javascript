@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The MoveObjects model module.
  * @module model/MoveObjects
- * @version 5.0.47
+ * @version 5.0.48
  */
 class MoveObjects {
     /**

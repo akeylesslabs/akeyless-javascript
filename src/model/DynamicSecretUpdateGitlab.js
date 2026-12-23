@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretUpdateGitlab model module.
  * @module model/DynamicSecretUpdateGitlab
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DynamicSecretUpdateGitlab {
     /**

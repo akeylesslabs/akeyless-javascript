@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreatePasskey model module.
  * @module model/CreatePasskey
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CreatePasskey {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetCreateSectigo model module.
  * @module model/TargetCreateSectigo
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TargetCreateSectigo {
     /**

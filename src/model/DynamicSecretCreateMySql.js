@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretCreateMySql model module.
  * @module model/DynamicSecretCreateMySql
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DynamicSecretCreateMySql {
     /**

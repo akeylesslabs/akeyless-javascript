@@ -16,12 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The GenerateCA model module.
  * @module model/GenerateCA
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GenerateCA {
     /**
      * Constructs a new <code>GenerateCA</code>.
-     * GenerateCA is a command that creates a new PKI CA and Intermediate issuers
+     * GenerateCA is a command that creates a new PKI CA and Intermediate issuers [Deprecated: Use clm create chain-of-trust command]
      * @alias module:model/GenerateCA
      * @param allowedDomains {String} A list of the allowed domains that clients can request to be included in the certificate (in a comma-delimited list)
      * @param pkiChainName {String} PKI chain name

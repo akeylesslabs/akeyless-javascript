@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretCreateAws model module.
  * @module model/RotatedSecretCreateAws
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RotatedSecretCreateAws {
     /**

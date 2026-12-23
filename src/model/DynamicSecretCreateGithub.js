@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretCreateGithub model module.
  * @module model/DynamicSecretCreateGithub
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DynamicSecretCreateGithub {
     /**

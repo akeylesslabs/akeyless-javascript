@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DynamicSecretUpdateAws model module.
  * @module model/DynamicSecretUpdateAws
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DynamicSecretUpdateAws {
     /**

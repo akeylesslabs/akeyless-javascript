@@ -17,7 +17,7 @@ import WindowsService from './WindowsService';
 /**
  * The RotatedSecretDetailsInfo model module.
  * @module model/RotatedSecretDetailsInfo
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RotatedSecretDetailsInfo {
     /**

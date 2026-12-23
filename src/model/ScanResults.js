@@ -18,7 +18,7 @@ import TargetError from './TargetError';
 /**
  * The ScanResults model module.
  * @module model/ScanResults
- * @version 5.0.47
+ * @version 5.0.48
  */
 class ScanResults {
     /**

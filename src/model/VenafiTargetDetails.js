@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The VenafiTargetDetails model module.
  * @module model/VenafiTargetDetails
- * @version 5.0.47
+ * @version 5.0.48
  */
 class VenafiTargetDetails {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The IssuerOverviewInfo model module.
  * @module model/IssuerOverviewInfo
- * @version 5.0.47
+ * @version 5.0.48
  */
 class IssuerOverviewInfo {
     /**
@@ -47,6 +47,9 @@ class IssuerOverviewInfo {
         if (data) {
             obj = obj || new IssuerOverviewInfo();
 
+            if (data.hasOwnProperty('ca_level')) {
+                obj['ca_level'] = ApiClient.convertToType(data['ca_level'], 'String');
+            }
             if (data.hasOwnProperty('certificate_authority_mode')) {
                 obj['certificate_authority_mode'] = ApiClient.convertToType(data['certificate_authority_mode'], 'String');
             }
@@ -55,6 +58,9 @@ class IssuerOverviewInfo {
             }
             if (data.hasOwnProperty('key_type')) {
                 obj['key_type'] = ApiClient.convertToType(data['key_type'], 'String');
+            }
+            if (data.hasOwnProperty('parent_issuer_item_id')) {
+                obj['parent_issuer_item_id'] = ApiClient.convertToType(data['parent_issuer_item_id'], 'Number');
             }
         }
         return obj;
@@ -66,6 +72,10 @@ class IssuerOverviewInfo {
      * @return {boolean} to indicate whether the JSON data is valid with respect to <code>IssuerOverviewInfo</code>.
      */
     static validateJSON(data) {
+        // ensure the json data is a string
+        if (data['ca_level'] && !(typeof data['ca_level'] === 'string' || data['ca_level'] instanceof String)) {
+            throw new Error("Expected the field `ca_level` to be a primitive type in the JSON string but got " + data['ca_level']);
+        }
         // ensure the json data is a string
         if (data['certificate_authority_mode'] && !(typeof data['certificate_authority_mode'] === 'string' || data['certificate_authority_mode'] instanceof String)) {
             throw new Error("Expected the field `certificate_authority_mode` to be a primitive type in the JSON string but got " + data['certificate_authority_mode']);
@@ -84,6 +94,11 @@ class IssuerOverviewInfo {
 
 
 /**
+ * @member {String} ca_level
+ */
+IssuerOverviewInfo.prototype['ca_level'] = undefined;
+
+/**
  * @member {String} certificate_authority_mode
  */
 IssuerOverviewInfo.prototype['certificate_authority_mode'] = undefined;
@@ -97,6 +112,12 @@ IssuerOverviewInfo.prototype['expiration_date'] = undefined;
  * @member {String} key_type
  */
 IssuerOverviewInfo.prototype['key_type'] = undefined;
+
+/**
+ * ParentIssuerItemID is the item id of the parent issuer (set by the link operation)
+ * @member {Number} parent_issuer_item_id
+ */
+IssuerOverviewInfo.prototype['parent_issuer_item_id'] = undefined;
 
 
 

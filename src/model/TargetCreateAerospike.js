@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetCreateAerospike model module.
  * @module model/TargetCreateAerospike
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TargetCreateAerospike {
     /**

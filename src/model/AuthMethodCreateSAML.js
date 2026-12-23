@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodCreateSAML model module.
  * @module model/AuthMethodCreateSAML
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AuthMethodCreateSAML {
     /**
@@ -124,6 +124,9 @@ class AuthMethodCreateSAML {
             if (data.hasOwnProperty('subclaims-delimiters')) {
                 obj['subclaims-delimiters'] = ApiClient.convertToType(data['subclaims-delimiters'], ['String']);
             }
+            if (data.hasOwnProperty('tags')) {
+                obj['tags'] = ApiClient.convertToType(data['tags'], ['String']);
+            }
             if (data.hasOwnProperty('token')) {
                 obj['token'] = ApiClient.convertToType(data['token'], 'String');
             }
@@ -227,6 +230,10 @@ class AuthMethodCreateSAML {
         // ensure the json data is an array
         if (!Array.isArray(data['subclaims-delimiters'])) {
             throw new Error("Expected the field `subclaims-delimiters` to be an array in the JSON data but got " + data['subclaims-delimiters']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['tags'])) {
+            throw new Error("Expected the field `tags` to be an array in the JSON data but got " + data['tags']);
         }
         // ensure the json data is a string
         if (data['token'] && !(typeof data['token'] === 'string' || data['token'] instanceof String)) {
@@ -389,6 +396,12 @@ AuthMethodCreateSAML.prototype['scim-gateway-url'] = undefined;
  * @member {Array.<String>} subclaims-delimiters
  */
 AuthMethodCreateSAML.prototype['subclaims-delimiters'] = undefined;
+
+/**
+ * Add tags attached to this object
+ * @member {Array.<String>} tags
+ */
+AuthMethodCreateSAML.prototype['tags'] = undefined;
 
 /**
  * Authentication token (see `/auth` and `/configure`)

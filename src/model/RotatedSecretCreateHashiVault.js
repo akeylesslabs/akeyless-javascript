@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretCreateHashiVault model module.
  * @module model/RotatedSecretCreateHashiVault
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RotatedSecretCreateHashiVault {
     /**

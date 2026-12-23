@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodCreateOIDC model module.
  * @module model/AuthMethodCreateOIDC
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AuthMethodCreateOIDC {
     /**
@@ -136,6 +136,9 @@ class AuthMethodCreateOIDC {
             if (data.hasOwnProperty('subclaims-delimiters')) {
                 obj['subclaims-delimiters'] = ApiClient.convertToType(data['subclaims-delimiters'], ['String']);
             }
+            if (data.hasOwnProperty('tags')) {
+                obj['tags'] = ApiClient.convertToType(data['tags'], ['String']);
+            }
             if (data.hasOwnProperty('token')) {
                 obj['token'] = ApiClient.convertToType(data['token'], 'String');
             }
@@ -252,6 +255,10 @@ class AuthMethodCreateOIDC {
         // ensure the json data is an array
         if (!Array.isArray(data['subclaims-delimiters'])) {
             throw new Error("Expected the field `subclaims-delimiters` to be an array in the JSON data but got " + data['subclaims-delimiters']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['tags'])) {
+            throw new Error("Expected the field `tags` to be an array in the JSON data but got " + data['tags']);
         }
         // ensure the json data is a string
         if (data['token'] && !(typeof data['token'] === 'string' || data['token'] instanceof String)) {
@@ -438,6 +445,12 @@ AuthMethodCreateOIDC.prototype['scim-gateway-url'] = undefined;
  * @member {Array.<String>} subclaims-delimiters
  */
 AuthMethodCreateOIDC.prototype['subclaims-delimiters'] = undefined;
+
+/**
+ * Add tags attached to this object
+ * @member {Array.<String>} tags
+ */
+AuthMethodCreateOIDC.prototype['tags'] = undefined;
 
 /**
  * Authentication token (see `/auth` and `/configure`)

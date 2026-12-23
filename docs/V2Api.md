@@ -10,8 +10,34 @@ Method | HTTP request | Description
 [**accountCustomFieldList**](V2Api.md#accountCustomFieldList) | **POST** /account-custom-field-list | List all account custom fields.
 [**accountCustomFieldUpdate**](V2Api.md#accountCustomFieldUpdate) | **POST** /account-custom-field-update | Update a custom field.
 [**aiConnectorAdd**](V2Api.md#aiConnectorAdd) | **POST** /ai-connector-add | 
+[**aiConnectorAddAws**](V2Api.md#aiConnectorAddAws) | **POST** /ai-connector-add-aws | 
+[**aiConnectorAddAzure**](V2Api.md#aiConnectorAddAzure) | **POST** /ai-connector-add-azure | 
+[**aiConnectorAddCassandra**](V2Api.md#aiConnectorAddCassandra) | **POST** /ai-connector-add-cassandra | 
+[**aiConnectorAddCustom**](V2Api.md#aiConnectorAddCustom) | **POST** /ai-connector-add-custom | 
+[**aiConnectorAddCustomBearerToken**](V2Api.md#aiConnectorAddCustomBearerToken) | **POST** /ai-connector-add-custom-bearer-token | 
+[**aiConnectorAddCustomOAuthAuthCode**](V2Api.md#aiConnectorAddCustomOAuthAuthCode) | **POST** /ai-connector-add-custom-oauth-authorization-code | 
+[**aiConnectorAddCustomOAuthClientCreds**](V2Api.md#aiConnectorAddCustomOAuthClientCreds) | **POST** /ai-connector-add-custom-oauth-client-credentials | 
+[**aiConnectorAddEks**](V2Api.md#aiConnectorAddEks) | **POST** /ai-connector-add-eks | 
+[**aiConnectorAddGcp**](V2Api.md#aiConnectorAddGcp) | **POST** /ai-connector-add-gcp | 
+[**aiConnectorAddGithub**](V2Api.md#aiConnectorAddGithub) | **POST** /ai-connector-add-github | 
+[**aiConnectorAddGke**](V2Api.md#aiConnectorAddGke) | **POST** /ai-connector-add-gke | 
+[**aiConnectorAddHanaDb**](V2Api.md#aiConnectorAddHanaDb) | **POST** /ai-connector-add-hanadb | 
+[**aiConnectorAddK8s**](V2Api.md#aiConnectorAddK8s) | **POST** /ai-connector-add-k8s | 
+[**aiConnectorAddLdap**](V2Api.md#aiConnectorAddLdap) | **POST** /ai-connector-add-ldap | 
+[**aiConnectorAddLinked**](V2Api.md#aiConnectorAddLinked) | **POST** /ai-connector-add-linked | 
+[**aiConnectorAddMongoDb**](V2Api.md#aiConnectorAddMongoDb) | **POST** /ai-connector-add-mongodb | 
+[**aiConnectorAddMsSql**](V2Api.md#aiConnectorAddMsSql) | **POST** /ai-connector-add-mssql | 
+[**aiConnectorAddMySql**](V2Api.md#aiConnectorAddMySql) | **POST** /ai-connector-add-mysql | 
+[**aiConnectorAddOracle**](V2Api.md#aiConnectorAddOracle) | **POST** /ai-connector-add-oracle | 
+[**aiConnectorAddPostgreSql**](V2Api.md#aiConnectorAddPostgreSql) | **POST** /ai-connector-add-postgresql | 
+[**aiConnectorAddRedis**](V2Api.md#aiConnectorAddRedis) | **POST** /ai-connector-add-redis | 
+[**aiConnectorAddRedshift**](V2Api.md#aiConnectorAddRedshift) | **POST** /ai-connector-add-redshift | 
+[**aiConnectorAddSnowflake**](V2Api.md#aiConnectorAddSnowflake) | **POST** /ai-connector-add-snowflake | 
+[**aiConnectorAddSsh**](V2Api.md#aiConnectorAddSsh) | **POST** /ai-connector-add-ssh | 
+[**aiConnectorAddWindows**](V2Api.md#aiConnectorAddWindows) | **POST** /ai-connector-add-windows | 
 [**aiConnectorList**](V2Api.md#aiConnectorList) | **POST** /ai-connector-list | 
 [**aiConnectorRemove**](V2Api.md#aiConnectorRemove) | **POST** /ai-connector-remove | 
+[**aiConnectorUpdateTools**](V2Api.md#aiConnectorUpdateTools) | **POST** /ai-connector-update-tools | 
 [**aliasDetails**](V2Api.md#aliasDetails) | **POST** /alias-details | 
 [**assocRoleAuthMethod**](V2Api.md#assocRoleAuthMethod) | **POST** /assoc-role-am | 
 [**assocTargetItem**](V2Api.md#assocTargetItem) | **POST** /assoc-target-item | 
@@ -53,6 +79,33 @@ Method | HTTP request | Description
 [**certificateDiscovery**](V2Api.md#certificateDiscovery) | **POST** /certificate-discovery | 
 [**changeAdminAccountPassword**](V2Api.md#changeAdminAccountPassword) | **POST** /change-admin-account-password | 
 [**clientEvent**](V2Api.md#clientEvent) | **POST** /client-event | 
+[**clmAcmeAccountDeactivate**](V2Api.md#clmAcmeAccountDeactivate) | **POST** /clm-acme-account-deactivate | 
+[**clmAcmeAccountList**](V2Api.md#clmAcmeAccountList) | **POST** /clm-acme-account-list | 
+[**clmAcmeEabGenerate**](V2Api.md#clmAcmeEabGenerate) | **POST** /clm-acme-eab-generate | 
+[**clmCreateCertificate**](V2Api.md#clmCreateCertificate) | **POST** /clm-create-certificate | 
+[**clmCreateChainOfTrust**](V2Api.md#clmCreateChainOfTrust) | **POST** /clm-create-chain-of-trust | 
+[**clmCreateCsr**](V2Api.md#clmCreateCsr) | **POST** /clm-create-csr | 
+[**clmCreateExternalCAIssuer**](V2Api.md#clmCreateExternalCAIssuer) | **POST** /clm-create-external-ca-issuer | 
+[**clmCreateIntermediateCAIssuer**](V2Api.md#clmCreateIntermediateCAIssuer) | **POST** /clm-create-intermediate-ca-issuer | 
+[**clmCreateRootCAIssuer**](V2Api.md#clmCreateRootCAIssuer) | **POST** /clm-create-root-ca-issuer | 
+[**clmCreateSignerKey**](V2Api.md#clmCreateSignerKey) | **POST** /clm-create-signer-key | 
+[**clmDeleteCertificate**](V2Api.md#clmDeleteCertificate) | **POST** /clm-delete-certificate | 
+[**clmDeleteIssuer**](V2Api.md#clmDeleteIssuer) | **POST** /clm-delete-issuer | 
+[**clmDiscoverRun**](V2Api.md#clmDiscoverRun) | **POST** /clm-discover-run | 
+[**clmDiscoverSchedule**](V2Api.md#clmDiscoverSchedule) | **POST** /clm-discover-schedule | 
+[**clmGetCertificate**](V2Api.md#clmGetCertificate) | **POST** /clm-get-certificate | 
+[**clmGetIssuer**](V2Api.md#clmGetIssuer) | **POST** /clm-get-issuer | 
+[**clmImportCertificate**](V2Api.md#clmImportCertificate) | **POST** /clm-import-certificate | 
+[**clmLinkIssuer**](V2Api.md#clmLinkIssuer) | **POST** /clm-link-issuer | 
+[**clmListCertificate**](V2Api.md#clmListCertificate) | **POST** /clm-list-certificate | 
+[**clmListIssuer**](V2Api.md#clmListIssuer) | **POST** /clm-list-issuer | 
+[**clmProvisionTarget**](V2Api.md#clmProvisionTarget) | **POST** /clm-provision-target | 
+[**clmRenewCertificate**](V2Api.md#clmRenewCertificate) | **POST** /clm-renew-certificate | 
+[**clmRevokeCertificate**](V2Api.md#clmRevokeCertificate) | **POST** /clm-revoke-certificate | 
+[**clmUpdateCertificate**](V2Api.md#clmUpdateCertificate) | **POST** /clm-update-certificate | 
+[**clmUpdateExternalCAIssuer**](V2Api.md#clmUpdateExternalCAIssuer) | **POST** /clm-update-external-ca-issuer | 
+[**clmUpdateIntermediateCAIssuer**](V2Api.md#clmUpdateIntermediateCAIssuer) | **POST** /clm-update-intermediate-ca-issuer | 
+[**clmUpdateRootCAIssuer**](V2Api.md#clmUpdateRootCAIssuer) | **POST** /clm-update-root-ca-issuer | 
 [**configure**](V2Api.md#configure) | **POST** /configure | 
 [**connect**](V2Api.md#connect) | **POST** /connect | 
 [**createAWSTarget**](V2Api.md#createAWSTarget) | **POST** /create-aws-target | 
@@ -906,6 +959,8 @@ No authorization required
 
 
 
+[Deprecated: Use ai-connector-add-&lt;type&gt; command]
+
 ### Example
 
 ```javascript
@@ -927,6 +982,1056 @@ apiInstance.aiConnectorAdd(aiConnectorAdd).then((data) => {
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **aiConnectorAdd** | [**AiConnectorAdd**](AiConnectorAdd.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddAws
+
+> AIConnectorOutput aiConnectorAddAws(aiConnectorAddAws)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddAws = new akeyless.AiConnectorAddAws(); // AiConnectorAddAws | 
+apiInstance.aiConnectorAddAws(aiConnectorAddAws).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddAws** | [**AiConnectorAddAws**](AiConnectorAddAws.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddAzure
+
+> AIConnectorOutput aiConnectorAddAzure(aiConnectorAddAzure)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddAzure = new akeyless.AiConnectorAddAzure(); // AiConnectorAddAzure | 
+apiInstance.aiConnectorAddAzure(aiConnectorAddAzure).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddAzure** | [**AiConnectorAddAzure**](AiConnectorAddAzure.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddCassandra
+
+> AIConnectorOutput aiConnectorAddCassandra(aiConnectorAddCassandra)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddCassandra = new akeyless.AiConnectorAddCassandra(); // AiConnectorAddCassandra | 
+apiInstance.aiConnectorAddCassandra(aiConnectorAddCassandra).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddCassandra** | [**AiConnectorAddCassandra**](AiConnectorAddCassandra.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddCustom
+
+> AIConnectorOutput aiConnectorAddCustom(aiConnectorAddCustom)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddCustom = new akeyless.AiConnectorAddCustom(); // AiConnectorAddCustom | 
+apiInstance.aiConnectorAddCustom(aiConnectorAddCustom).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddCustom** | [**AiConnectorAddCustom**](AiConnectorAddCustom.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddCustomBearerToken
+
+> CreateSecretOutput aiConnectorAddCustomBearerToken(aiConnectorAddCustomBearerToken)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddCustomBearerToken = new akeyless.AiConnectorAddCustomBearerToken(); // AiConnectorAddCustomBearerToken | 
+apiInstance.aiConnectorAddCustomBearerToken(aiConnectorAddCustomBearerToken).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddCustomBearerToken** | [**AiConnectorAddCustomBearerToken**](AiConnectorAddCustomBearerToken.md)|  | 
+
+### Return type
+
+[**CreateSecretOutput**](CreateSecretOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddCustomOAuthAuthCode
+
+> CreateSecretOutput aiConnectorAddCustomOAuthAuthCode(aiConnectorAddCustomOAuthAuthCode)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddCustomOAuthAuthCode = new akeyless.AiConnectorAddCustomOAuthAuthCode(); // AiConnectorAddCustomOAuthAuthCode | 
+apiInstance.aiConnectorAddCustomOAuthAuthCode(aiConnectorAddCustomOAuthAuthCode).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddCustomOAuthAuthCode** | [**AiConnectorAddCustomOAuthAuthCode**](AiConnectorAddCustomOAuthAuthCode.md)|  | 
+
+### Return type
+
+[**CreateSecretOutput**](CreateSecretOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddCustomOAuthClientCreds
+
+> CreateSecretOutput aiConnectorAddCustomOAuthClientCreds(aiConnectorAddCustomOAuthClientCreds)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddCustomOAuthClientCreds = new akeyless.AiConnectorAddCustomOAuthClientCreds(); // AiConnectorAddCustomOAuthClientCreds | 
+apiInstance.aiConnectorAddCustomOAuthClientCreds(aiConnectorAddCustomOAuthClientCreds).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddCustomOAuthClientCreds** | [**AiConnectorAddCustomOAuthClientCreds**](AiConnectorAddCustomOAuthClientCreds.md)|  | 
+
+### Return type
+
+[**CreateSecretOutput**](CreateSecretOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddEks
+
+> AIConnectorOutput aiConnectorAddEks(aiConnectorAddEks)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddEks = new akeyless.AiConnectorAddEks(); // AiConnectorAddEks | 
+apiInstance.aiConnectorAddEks(aiConnectorAddEks).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddEks** | [**AiConnectorAddEks**](AiConnectorAddEks.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddGcp
+
+> AIConnectorOutput aiConnectorAddGcp(aiConnectorAddGcp)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddGcp = new akeyless.AiConnectorAddGcp(); // AiConnectorAddGcp | 
+apiInstance.aiConnectorAddGcp(aiConnectorAddGcp).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddGcp** | [**AiConnectorAddGcp**](AiConnectorAddGcp.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddGithub
+
+> AIConnectorOutput aiConnectorAddGithub(aiConnectorAddGithub)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddGithub = new akeyless.AiConnectorAddGithub(); // AiConnectorAddGithub | 
+apiInstance.aiConnectorAddGithub(aiConnectorAddGithub).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddGithub** | [**AiConnectorAddGithub**](AiConnectorAddGithub.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddGke
+
+> AIConnectorOutput aiConnectorAddGke(aiConnectorAddGke)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddGke = new akeyless.AiConnectorAddGke(); // AiConnectorAddGke | 
+apiInstance.aiConnectorAddGke(aiConnectorAddGke).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddGke** | [**AiConnectorAddGke**](AiConnectorAddGke.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddHanaDb
+
+> AIConnectorOutput aiConnectorAddHanaDb(aiConnectorAddHanaDb)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddHanaDb = new akeyless.AiConnectorAddHanaDb(); // AiConnectorAddHanaDb | 
+apiInstance.aiConnectorAddHanaDb(aiConnectorAddHanaDb).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddHanaDb** | [**AiConnectorAddHanaDb**](AiConnectorAddHanaDb.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddK8s
+
+> AIConnectorOutput aiConnectorAddK8s(aiConnectorAddK8s)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddK8s = new akeyless.AiConnectorAddK8s(); // AiConnectorAddK8s | 
+apiInstance.aiConnectorAddK8s(aiConnectorAddK8s).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddK8s** | [**AiConnectorAddK8s**](AiConnectorAddK8s.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddLdap
+
+> AIConnectorOutput aiConnectorAddLdap(aiConnectorAddLdap)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddLdap = new akeyless.AiConnectorAddLdap(); // AiConnectorAddLdap | 
+apiInstance.aiConnectorAddLdap(aiConnectorAddLdap).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddLdap** | [**AiConnectorAddLdap**](AiConnectorAddLdap.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddLinked
+
+> AIConnectorOutput aiConnectorAddLinked(aiConnectorAddLinked)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddLinked = new akeyless.AiConnectorAddLinked(); // AiConnectorAddLinked | 
+apiInstance.aiConnectorAddLinked(aiConnectorAddLinked).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddLinked** | [**AiConnectorAddLinked**](AiConnectorAddLinked.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddMongoDb
+
+> AIConnectorOutput aiConnectorAddMongoDb(aiConnectorAddMongoDb)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddMongoDb = new akeyless.AiConnectorAddMongoDb(); // AiConnectorAddMongoDb | 
+apiInstance.aiConnectorAddMongoDb(aiConnectorAddMongoDb).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddMongoDb** | [**AiConnectorAddMongoDb**](AiConnectorAddMongoDb.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddMsSql
+
+> AIConnectorOutput aiConnectorAddMsSql(aiConnectorAddMsSql)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddMsSql = new akeyless.AiConnectorAddMsSql(); // AiConnectorAddMsSql | 
+apiInstance.aiConnectorAddMsSql(aiConnectorAddMsSql).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddMsSql** | [**AiConnectorAddMsSql**](AiConnectorAddMsSql.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddMySql
+
+> AIConnectorOutput aiConnectorAddMySql(aiConnectorAddMySql)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddMySql = new akeyless.AiConnectorAddMySql(); // AiConnectorAddMySql | 
+apiInstance.aiConnectorAddMySql(aiConnectorAddMySql).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddMySql** | [**AiConnectorAddMySql**](AiConnectorAddMySql.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddOracle
+
+> AIConnectorOutput aiConnectorAddOracle(aiConnectorAddOracle)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddOracle = new akeyless.AiConnectorAddOracle(); // AiConnectorAddOracle | 
+apiInstance.aiConnectorAddOracle(aiConnectorAddOracle).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddOracle** | [**AiConnectorAddOracle**](AiConnectorAddOracle.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddPostgreSql
+
+> AIConnectorOutput aiConnectorAddPostgreSql(aiConnectorAddPostgreSql)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddPostgreSql = new akeyless.AiConnectorAddPostgreSql(); // AiConnectorAddPostgreSql | 
+apiInstance.aiConnectorAddPostgreSql(aiConnectorAddPostgreSql).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddPostgreSql** | [**AiConnectorAddPostgreSql**](AiConnectorAddPostgreSql.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddRedis
+
+> AIConnectorOutput aiConnectorAddRedis(aiConnectorAddRedis)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddRedis = new akeyless.AiConnectorAddRedis(); // AiConnectorAddRedis | 
+apiInstance.aiConnectorAddRedis(aiConnectorAddRedis).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddRedis** | [**AiConnectorAddRedis**](AiConnectorAddRedis.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddRedshift
+
+> AIConnectorOutput aiConnectorAddRedshift(aiConnectorAddRedshift)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddRedshift = new akeyless.AiConnectorAddRedshift(); // AiConnectorAddRedshift | 
+apiInstance.aiConnectorAddRedshift(aiConnectorAddRedshift).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddRedshift** | [**AiConnectorAddRedshift**](AiConnectorAddRedshift.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddSnowflake
+
+> AIConnectorOutput aiConnectorAddSnowflake(aiConnectorAddSnowflake)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddSnowflake = new akeyless.AiConnectorAddSnowflake(); // AiConnectorAddSnowflake | 
+apiInstance.aiConnectorAddSnowflake(aiConnectorAddSnowflake).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddSnowflake** | [**AiConnectorAddSnowflake**](AiConnectorAddSnowflake.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddSsh
+
+> AIConnectorOutput aiConnectorAddSsh(aiConnectorAddSsh)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddSsh = new akeyless.AiConnectorAddSsh(); // AiConnectorAddSsh | 
+apiInstance.aiConnectorAddSsh(aiConnectorAddSsh).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddSsh** | [**AiConnectorAddSsh**](AiConnectorAddSsh.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorAddWindows
+
+> AIConnectorOutput aiConnectorAddWindows(aiConnectorAddWindows)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorAddWindows = new akeyless.AiConnectorAddWindows(); // AiConnectorAddWindows | 
+apiInstance.aiConnectorAddWindows(aiConnectorAddWindows).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorAddWindows** | [**AiConnectorAddWindows**](AiConnectorAddWindows.md)|  | 
 
 ### Return type
 
@@ -1011,6 +2116,48 @@ apiInstance.aiConnectorRemove(aiConnectorRemove).then((data) => {
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **aiConnectorRemove** | [**AiConnectorRemove**](AiConnectorRemove.md)|  | 
+
+### Return type
+
+[**AIConnectorOutput**](AIConnectorOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## aiConnectorUpdateTools
+
+> AIConnectorOutput aiConnectorUpdateTools(aiConnectorUpdateTools)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let aiConnectorUpdateTools = new akeyless.AiConnectorUpdateTools(); // AiConnectorUpdateTools | 
+apiInstance.aiConnectorUpdateTools(aiConnectorUpdateTools).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **aiConnectorUpdateTools** | [**AiConnectorUpdateTools**](AiConnectorUpdateTools.md)|  | 
 
 ### Return type
 
@@ -2748,6 +3895,1140 @@ No authorization required
 - **Accept**: application/json
 
 
+## clmAcmeAccountDeactivate
+
+> Object clmAcmeAccountDeactivate(clmAcmeAccountDeactivate)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmAcmeAccountDeactivate = new akeyless.ClmAcmeAccountDeactivate(); // ClmAcmeAccountDeactivate | 
+apiInstance.clmAcmeAccountDeactivate(clmAcmeAccountDeactivate).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmAcmeAccountDeactivate** | [**ClmAcmeAccountDeactivate**](ClmAcmeAccountDeactivate.md)|  | 
+
+### Return type
+
+**Object**
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmAcmeAccountList
+
+> ClmAcmeAccountListOutput clmAcmeAccountList(clmAcmeAccountList)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmAcmeAccountList = new akeyless.ClmAcmeAccountList(); // ClmAcmeAccountList | 
+apiInstance.clmAcmeAccountList(clmAcmeAccountList).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmAcmeAccountList** | [**ClmAcmeAccountList**](ClmAcmeAccountList.md)|  | 
+
+### Return type
+
+[**ClmAcmeAccountListOutput**](ClmAcmeAccountListOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmAcmeEabGenerate
+
+> ClmAcmeEabGenerateOutput clmAcmeEabGenerate(clmAcmeEabGenerate)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmAcmeEabGenerate = new akeyless.ClmAcmeEabGenerate(); // ClmAcmeEabGenerate | 
+apiInstance.clmAcmeEabGenerate(clmAcmeEabGenerate).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmAcmeEabGenerate** | [**ClmAcmeEabGenerate**](ClmAcmeEabGenerate.md)|  | 
+
+### Return type
+
+[**ClmAcmeEabGenerateOutput**](ClmAcmeEabGenerateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmCreateCertificate
+
+> ClmCreateCertificateOutput clmCreateCertificate(clmCreateCertificate)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmCreateCertificate = new akeyless.ClmCreateCertificate(); // ClmCreateCertificate | 
+apiInstance.clmCreateCertificate(clmCreateCertificate).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmCreateCertificate** | [**ClmCreateCertificate**](ClmCreateCertificate.md)|  | 
+
+### Return type
+
+[**ClmCreateCertificateOutput**](ClmCreateCertificateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmCreateChainOfTrust
+
+> ClmCreateChainOfTrustOutput clmCreateChainOfTrust(clmCreateChainOfTrust)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmCreateChainOfTrust = new akeyless.ClmCreateChainOfTrust(); // ClmCreateChainOfTrust | 
+apiInstance.clmCreateChainOfTrust(clmCreateChainOfTrust).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmCreateChainOfTrust** | [**ClmCreateChainOfTrust**](ClmCreateChainOfTrust.md)|  | 
+
+### Return type
+
+[**ClmCreateChainOfTrustOutput**](ClmCreateChainOfTrustOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmCreateCsr
+
+> ClmCreateCsrOutput clmCreateCsr(clmCreateCsr)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmCreateCsr = new akeyless.ClmCreateCsr(); // ClmCreateCsr | 
+apiInstance.clmCreateCsr(clmCreateCsr).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmCreateCsr** | [**ClmCreateCsr**](ClmCreateCsr.md)|  | 
+
+### Return type
+
+[**ClmCreateCsrOutput**](ClmCreateCsrOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmCreateExternalCAIssuer
+
+> ClmCreateIssuerOutput clmCreateExternalCAIssuer(clmCreateExternalCAIssuer)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmCreateExternalCAIssuer = new akeyless.ClmCreateExternalCAIssuer(); // ClmCreateExternalCAIssuer | 
+apiInstance.clmCreateExternalCAIssuer(clmCreateExternalCAIssuer).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmCreateExternalCAIssuer** | [**ClmCreateExternalCAIssuer**](ClmCreateExternalCAIssuer.md)|  | 
+
+### Return type
+
+[**ClmCreateIssuerOutput**](ClmCreateIssuerOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmCreateIntermediateCAIssuer
+
+> ClmCreateIntermediateOutput clmCreateIntermediateCAIssuer(clmCreateIntermediateCAIssuer)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmCreateIntermediateCAIssuer = new akeyless.ClmCreateIntermediateCAIssuer(); // ClmCreateIntermediateCAIssuer | 
+apiInstance.clmCreateIntermediateCAIssuer(clmCreateIntermediateCAIssuer).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmCreateIntermediateCAIssuer** | [**ClmCreateIntermediateCAIssuer**](ClmCreateIntermediateCAIssuer.md)|  | 
+
+### Return type
+
+[**ClmCreateIntermediateOutput**](ClmCreateIntermediateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmCreateRootCAIssuer
+
+> ClmCreateIssuerOutput clmCreateRootCAIssuer(clmCreateRootCAIssuer)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmCreateRootCAIssuer = new akeyless.ClmCreateRootCAIssuer(); // ClmCreateRootCAIssuer | 
+apiInstance.clmCreateRootCAIssuer(clmCreateRootCAIssuer).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmCreateRootCAIssuer** | [**ClmCreateRootCAIssuer**](ClmCreateRootCAIssuer.md)|  | 
+
+### Return type
+
+[**ClmCreateIssuerOutput**](ClmCreateIssuerOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmCreateSignerKey
+
+> ClmCreateSignerKeyOutput clmCreateSignerKey(clmCreateSignerKey)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmCreateSignerKey = new akeyless.ClmCreateSignerKey(); // ClmCreateSignerKey | 
+apiInstance.clmCreateSignerKey(clmCreateSignerKey).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmCreateSignerKey** | [**ClmCreateSignerKey**](ClmCreateSignerKey.md)|  | 
+
+### Return type
+
+[**ClmCreateSignerKeyOutput**](ClmCreateSignerKeyOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmDeleteCertificate
+
+> DeleteItemOutput clmDeleteCertificate(clmDeleteCertificate)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmDeleteCertificate = new akeyless.ClmDeleteCertificate(); // ClmDeleteCertificate | 
+apiInstance.clmDeleteCertificate(clmDeleteCertificate).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmDeleteCertificate** | [**ClmDeleteCertificate**](ClmDeleteCertificate.md)|  | 
+
+### Return type
+
+[**DeleteItemOutput**](DeleteItemOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmDeleteIssuer
+
+> DeleteItemOutput clmDeleteIssuer(clmDeleteIssuer)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmDeleteIssuer = new akeyless.ClmDeleteIssuer(); // ClmDeleteIssuer | 
+apiInstance.clmDeleteIssuer(clmDeleteIssuer).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmDeleteIssuer** | [**ClmDeleteIssuer**](ClmDeleteIssuer.md)|  | 
+
+### Return type
+
+[**DeleteItemOutput**](DeleteItemOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmDiscoverRun
+
+> ClmDiscoverRunOutput clmDiscoverRun(clmDiscoverRun)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmDiscoverRun = new akeyless.ClmDiscoverRun(); // ClmDiscoverRun | 
+apiInstance.clmDiscoverRun(clmDiscoverRun).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmDiscoverRun** | [**ClmDiscoverRun**](ClmDiscoverRun.md)|  | 
+
+### Return type
+
+[**ClmDiscoverRunOutput**](ClmDiscoverRunOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmDiscoverSchedule
+
+> ClmDiscoverScheduleOutput clmDiscoverSchedule(clmDiscoverSchedule)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmDiscoverSchedule = new akeyless.ClmDiscoverSchedule(); // ClmDiscoverSchedule | 
+apiInstance.clmDiscoverSchedule(clmDiscoverSchedule).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmDiscoverSchedule** | [**ClmDiscoverSchedule**](ClmDiscoverSchedule.md)|  | 
+
+### Return type
+
+[**ClmDiscoverScheduleOutput**](ClmDiscoverScheduleOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmGetCertificate
+
+> ClmGetCertificateOutput clmGetCertificate(clmGetCertificate)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmGetCertificate = new akeyless.ClmGetCertificate(); // ClmGetCertificate | 
+apiInstance.clmGetCertificate(clmGetCertificate).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmGetCertificate** | [**ClmGetCertificate**](ClmGetCertificate.md)|  | 
+
+### Return type
+
+[**ClmGetCertificateOutput**](ClmGetCertificateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmGetIssuer
+
+> Item clmGetIssuer(clmGetIssuer)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmGetIssuer = new akeyless.ClmGetIssuer(); // ClmGetIssuer | 
+apiInstance.clmGetIssuer(clmGetIssuer).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmGetIssuer** | [**ClmGetIssuer**](ClmGetIssuer.md)|  | 
+
+### Return type
+
+[**Item**](Item.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmImportCertificate
+
+> ClmImportCertificateOutput clmImportCertificate(clmImportCertificate)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmImportCertificate = new akeyless.ClmImportCertificate(); // ClmImportCertificate | 
+apiInstance.clmImportCertificate(clmImportCertificate).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmImportCertificate** | [**ClmImportCertificate**](ClmImportCertificate.md)|  | 
+
+### Return type
+
+[**ClmImportCertificateOutput**](ClmImportCertificateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmLinkIssuer
+
+> ClmLinkIssuerOutput clmLinkIssuer(clmLinkIssuer)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmLinkIssuer = new akeyless.ClmLinkIssuer(); // ClmLinkIssuer | 
+apiInstance.clmLinkIssuer(clmLinkIssuer).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmLinkIssuer** | [**ClmLinkIssuer**](ClmLinkIssuer.md)|  | 
+
+### Return type
+
+[**ClmLinkIssuerOutput**](ClmLinkIssuerOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmListCertificate
+
+> ListItemsInPathOutput clmListCertificate(clmListCertificate)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmListCertificate = new akeyless.ClmListCertificate(); // ClmListCertificate | 
+apiInstance.clmListCertificate(clmListCertificate).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmListCertificate** | [**ClmListCertificate**](ClmListCertificate.md)|  | 
+
+### Return type
+
+[**ListItemsInPathOutput**](ListItemsInPathOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmListIssuer
+
+> ListItemsInPathOutput clmListIssuer(clmListIssuer)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmListIssuer = new akeyless.ClmListIssuer(); // ClmListIssuer | 
+apiInstance.clmListIssuer(clmListIssuer).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmListIssuer** | [**ClmListIssuer**](ClmListIssuer.md)|  | 
+
+### Return type
+
+[**ListItemsInPathOutput**](ListItemsInPathOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmProvisionTarget
+
+> CreateTargetItemAssocOutput clmProvisionTarget(clmProvisionTarget)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmProvisionTarget = new akeyless.ClmProvisionTarget(); // ClmProvisionTarget | 
+apiInstance.clmProvisionTarget(clmProvisionTarget).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmProvisionTarget** | [**ClmProvisionTarget**](ClmProvisionTarget.md)|  | 
+
+### Return type
+
+[**CreateTargetItemAssocOutput**](CreateTargetItemAssocOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmRenewCertificate
+
+> ClmRenewCertificateOutput clmRenewCertificate(clmRenewCertificate)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmRenewCertificate = new akeyless.ClmRenewCertificate(); // ClmRenewCertificate | 
+apiInstance.clmRenewCertificate(clmRenewCertificate).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmRenewCertificate** | [**ClmRenewCertificate**](ClmRenewCertificate.md)|  | 
+
+### Return type
+
+[**ClmRenewCertificateOutput**](ClmRenewCertificateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmRevokeCertificate
+
+> Object clmRevokeCertificate(clmRevokeCertificate)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmRevokeCertificate = new akeyless.ClmRevokeCertificate(); // ClmRevokeCertificate | 
+apiInstance.clmRevokeCertificate(clmRevokeCertificate).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmRevokeCertificate** | [**ClmRevokeCertificate**](ClmRevokeCertificate.md)|  | 
+
+### Return type
+
+**Object**
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmUpdateCertificate
+
+> ClmUpdateCertificateOutput clmUpdateCertificate(clmUpdateCertificate)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmUpdateCertificate = new akeyless.ClmUpdateCertificate(); // ClmUpdateCertificate | 
+apiInstance.clmUpdateCertificate(clmUpdateCertificate).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmUpdateCertificate** | [**ClmUpdateCertificate**](ClmUpdateCertificate.md)|  | 
+
+### Return type
+
+[**ClmUpdateCertificateOutput**](ClmUpdateCertificateOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmUpdateExternalCAIssuer
+
+> ClmUpdateIssuerOutput clmUpdateExternalCAIssuer(clmUpdateExternalCAIssuer)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmUpdateExternalCAIssuer = new akeyless.ClmUpdateExternalCAIssuer(); // ClmUpdateExternalCAIssuer | 
+apiInstance.clmUpdateExternalCAIssuer(clmUpdateExternalCAIssuer).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmUpdateExternalCAIssuer** | [**ClmUpdateExternalCAIssuer**](ClmUpdateExternalCAIssuer.md)|  | 
+
+### Return type
+
+[**ClmUpdateIssuerOutput**](ClmUpdateIssuerOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmUpdateIntermediateCAIssuer
+
+> ClmUpdateIssuerOutput clmUpdateIntermediateCAIssuer(clmUpdateIntermediateCAIssuer)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmUpdateIntermediateCAIssuer = new akeyless.ClmUpdateIntermediateCAIssuer(); // ClmUpdateIntermediateCAIssuer | 
+apiInstance.clmUpdateIntermediateCAIssuer(clmUpdateIntermediateCAIssuer).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmUpdateIntermediateCAIssuer** | [**ClmUpdateIntermediateCAIssuer**](ClmUpdateIntermediateCAIssuer.md)|  | 
+
+### Return type
+
+[**ClmUpdateIssuerOutput**](ClmUpdateIssuerOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## clmUpdateRootCAIssuer
+
+> ClmUpdateIssuerOutput clmUpdateRootCAIssuer(clmUpdateRootCAIssuer)
+
+
+
+### Example
+
+```javascript
+import akeyless from 'akeyless';
+
+let apiInstance = new akeyless.V2Api();
+let clmUpdateRootCAIssuer = new akeyless.ClmUpdateRootCAIssuer(); // ClmUpdateRootCAIssuer | 
+apiInstance.clmUpdateRootCAIssuer(clmUpdateRootCAIssuer).then((data) => {
+  console.log('API called successfully. Returned data: ' + data);
+}, (error) => {
+  console.error(error);
+});
+
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **clmUpdateRootCAIssuer** | [**ClmUpdateRootCAIssuer**](ClmUpdateRootCAIssuer.md)|  | 
+
+### Return type
+
+[**ClmUpdateIssuerOutput**](ClmUpdateIssuerOutput.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
 ## configure
 
 > ConfigureOutput configure(configure)
@@ -4434,6 +6715,8 @@ No authorization required
 
 
 
+[Deprecated: Use ai-connector-add-custom-bearer-token command]
+
 ### Example
 
 ```javascript
@@ -4476,6 +6759,8 @@ No authorization required
 
 
 
+[Deprecated: Use ai-connector-add-custom-oauth-authorization-code command]
+
 ### Example
 
 ```javascript
@@ -4517,6 +6802,8 @@ No authorization required
 > CreateSecretOutput createMcpSecretOAuthClientCreds(createMcpSecretOAuthClientCreds)
 
 
+
+[Deprecated: Use ai-connector-add-custom-oauth-client-credentials command]
 
 ### Example
 

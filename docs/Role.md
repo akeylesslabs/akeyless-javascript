@@ -15,5 +15,6 @@ Name | Type | Description | Notes
 **roleId** | **Number** |  | [optional] 
 **roleName** | **String** |  | [optional] 
 **rules** | [**Rules**](Rules.md) |  | [optional] 
+**tags** | **[String]** |  | [optional] 
 
 

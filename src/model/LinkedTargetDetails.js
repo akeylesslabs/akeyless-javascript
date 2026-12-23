@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The LinkedTargetDetails model module.
  * @module model/LinkedTargetDetails
- * @version 5.0.47
+ * @version 5.0.48
  */
 class LinkedTargetDetails {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateAuthMethodEmail model module.
  * @module model/CreateAuthMethodEmail
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CreateAuthMethodEmail {
     /**

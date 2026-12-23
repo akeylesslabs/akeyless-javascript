@@ -16,11 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The CreatePKICertIssuer model module.
  * @module model/CreatePKICertIssuer
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CreatePKICertIssuer {
     /**
      * Constructs a new <code>CreatePKICertIssuer</code>.
+     * CreatePKICertIssuer is a command that creates a new PKI certificate issuer. [Deprecated: Use clm create root-ca-issuer command]
      * @alias module:model/CreatePKICertIssuer
      * @param name {String} PKI certificate issuer name
      * @param ttl {String} The maximum requested Time To Live for issued certificates, in seconds. In case of Public CA, this is based on the CA target's supported maximum TTLs. Not supported for Let's Encrypt, which always uses the CA default lifetime (about 90 days).

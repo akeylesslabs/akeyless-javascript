@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateSSHCertIssuer model module.
  * @module model/CreateSSHCertIssuer
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CreateSSHCertIssuer {
     /**

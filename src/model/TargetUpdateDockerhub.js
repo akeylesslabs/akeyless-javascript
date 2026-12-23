@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateDockerhub model module.
  * @module model/TargetUpdateDockerhub
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TargetUpdateDockerhub {
     /**

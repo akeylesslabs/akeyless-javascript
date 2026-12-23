@@ -16,11 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdatePKICertIssuer model module.
  * @module model/UpdatePKICertIssuer
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UpdatePKICertIssuer {
     /**
      * Constructs a new <code>UpdatePKICertIssuer</code>.
+     * UpdatePKICertIssuer is a command that updates a new PKI certificate issuer. [Deprecated: Use clm update root-ca-issuer command]
      * @alias module:model/UpdatePKICertIssuer
      * @param name {String} PKI certificate issuer name
      * @param ttl {String} The maximum requested Time To Live for issued certificates, in seconds. In case of Public CA, this is based on the CA target's supported maximum TTLs. Not supported for Let's Encrypt, which always uses the CA default lifetime (about 90 days).

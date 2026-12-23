@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DeleteGatewayAllowedAccessId model module.
  * @module model/DeleteGatewayAllowedAccessId
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DeleteGatewayAllowedAccessId {
     /**

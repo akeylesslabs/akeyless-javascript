@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretProvisionAssocOutput model module.
  * @module model/RotatedSecretProvisionAssocOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RotatedSecretProvisionAssocOutput {
     /**

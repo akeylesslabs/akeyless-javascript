@@ -16,11 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The GenerateAcmeEab model module.
  * @module model/GenerateAcmeEab
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GenerateAcmeEab {
     /**
      * Constructs a new <code>GenerateAcmeEab</code>.
+     * generateAcmeEab is a command that generates a an external account binding for a cert issuer. [Deprecated: Use clm acme eab generate command]
      * @alias module:model/GenerateAcmeEab
      * @param certIssuerName {String} The name of the PKI certificate issuer
      */

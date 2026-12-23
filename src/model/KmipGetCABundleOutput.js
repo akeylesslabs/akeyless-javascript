@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The KmipGetCABundleOutput model module.
  * @module model/KmipGetCABundleOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class KmipGetCABundleOutput {
     /**

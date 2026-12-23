@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AiConnectorList model module.
  * @module model/AiConnectorList
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AiConnectorList {
     /**

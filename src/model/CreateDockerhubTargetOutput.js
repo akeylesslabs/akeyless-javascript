@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateDockerhubTargetOutput model module.
  * @module model/CreateDockerhubTargetOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class CreateDockerhubTargetOutput {
     /**

@@ -14,11 +14,12 @@
 import ApiClient from '../ApiClient';
 import ARAAllowedHosts from './ARAAllowedHosts';
 import AgenticRule from './AgenticRule';
+import ToolPermissions from './ToolPermissions';
 
 /**
  * The AgenticRules model module.
  * @module model/AgenticRules
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AgenticRules {
     /**
@@ -64,6 +65,9 @@ class AgenticRules {
             if (data.hasOwnProperty('quorum_enabled')) {
                 obj['quorum_enabled'] = ApiClient.convertToType(data['quorum_enabled'], 'Boolean');
             }
+            if (data.hasOwnProperty('tool_permissions')) {
+                obj['tool_permissions'] = ToolPermissions.constructFromObject(data['tool_permissions']);
+            }
         }
         return obj;
     }
@@ -97,6 +101,10 @@ class AgenticRules {
             for (const item of data['output_rules']) {
                 AgenticRule.validateJSON(item);
             };
+        }
+        // validate the optional field `tool_permissions`
+        if (data['tool_permissions']) { // data not null
+          ToolPermissions.validateJSON(data['tool_permissions']);
         }
 
         return true;
@@ -133,6 +141,11 @@ AgenticRules.prototype['output_rules'] = undefined;
  * @member {Boolean} quorum_enabled
  */
 AgenticRules.prototype['quorum_enabled'] = undefined;
+
+/**
+ * @member {module:model/ToolPermissions} tool_permissions
+ */
+AgenticRules.prototype['tool_permissions'] = undefined;
 
 
 

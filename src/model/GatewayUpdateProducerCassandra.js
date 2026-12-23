@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateProducerCassandra model module.
  * @module model/GatewayUpdateProducerCassandra
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GatewayUpdateProducerCassandra {
     /**

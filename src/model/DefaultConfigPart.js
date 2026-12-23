@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The DefaultConfigPart model module.
  * @module model/DefaultConfigPart
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DefaultConfigPart {
     /**

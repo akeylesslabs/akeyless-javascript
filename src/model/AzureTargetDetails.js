@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AzureTargetDetails model module.
  * @module model/AzureTargetDetails
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AzureTargetDetails {
     /**

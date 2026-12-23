@@ -16,12 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateClassicKeyCertificate model module.
  * @module model/UpdateClassicKeyCertificate
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UpdateClassicKeyCertificate {
     /**
      * Constructs a new <code>UpdateClassicKeyCertificate</code>.
-     * UpdateClassicKeyCertificate is a command that updates the certificate for a classic key
+     * UpdateClassicKeyCertificate is a command that updates the certificate for a classic key [Deprecated: Use clm update certificate --signer-key-name command]
      * @alias module:model/UpdateClassicKeyCertificate
      * @param name {String} ClassicKey name
      */

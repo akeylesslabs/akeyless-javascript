@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotateOidcClientOutput model module.
  * @module model/RotateOidcClientOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RotateOidcClientOutput {
     /**

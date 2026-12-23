@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretCreateAzure model module.
  * @module model/RotatedSecretCreateAzure
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RotatedSecretCreateAzure {
     /**

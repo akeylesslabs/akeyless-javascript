@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateAws model module.
  * @module model/TargetUpdateAws
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TargetUpdateAws {
     /**

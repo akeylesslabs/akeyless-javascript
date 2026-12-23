@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateAuthMethodOAuth2 model module.
  * @module model/UpdateAuthMethodOAuth2
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UpdateAuthMethodOAuth2 {
     /**

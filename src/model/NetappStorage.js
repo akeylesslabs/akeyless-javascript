@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The NetappStorage model module.
  * @module model/NetappStorage
- * @version 5.0.47
+ * @version 5.0.48
  */
 class NetappStorage {
     /**

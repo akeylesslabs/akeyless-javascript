@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The EncryptGPG model module.
  * @module model/EncryptGPG
- * @version 5.0.47
+ * @version 5.0.48
  */
 class EncryptGPG {
     /**

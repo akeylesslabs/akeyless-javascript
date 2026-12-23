@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodUpdateSAML model module.
  * @module model/AuthMethodUpdateSAML
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AuthMethodUpdateSAML {
     /**
@@ -57,6 +57,9 @@ class AuthMethodUpdateSAML {
 
             if (data.hasOwnProperty('access-expires')) {
                 obj['access-expires'] = ApiClient.convertToType(data['access-expires'], 'Number');
+            }
+            if (data.hasOwnProperty('add-tag')) {
+                obj['add-tag'] = ApiClient.convertToType(data['add-tag'], ['String']);
             }
             if (data.hasOwnProperty('allowed-client-type')) {
                 obj['allowed-client-type'] = ApiClient.convertToType(data['allowed-client-type'], ['String']);
@@ -112,6 +115,9 @@ class AuthMethodUpdateSAML {
             if (data.hasOwnProperty('product-type')) {
                 obj['product-type'] = ApiClient.convertToType(data['product-type'], ['String']);
             }
+            if (data.hasOwnProperty('rm-tag')) {
+                obj['rm-tag'] = ApiClient.convertToType(data['rm-tag'], ['String']);
+            }
             if (data.hasOwnProperty('scim-bearer-access-id')) {
                 obj['scim-bearer-access-id'] = ApiClient.convertToType(data['scim-bearer-access-id'], 'String');
             }
@@ -154,6 +160,10 @@ class AuthMethodUpdateSAML {
             if (!data.hasOwnProperty(property)) {
                 throw new Error("The required field `" + property + "` is not found in the JSON data: " + JSON.stringify(data));
             }
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['add-tag'])) {
+            throw new Error("Expected the field `add-tag` to be an array in the JSON data but got " + data['add-tag']);
         }
         // ensure the json data is an array
         if (!Array.isArray(data['allowed-client-type'])) {
@@ -215,6 +225,10 @@ class AuthMethodUpdateSAML {
         if (!Array.isArray(data['product-type'])) {
             throw new Error("Expected the field `product-type` to be an array in the JSON data but got " + data['product-type']);
         }
+        // ensure the json data is an array
+        if (!Array.isArray(data['rm-tag'])) {
+            throw new Error("Expected the field `rm-tag` to be an array in the JSON data but got " + data['rm-tag']);
+        }
         // ensure the json data is a string
         if (data['scim-bearer-access-id'] && !(typeof data['scim-bearer-access-id'] === 'string' || data['scim-bearer-access-id'] instanceof String)) {
             throw new Error("Expected the field `scim-bearer-access-id` to be a primitive type in the JSON string but got " + data['scim-bearer-access-id']);
@@ -262,6 +276,12 @@ AuthMethodUpdateSAML.RequiredProperties = ["name", "unique-identifier"];
  * @default 0
  */
 AuthMethodUpdateSAML.prototype['access-expires'] = 0;
+
+/**
+ * List of the new tags that will be attached to this object
+ * @member {Array.<String>} add-tag
+ */
+AuthMethodUpdateSAML.prototype['add-tag'] = undefined;
 
 /**
  * limit the auth method usage for specific client types [cli,ui,gateway-admin,sdk,mobile,extension]
@@ -372,6 +392,12 @@ AuthMethodUpdateSAML.prototype['owner'] = undefined;
  * @member {Array.<String>} product-type
  */
 AuthMethodUpdateSAML.prototype['product-type'] = undefined;
+
+/**
+ * List of the existing tags that will be removed from this object
+ * @member {Array.<String>} rm-tag
+ */
+AuthMethodUpdateSAML.prototype['rm-tag'] = undefined;
 
 /**
  * Access ID of the API Key auth method the IdP uses as the SCIM bearer

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GoogleTrustTargetDetails model module.
  * @module model/GoogleTrustTargetDetails
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GoogleTrustTargetDetails {
     /**
@@ -243,13 +243,13 @@ GoogleTrustTargetDetails.prototype['dns_timeout'] = undefined;
 GoogleTrustTargetDetails.prototype['dns_zone'] = undefined;
 
 /**
- * External Account Binding HMAC key (required for ACME account bootstrap on target creation) Not persisted after bootstrap
+ * External Account Binding HMAC key Used once to register the ACME account when no account is stored. Cleared in the same write that stores the account (CLI create bootstrap, or the first issuance on a target created without it, e.g. from the Gateway Console).
  * @member {String} eab_hmac_key
  */
 GoogleTrustTargetDetails.prototype['eab_hmac_key'] = undefined;
 
 /**
- * External Account Binding key identifier (required for ACME account bootstrap on target creation) Not persisted after bootstrap
+ * External Account Binding key identifier Used once to register the ACME account when no account is stored. Cleared in the same write that stores the account (CLI create bootstrap, or the first issuance on a target created without it, e.g. from the Gateway Console).
  * @member {String} eab_key_id
  */
 GoogleTrustTargetDetails.prototype['eab_key_id'] = undefined;

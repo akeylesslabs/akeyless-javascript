@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateF5BigIpTargetOutput model module.
  * @module model/UpdateF5BigIpTargetOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UpdateF5BigIpTargetOutput {
     /**

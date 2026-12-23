@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetCreateOkta model module.
  * @module model/TargetCreateOkta
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TargetCreateOkta {
     /**

@@ -21,6 +21,7 @@ Name | Type | Description | Notes
 **name** | **String** | Auth Method name | 
 **owner** | **String** | Auth Method owner (free text, up to 255 characters). On update, omit to keep the current owner and pass an empty value to clear it | [optional] 
 **productType** | **[String]** | Choose the relevant product type for the auth method [sm, sra, pm, dp, ca, ara] | [optional] 
+**tags** | **[String]** | Add tags attached to this object | [optional] 
 **token** | **String** | Authentication token (see &#x60;/auth&#x60; and &#x60;/configure&#x60;) | [optional] 
 **treeLength** | **Number** | Maximum UID tree depth allowed (child of child of ...) | [optional] [default to 200]
 **ttl** | **Number** | Token ttl | [optional] [default to 60]

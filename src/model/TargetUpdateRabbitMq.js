@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TargetUpdateRabbitMq model module.
  * @module model/TargetUpdateRabbitMq
- * @version 5.0.47
+ * @version 5.0.48
  */
 class TargetUpdateRabbitMq {
     /**

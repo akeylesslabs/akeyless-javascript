@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RotatedSecretUpdateOracledb model module.
  * @module model/RotatedSecretUpdateOracledb
- * @version 5.0.47
+ * @version 5.0.48
  */
 class RotatedSecretUpdateOracledb {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AuthMethodUpdateLdap model module.
  * @module model/AuthMethodUpdateLdap
- * @version 5.0.47
+ * @version 5.0.48
  */
 class AuthMethodUpdateLdap {
     /**
@@ -56,6 +56,9 @@ class AuthMethodUpdateLdap {
 
             if (data.hasOwnProperty('access-expires')) {
                 obj['access-expires'] = ApiClient.convertToType(data['access-expires'], 'Number');
+            }
+            if (data.hasOwnProperty('add-tag')) {
+                obj['add-tag'] = ApiClient.convertToType(data['add-tag'], ['String']);
             }
             if (data.hasOwnProperty('allowed-client-type')) {
                 obj['allowed-client-type'] = ApiClient.convertToType(data['allowed-client-type'], ['String']);
@@ -105,6 +108,9 @@ class AuthMethodUpdateLdap {
             if (data.hasOwnProperty('public-key-data')) {
                 obj['public-key-data'] = ApiClient.convertToType(data['public-key-data'], 'String');
             }
+            if (data.hasOwnProperty('rm-tag')) {
+                obj['rm-tag'] = ApiClient.convertToType(data['rm-tag'], ['String']);
+            }
             if (data.hasOwnProperty('token')) {
                 obj['token'] = ApiClient.convertToType(data['token'], 'String');
             }
@@ -129,6 +135,10 @@ class AuthMethodUpdateLdap {
             if (!data.hasOwnProperty(property)) {
                 throw new Error("The required field `" + property + "` is not found in the JSON data: " + JSON.stringify(data));
             }
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['add-tag'])) {
+            throw new Error("Expected the field `add-tag` to be an array in the JSON data but got " + data['add-tag']);
         }
         // ensure the json data is an array
         if (!Array.isArray(data['allowed-client-type'])) {
@@ -182,6 +192,10 @@ class AuthMethodUpdateLdap {
         if (data['public-key-data'] && !(typeof data['public-key-data'] === 'string' || data['public-key-data'] instanceof String)) {
             throw new Error("Expected the field `public-key-data` to be a primitive type in the JSON string but got " + data['public-key-data']);
         }
+        // ensure the json data is an array
+        if (!Array.isArray(data['rm-tag'])) {
+            throw new Error("Expected the field `rm-tag` to be an array in the JSON data but got " + data['rm-tag']);
+        }
         // ensure the json data is a string
         if (data['token'] && !(typeof data['token'] === 'string' || data['token'] instanceof String)) {
             throw new Error("Expected the field `token` to be a primitive type in the JSON string but got " + data['token']);
@@ -209,6 +223,12 @@ AuthMethodUpdateLdap.RequiredProperties = ["name"];
  * @default 0
  */
 AuthMethodUpdateLdap.prototype['access-expires'] = 0;
+
+/**
+ * List of the new tags that will be attached to this object
+ * @member {Array.<String>} add-tag
+ */
+AuthMethodUpdateLdap.prototype['add-tag'] = undefined;
 
 /**
  * limit the auth method usage for specific client types [cli,ui,gateway-admin,sdk,mobile,extension]
@@ -307,6 +327,12 @@ AuthMethodUpdateLdap.prototype['product-type'] = undefined;
  * @member {String} public-key-data
  */
 AuthMethodUpdateLdap.prototype['public-key-data'] = undefined;
+
+/**
+ * List of the existing tags that will be removed from this object
+ * @member {Array.<String>} rm-tag
+ */
+AuthMethodUpdateLdap.prototype['rm-tag'] = undefined;
 
 /**
  * Authentication token (see `/auth` and `/configure`)

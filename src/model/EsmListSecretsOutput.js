@@ -17,7 +17,7 @@ import SecretInfo from './SecretInfo';
 /**
  * The EsmListSecretsOutput model module.
  * @module model/EsmListSecretsOutput
- * @version 5.0.47
+ * @version 5.0.48
  */
 class EsmListSecretsOutput {
     /**

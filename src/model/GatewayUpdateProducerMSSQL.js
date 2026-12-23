@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayUpdateProducerMSSQL model module.
  * @module model/GatewayUpdateProducerMSSQL
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GatewayUpdateProducerMSSQL {
     /**

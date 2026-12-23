@@ -16,11 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateCertificateValue model module.
  * @module model/UpdateCertificateValue
- * @version 5.0.47
+ * @version 5.0.48
  */
 class UpdateCertificateValue {
     /**
      * Constructs a new <code>UpdateCertificateValue</code>.
+     * updateCertificateValue is a command that updates a certificate. [Deprecated: Use clm update certificate command]
      * @alias module:model/UpdateCertificateValue
      * @param name {String} Certificate name
      */

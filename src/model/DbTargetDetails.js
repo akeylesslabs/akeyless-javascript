@@ -18,7 +18,7 @@ import WalletDetails from './WalletDetails';
 /**
  * The DbTargetDetails model module.
  * @module model/DbTargetDetails
- * @version 5.0.47
+ * @version 5.0.48
  */
 class DbTargetDetails {
     /**

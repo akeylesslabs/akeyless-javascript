@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GatewayGetLogForwarding model module.
  * @module model/GatewayGetLogForwarding
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GatewayGetLogForwarding {
     /**

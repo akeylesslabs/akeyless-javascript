@@ -16,11 +16,12 @@ import ApiClient from '../ApiClient';
 /**
  * The GenerateCsr model module.
  * @module model/GenerateCsr
- * @version 5.0.47
+ * @version 5.0.48
  */
 class GenerateCsr {
     /**
      * Constructs a new <code>GenerateCsr</code>.
+     * GenerateCsr is a command that generates CSR. [Deprecated: Use clm create csr command]
      * @alias module:model/GenerateCsr
      * @param commonName {String} The common name to be included in the CSR certificate
      * @param keyType {String} The type of the key to generate (classic-key/dfc)
